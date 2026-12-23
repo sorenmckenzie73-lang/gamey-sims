@@ -15,6 +15,7 @@ Films without a screen: `render_short.py`.
 - Free minute, pass wording, price line, allowed web addresses (`HOSTS`): top of `tools/factory/src/pass.js`, then `ship.sh`. **If the site moves to a new address, add it to `HOSTS` first or every game will refuse to start.**
 - Look: `tools/factory/src/ink.js` (ink, pencil, paper), `css/site.css`, `engine/engine.css`.
 - Ring Out: `tools/game-src/`, bundled to `js/ring-out.js`.
+- Blob Gauntlet: `tools/factory/blob/` (`sim.js` rules and courses, `draw.js` looks, `main.js` controls and menus, `page.py` page text). `node blob/test.mjs 60 .8` races it 60 times per round. Bundle: `npx esbuild blob/main.js --bundle --format=esm --minify --loader:.json=json --outfile=<site>/engine/blob.js`, then run the build.
 
 ## Do not change
 - File names of the games, `product_id` values, and the browser storage name `cbp-arcade-lic-v1`: they hold customers' unlocked games.

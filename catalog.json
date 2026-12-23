@@ -99,6 +99,25 @@
    "free": "First minute free",
    "date": "2026-11-30",
    "short": "Bend a rocket round the planets."
+  },
+  {
+   "slug": "blob-gauntlet",
+   "title": "Blob Gauntlet",
+   "tagline": "Twelve jelly blobs, six courses, and the last two pop every round. Be the last blob standing.",
+   "category": "Running",
+   "tags": [
+    "obstacle course",
+    "blobs",
+    "battle",
+    "jump",
+    "shove",
+    "last one standing"
+   ],
+   "file": "blob-gauntlet.html",
+   "thumb": "covers/blob-gauntlet.jpg",
+   "free": "First minute free",
+   "date": "2026-12-23",
+   "short": "12 blobs. One survives."
   }
  ],
  "next": null,
@@ -185,6 +204,7 @@
  "front": [
   "stickman-sprint",
   "evolve-island",
+  "blob-gauntlet",
   "zip-up",
   "soda-rising",
   "rush-hour",

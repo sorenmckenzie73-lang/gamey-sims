@@ -3,7 +3,7 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
 // --- start the free game ---
 const startBtn=$('#start');
-if(startBtn){const stage=$('#stage');let loaded;const load=()=>loaded??=import('./ring-out.js').catch(e=>{loaded=null;throw e;});
+if(startBtn){const stage=$('#stage');let loaded;const load=()=>loaded??=import('./ring-out.js?v=39b3cf3b').catch(e=>{loaded=null;throw e;});
 const last=JSON.parse(store.get('gs-pick')||'null');if(last)for(const[n,v]of Object.entries(last)){const i=document.querySelector(`input[name="${n}"][value="${v}"]`);if(i)i.checked=true;}
 {const as=new URLSearchParams(location.search).get('as'),i=as&&['zip','tonk','pogo'].includes(as)&&$(`input[name=hero][value=${as}]`);if(i)i.checked=true;}
 ['pointerenter','focus','touchstart'].forEach(e=>startBtn.addEventListener(e,()=>load().catch(()=>{}),{once:true,passive:true}));

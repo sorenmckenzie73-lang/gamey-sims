@@ -1,0 +1,1 @@
+set -e; cd /home/claude/fac; cp ui/skin.css ../site/css/; python3 coin/page.py; npx esbuild coin/main.js --bundle --format=esm --minify --outfile=../site/engine/coin.js --log-level=warning; (cd ../site; node tools/build.mjs)

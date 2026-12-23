@@ -34,5 +34,11 @@ Every new game must be a different kind from the last one: other controls, other
 ## Bone to Pick (battle game)
 Source in `tools/factory/bone`. `bake.py` turns the KayKit character, skeleton and medieval packs into one file, `slim.mjs` thins the models for phones (needs `meshoptimizer`), `build.sh` builds the page. Its lit look (`view.js`: sun, shadows, sea, crowds of animated people) is the one to reuse for new games. Balance check: `node camp.mjs` plays the whole campaign with only the gold it earns. All KayKit art used is CC0, by Kay Lousberg, www.kaylousberg.com.
 
+## Painted menus
+Every game's menus, pause boxes, buttons and score plates are painted pictures, never plain web boxes. `catalog.json` "skins" says which material a game wears: wood, farm, road, candy, chalk, stone, ice, night, box. The pictures come from `tools/factory/ui/paint.js` (run `paint.py`) and are laid on by `css/skin.css` (`css/skin-old.css` for the four oldest games). `build.mjs` adds them to each page. A new game needs one line in "skins". Look at the result with `ui/see.py dpl <slug>`.
+
+## Pocket Money (flick board game)
+Source in `tools/factory/coin`; it uses the lit look and models of the farm game. `sim.js` holds the flick physics, 8 boards, 8 strikers and 24 rivals. `tricks.mjs` finds trick shots by trying them, so each one in `tricks.js` has a proven answer. `thirty.py` is the 30-player test.
+
 ## Plot Twist (farm game)
 Source in `tools/factory/plot`; it uses the lit look from `tools/factory/bone/view.js`. `sim.js` holds the 37 pieces of land, crops, buildings, 24 goals and prices. `node test.mjs` has robots play whole farms, `thirty.py` is the 30-player test. Models are KayKit, CC0, by Kay Lousberg.

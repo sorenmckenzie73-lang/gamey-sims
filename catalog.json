@@ -14,6 +14,25 @@
  },
  "games": [
   {
+   "slug": "pocket-money",
+   "title": "Pocket Money",
+   "tagline": "Pull back, let go, and flick your coins into the corners before a very serious wizard does. 24 rivals, trick shots, and two players on one screen.",
+   "category": "Board games",
+   "tags": [
+    "carrom",
+    "flick",
+    "board game",
+    "two player",
+    "trick shots",
+    "aim"
+   ],
+   "file": "pocket-money.html",
+   "thumb": "covers/pocket-money.jpg",
+   "free": "First minute free",
+   "date": "2026-12-23",
+   "short": "One flick. How many coins?"
+  },
+  {
    "slug": "plot-twist",
    "title": "Plot Twist",
    "tagline": "Start with one wheat field. Every piece of land you open is hiding something: carrots, a windmill, a sleeping skeleton who’d like a job.",
@@ -294,5 +313,30 @@
   "lights-out",
   "cant-stop-bouncing",
   "rolling-pins"
- ]
+ ],
+ "skins": {
+  "bone-to-pick": "stone",
+  "plot-twist": "farm",
+  "pocket-money": "wood",
+  "near-miss": "road",
+  "swing-thing": "chalk",
+  "blob-gauntlet": "candy",
+  "zip-up": "box",
+  "dont-stop": "box",
+  "soda-rising": "candy",
+  "cant-stop-bouncing": "candy",
+  "pirate-planks": "wood",
+  "rolling-pins": "chalk",
+  "rush-hour": "road",
+  "slippery-snow": "ice",
+  "stickman-sprint": "road",
+  "windy-rooftops": "wood",
+  "moon-hop": "night",
+  "lights-out": "night",
+  "evolve-island": "stone",
+  "ballista-bastion": "stone",
+  "sky-courier": "box",
+  "marble-run": "wood",
+  "gravity-slingshot": "night"
+ }
 }

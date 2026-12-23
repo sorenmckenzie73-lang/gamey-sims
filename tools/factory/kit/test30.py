@@ -98,7 +98,7 @@ with sync_playwright() as pw:
         if q in('die','quit','corrupt'):
             bot(.35,6);J("game.mode")=='play' or J("game.K.start(game.K.level)");bot(.2,3)
             if J("game.mode")!='play':J("game.K.start(game.K.level)")
-            J("game.K.keep()");a=J("JSON.stringify(game.spot)");lv=J("game.K.level")
+            J("game.K.pause()");a=J("JSON.stringify(game.spot)");lv=J("game.K.level")
             if q=='corrupt':J("()=>{game.K.keep();const k='gs-'+game.cfg.slug+'-spot',f=i=>{try{return JSON.parse(localStorage[k+i])||{at:0}}catch{return{at:0}}},w=f(0).at>f(1).at?0:1;localStorage[k+w]=localStorage[k+w].slice(0,40);Storage.prototype.setItem=()=>{}}")
             g.close(run_before_unload=q=='quit');g=page();boot(g);J=g.evaluate
             if a=='null':fail.append('the game saves nothing')

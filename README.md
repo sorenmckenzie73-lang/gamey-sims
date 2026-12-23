@@ -15,6 +15,7 @@ Films without a screen: `render_short.py`.
 - Free minute, pass wording, price line, allowed web addresses (`HOSTS`): top of `tools/factory/src/pass.js`, then `ship.sh`. **If the site moves to a new address, add it to `HOSTS` first or every game will refuse to start.**
 - Look: `tools/factory/src/ink.js` (ink, pencil, paper), `css/site.css`, `engine/engine.css`.
 - Ring Out: `tools/game-src/`, bundled to `js/ring-out.js`.
+- Near Miss (driving): `tools/factory/drive/`, same layout as Swing Thing. `node test.mjs 14` drives every job.
 - Swing Thing: `tools/factory/swing/` (`sim.js` rules, tables, bosses, upgrades; `draw.js` looks; `main.js` controls, menus, saves, video maker; `page.py` page text; `build.sh` bundles). `node test.mjs 16` plays hundreds of runs for balance.
 - Blob Gauntlet: `tools/factory/blob/` (`sim.js` rules and courses, `draw.js` looks, `main.js` controls and menus, `page.py` page text). `node blob/test.mjs 60 .8` races it 60 times per round. Bundle: `npx esbuild blob/main.js --bundle --format=esm --minify --loader:.json=json --outfile=<site>/engine/blob.js`, then run the build.
 
@@ -22,3 +23,10 @@ Films without a screen: `render_short.py`.
 - File names of the games, `product_id` values, and the browser storage name `cbp-arcade-lic-v1`: they hold customers' unlocked games.
 
 Uses Three.js (MIT), models and sounds by Kenney (CC0), fonts Rubik and Londrina Solid (SIL Open Font License).
+
+## Free art for new games (all CC0: free to sell, no credit needed)
+- In `engine/models.bin`: 192 Kenney models (food, cars, city, furniture, space, holiday, animals).
+- People with real movement, from `https://github.com/KayKit-Game-Assets/` (clone what you need, do not commit the packs): `KayKit-Character-Pack-Adventures-1.0` (knight, barbarian, mage, rogue: 76 moves each), `KayKit-Character-Pack-Skeletons-1.0` (4 skeletons, 95 moves each), `KayKit-Medieval-Hexagon-Pack-1.0` (221 castle and village pieces), `KayKit-Dungeon-Remastered-1.0` (203), `KayKit-Restaurant-Bits-1.0` (144), `KayKit-City-Builder-Bits-1.0`, `KayKit-Furniture-Bits-1.0`. Read each pack's licence file before use.
+
+## Variety rule
+Every new game must be a different kind from the last one: other controls, other camera, other goal. The owner does not want more simple games starring round characters. Done: running and jumping, arena fighting, aiming, flying, puzzles, wrecking-ball action, driving. Wanted next: base defence with armies, village or shop building, football, flick board game, card and board games for families, underwater exploring, block building.

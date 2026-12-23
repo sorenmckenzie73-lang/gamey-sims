@@ -14,6 +14,25 @@
  },
  "games": [
   {
+   "slug": "near-miss",
+   "title": "Near Miss",
+   "tagline": "Drive fast, pass close and don’t touch anything. 24 jobs, eight cars to tune and paint, traffic, snow, night rain and police.",
+   "category": "Driving",
+   "tags": [
+    "cars",
+    "racing",
+    "traffic",
+    "police",
+    "garage",
+    "highway"
+   ],
+   "file": "near-miss.html",
+   "thumb": "covers/near-miss.jpg",
+   "free": "First minute free",
+   "date": "2026-12-23",
+   "short": "So close. Do it again."
+  },
+  {
    "slug": "swing-thing",
    "title": "Swing Thing",
    "tagline": "You have a wrecking ball on a chain. The food has legs. Swing, smash, upgrade and fuse through five tables and five bosses.",
@@ -222,6 +241,7 @@
  "note": "Factory games come from g/*.json and get their page, card and place on the home page by themselves. \"games\" here lists only the hand-made ones. \"front\" orders the first cards.",
  "front": [
   "swing-thing",
+  "near-miss",
   "stickman-sprint",
   "evolve-island",
   "blob-gauntlet",

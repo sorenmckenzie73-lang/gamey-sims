@@ -1,0 +1,8 @@
+s=open('/home/claude/fac/passt.py').read();i=s.index("  # new engine");exec(s[:i]+'''
+  c=b.new_context(viewport={'width':1280,'height':720},accept_downloads=True);g=c.new_page();er=[];g.on('pageerror',lambda e:er.append(str(e)[:300]));g.add_init_script("window.driveSkip=1");g.goto(U+'near-miss.html');g.wait_for_function('window.drive',timeout=60000)
+  g.click('text=Make a video');g.click('text=Record it');g.wait_for_timeout(3000);g.click('#fstop') if g.is_visible('#fstop') else 0;g.wait_for_selector('#dl:not([hidden])',timeout=60000)
+  with g.expect_download() as d:g.click('#dl')
+  d.value.save_as('/tmp/dv.mp4');print(d.value.suggested_filename,er);g.reload();g.wait_for_function('window.drive',timeout=60000)
+  g.add_style_tag(content='body>:not(main){display:none!important}#menu,#hud,#hints,#say,#nos,#pops,#dn{display:none!important}')
+  g.evaluate("""()=>{const S=drive.S,D=drive.D,w=S.newRun({job:3,car:'race',seed:9});w.s=700;w.x=.2;w.v=70;w.on=1;w.st=.7;w.yaw=.09;w.tr=[[0,-3,-3.9,3],[2,-9,-1.9,1],[4,20,-1.6,2],[5,38,4.6,1],[1,46,-5.2,4],[3,66,1.6,5]].map(([k,ds,x,c],i)=>({i,k,L:S.TRAF[k].L,W:S.TRAF[k].W,s:700+ds,x,ln:1,to:1,v:20,bl:0,yaw:0,hit:0,c,b:i%2}));w.cop=[{s:693.5,x:3.6,v:60,hit:0,L:4.7,W:1.95,yaw:-.08,i:9}];drive.w=w;window.requestAnimationFrame=()=>0;D.setPlace(0);D.setCar('race','#ff3f4f');D.paper.rotation.y=2.4;const L=D.look;D.look=function(w,dt,t){const c=this.cam,p=this.at(9.6,3.4,1.5).position.clone(),q=this.at(-3,-.9,.95).position;c.position.copy(p);c.lookAt(q);this.sf(c,48);};for(let i=0;i<8;i++)D.frame(w,1/60,3.1+i/60,'');D.frame=()=>{};}""");g.wait_for_timeout(300);g.screenshot(path='/tmp/dc.png');b.close()
+''')

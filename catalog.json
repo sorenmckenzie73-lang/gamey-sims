@@ -14,6 +14,25 @@
  },
  "games": [
   {
+   "slug": "bone-to-pick",
+   "title": "Bone to Pick",
+   "tagline": "Skeletons have built 24 forts on your islands. Land knights, bears and mages, knock the castles down and spend the gold on your village.",
+   "category": "Strategy",
+   "tags": [
+    "battle",
+    "castle",
+    "army",
+    "village",
+    "skeletons",
+    "base building"
+   ],
+   "file": "bone-to-pick.html",
+   "thumb": "covers/bone-to-pick.jpg",
+   "free": "First minute free",
+   "date": "2026-12-23",
+   "short": "The skeletons moved in. Evict them."
+  },
+  {
    "slug": "near-miss",
    "title": "Near Miss",
    "tagline": "You get paid for every car you nearly hit. There are 24 jobs, eight cars to tune and paint, and the police turn up.",

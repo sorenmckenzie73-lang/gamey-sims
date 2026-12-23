@@ -30,3 +30,6 @@ Uses Three.js (MIT), models and sounds by Kenney (CC0), fonts Rubik and Londrina
 
 ## Variety rule
 Every new game must be a different kind from the last one: other controls, other camera, other goal. The owner does not want more simple games starring round characters. Done: running and jumping, arena fighting, aiming, flying, puzzles, wrecking-ball action, driving. Wanted next: base defence with armies, village or shop building, football, flick board game, card and board games for families, underwater exploring, block building.
+
+## Bone to Pick (battle game)
+Source in `tools/factory/bone`. `bake.py` turns the KayKit character, skeleton and medieval packs into one file, `slim.mjs` thins the models for phones (needs `meshoptimizer`), `build.sh` builds the page. Its lit look (`view.js`: sun, shadows, sea, crowds of animated people) is the one to reuse for new games. Balance check: `node camp.mjs` plays the whole campaign with only the gold it earns. All KayKit art used is CC0, by Kay Lousberg, www.kaylousberg.com.

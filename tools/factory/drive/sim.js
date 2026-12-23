@@ -50,6 +50,7 @@ export function step(w,I,h=H){if(w.done)return;const S=w.st0,P=PLACE[w.j.p];w.t+
       const dx=c.x-w.x,WW=1.95/2+w.st0.W/2;if(!w.wreck&&w.gh<=0&&abs(c.s-w.s)<4.4&&abs(dx)<WW){const sd=sign(dx)||1;w.vx-=sd*4.2;w.x-=sd*(WW-abs(dx));c.vx+=sd*4;if((c.bc=(c.bc||0)-h)<=0){c.bc=.5;w.hp-=6;w.ev.push(['bump',c.s-w.s,dx]);if(w.hp<=0){w.hp=0;w.wreck={t:0,f:20,sp:3,up:2};w.crash++;w.ev.push(['crash',20]);}}}}
     const c=w.cop.find(c=>!c.hit&&abs(c.s-w.s)<9);if(c&&w.v<7){w.box=(w.box||0)+h;if(w.box>2.2){w.done='lose';w.why='caught';return;}}else w.box=0;w.cop=w.cop.filter(c=>c.hit>0||(c.hit===0&&w.s-c.s<170));w.cop=w.cop.filter(c=>c.hit!==0||c.v>0).filter(c=>!(c.hit<0));}
   w.tr=w.tr.filter(c=>!c.gone&&c.s>w.s-130&&c.s<w.s+420);
+  w.x=cl(w.x,-EDGE+S.W/2,EDGE-S.W/2);
   const j=w.j,k=j.k,n=prog(w);if(k!=='free'&&n>=j.n&&!w.wreck){w.done='win';w.ev.push(['win']);}else if(w.left<=0){w.done='lose';w.why='late';}}
 export const prog=w=>({go:w.s,safe:w.s,cops:w.s,miss:w.near,pass:w.passed,fast:w.red,combo:w.bestc,free:w.s})[w.j.k];
 export const starsFor=w=>w.done!=='win'?0:1+(w.crash===0?1:0)+(w.left>=w.j.t*(w.j.k==='go'||w.j.k==='safe'?.12:w.j.k==='cops'?.3:.2)?1:0);

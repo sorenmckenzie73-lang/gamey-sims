@@ -1,0 +1,1 @@
+set -e; cd /home/claude/fac; mkdir -p ../site/engine/bone; cp bone/slim.json ../site/engine/bone/bone.json; cp bone/slim.bin.gz ../site/engine/bone/bone.bin.gz; for f in bone/tex/*.webp; do cp $f ../site/engine/bone/bone-$(basename $f); done; python3 bone/page.py; npx esbuild bone/main.js --bundle --format=esm --minify --outfile=../site/engine/bone.js --log-level=warning

@@ -14,6 +14,25 @@
  },
  "games": [
   {
+   "slug": "plot-twist",
+   "title": "Plot Twist",
+   "tagline": "Start with one wheat field. Every piece of land you open is hiding something: carrots, a windmill, a sleeping skeleton who’d like a job.",
+   "category": "Farming",
+   "tags": [
+    "farm",
+    "cosy",
+    "village",
+    "build",
+    "skeletons",
+    "relaxing"
+   ],
+   "file": "plot-twist.html",
+   "thumb": "covers/plot-twist.jpg",
+   "free": "First minute free",
+   "date": "2026-12-23",
+   "short": "You never know what’s in the next field."
+  },
+  {
    "slug": "bone-to-pick",
    "title": "Bone to Pick",
    "tagline": "Skeletons have built 24 forts on your islands. Land knights, bears and mages, knock the castles down and spend the gold on your village.",

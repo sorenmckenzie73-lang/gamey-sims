@@ -1,0 +1,19 @@
+// Kenney CC0 samples plus a small live beat. Every call takes "at" so the same code can score an exported video.
+const FILES=['grass','food','wood','metal','rock','thud','bell','plate','jump','power','up','down','check','click','nope'];
+export class Snd{
+  constructor(base){this.base=base;this.on=true;try{this.on=localStorage.getItem('gs-sound')!=='off'}catch{}this.buf={};this.beat=0;this.next=0;}
+  async start(ctx){if(this.ctx&&!ctx){this.ctx.resume();return;}const A=window.AudioContext||window.webkitAudioContext;if(!ctx&&!A)return;this.ctx=ctx||new A();this.out=this.ctx.createGain();this.out.gain.value=this.on||ctx?.6:0;const c=this.ctx.createDynamicsCompressor();this.out.connect(c);c.connect(this.ctx.destination);this.tail=c;
+    const n=this.ctx.sampleRate*.5|0,b=this.ctx.createBuffer(1,n,this.ctx.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=Math.random()*2-1;this.noise=b;if(this.ctx.resume&&!ctx)this.ctx.resume();
+    await Promise.all(FILES.map(async f=>{try{const r=await fetch(this.base+f+'.mp3');this.buf[f]=await this.ctx.decodeAudioData(await r.arrayBuffer());}catch{}}));}
+  toggle(){this.on=!this.on;try{localStorage.setItem('gs-sound',this.on?'on':'off')}catch{}if(this.out)this.out.gain.setTargetAtTime(this.on?.6:0,this.ctx.currentTime,.03);return this.on;}
+  play(n,v=1,rate=1,at){if(!this.buf[n])return;const s=this.ctx.createBufferSource(),g=this.ctx.createGain();s.buffer=this.buf[n];s.playbackRate.value=rate*(.95+Math.random()*.1);g.gain.value=v;s.connect(g).connect(this.out);s.start(at??this.ctx.currentTime);}
+  tone(f,d,at,{type='sine',v=.2,to=f}={}){const o=this.ctx.createOscillator(),g=this.ctx.createGain();o.type=type;o.frequency.setValueAtTime(f,at);o.frequency.exponentialRampToValueAtTime(Math.max(20,to),at+d);g.gain.setValueAtTime(v,at);g.gain.exponentialRampToValueAtTime(.001,at+d);o.connect(g).connect(this.out);o.start(at);o.stop(at+d+.02);}
+  hiss(d,at,f,v,to=f){const s=this.ctx.createBufferSource(),b=this.ctx.createBiquadFilter(),g=this.ctx.createGain();s.buffer=this.noise;s.loop=true;b.type='bandpass';b.frequency.setValueAtTime(f,at);b.frequency.exponentialRampToValueAtTime(to,at+d);g.gain.setValueAtTime(v,at);g.gain.exponentialRampToValueAtTime(.001,at+d);s.connect(b).connect(g).connect(this.out);s.start(at);s.stop(at+d);}
+  ev(type,v,mat,at){if(!this.ctx)return;const t=at??this.ctx.currentTime,k=Math.min(1,v/12);
+    if(type==='hit'){this.play(mat,.25+k*.8,1.15-k*.3,t);if(v>13){this.play('thud',.9,.9,t);}}if(type==='smack'){this.play('bell',.5,.8,t);this.play('thud',.7,1,t);}
+    if(type==='jump')this.play('jump',.22,1.25,t);if(type==='spring')this.play('power',.55,1.1,t);if(type==='crumble')this.play('plate',.5,.8,t);if(type==='flag')this.play('check',.8,1,t);
+    if(type==='fall'){this.tone(760,1,t,{type:'triangle',v:.2,to:90});this.play('down',.4,.8,t);}if(type==='best')this.play('up',.4,1,t);if(type==='win')[523,659,784,1047,1319].forEach((f,i)=>this.tone(f,.4,t+i*.12,{type:'triangle',v:.25}));if(type==='boom'){this.tone(130,.7,t,{v:.7,to:28});}}
+  music(h,now,until){const c=this.ctx;if(!c)return;now??=c.currentTime;until??=now+.12;if(c.state==='suspended'&&!until)return;if(this.next<now)this.next=now+.02;const zone=Math.min(4,Math.floor(h/20)),bpm=[112,118,122,130,124][zone],st=60/bpm/4,root=[65.4,73.4,58.3,65.4,49][zone],scale=[[0,4,7,9,12],[0,3,7,10,12],[0,5,7,9,12],[0,3,5,7,10],[0,7,12,14,19]][zone];
+    while(this.next<until){const t=this.next,i=this.beat%64,b=i%16,bar=i>>4,cr=[0,5,3,7][bar];if(b%8===0||(b===10&&bar%2))this.tone(135,.16,t,{v:.34,to:42});if(b%8===4)this.hiss(.1,t,1900,.11);if(b%2===0)this.hiss(.025,t,8500,.04);
+      if([0,3,6,10,12].includes(b))this.tone(root*2**(cr/12),st*2,t,{type:'triangle',v:.2});const m=[0,-1,2,-1,4,-1,2,3,-1,1,-1,4,-1,2,3,-1][(b+bar*2)%16];if(m>=0)this.tone(root*4*2**((scale[m]+(cr===7?0:cr)%12)/12),st*1.5,t,{type:'square',v:.022});this.beat++;this.next+=st;}}
+}

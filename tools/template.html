@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gamey Sims: hard, funny physics games in your browser</title>
+<meta name="description" content="Run, bounce, climb and crash through {{count}} 3D games on your phone or computer. Play the first minute of every one free, with no sign-up.">
+<meta name="theme-color" content="#1b0f3f"><link rel="canonical" href="{{url}}">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="img/icon.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Gamey Sims"><meta property="og:title" content="Gamey Sims: hard, funny physics games in your browser"><meta property="og:description" content="Pick a marble. Knock Grudge off the ring. First minute free, no sign-up."><meta property="og:url" content="{{url}}"><meta property="og:image" content="{{url}}img/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/londrina-solid-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin><script src="js/pass.js"></script><link rel="stylesheet" href="css/site.css">
+<script type="application/ld+json">{{ld}}</script>
+</head>
+<body>
+<div id="page">
+<a class="skip" href="#games">Skip to the games</a>
+<header class="top"><div class="in"><a class="brand" href="./"><img src="img/logo.svg" alt="" width="44" height="44">Gamey Sims</a>
+<nav aria-label="Main"><a class="keep" href="#games">Games</a><a href="#labs">Labs</a><a href="#pass">{{pass_name}}</a><a href="#questions">Questions</a><a class="keep" href="{{store}}">Store</a></nav></div></header>
+<main>
+<section class="pick"><div class="in">
+ <div class="lead"><div><h1>Knock Grudge off the ring</h1><p>Pick a marble. Heavier hits harder, lighter moves faster, and the physics is real.</p></div>
+ <div class="free"><img src="img/zip-face.webp" alt="" width="58" height="58"><div><b>First minute free</b><span>On every game. No sign-up, nothing to install.</span></div></div></div>
+ <div class="line" role="radiogroup" aria-label="Choose your marble">
+  <label class="mar" style="--c1:#ff8a1f"><input type="radio" name="hero" value="zip" checked><span class="art"><img src="img/zip.webp" alt="" width="640" height="600"></span><span class="tx"><span class="name">Zip</span><span>3.2 kg. Light, fast, easy to launch.</span></span></label>
+  <label class="mar" style="--c1:#4fa8e8"><input type="radio" name="hero" value="tonk"><span class="art"><img src="img/tonk.webp" alt="" width="640" height="600"></span><span class="tx"><span class="name">Tonk</span><span>8 kg. Slow, and very hard to move.</span></span></label>
+  <label class="mar" style="--c1:#9a5cf0"><input type="radio" name="hero" value="pogo"><span class="art"><img src="img/pogo.webp" alt="" width="640" height="600"></span><span class="tx"><span class="name">Pogo</span><span>4.4 kg. Bounces off everything.</span></span></label>
+  <div class="vs" aria-hidden="true">VS</div>
+  <div class="mar foe" style="--c1:#c8435e"><span class="art"><img src="img/grudge.webp" alt="" width="640" height="600"></span><span class="tx"><span class="name">Grudge</span><span>5 kg. Played by the computer.</span></span></div>
+ </div>
+ <div class="launch"><fieldset><legend>How hard?</legend><div class="seg"><label><input type="radio" name="level" value="easy"><span>Easy</span></label><label><input type="radio" name="level" value="normal" checked><span>Normal</span></label><label><input type="radio" name="level" value="hard"><span>Hard</span></label></div></fieldset>
+ <button class="btn go start" id="start"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.500v17a1 1 0 0 0 1.500.9l14-8.500a1 1 0 0 0 0-1.800l-14-8.500A1 1 0 0 0 5 3.500z"/></svg><span>Start the game</span></button>
+ <p class="note">First to three rounds wins. Works with a keyboard or a touch screen.</p></div>
+ <noscript><p>Ring Out needs JavaScript. Turn it on in your browser to play.</p></noscript>
+</div></section>
+
+<section class="sec" id="games"><div class="in"><div class="gh"><h2>{{count}} games. First minute free.</h2><label class="find"><span class="vh">Find a game</span><input id="find" type="search" placeholder="Find a game" autocomplete="off"></label></div>
+<div class="chips" role="group" aria-label="Kinds of game"><button aria-pressed="true" data-cat="">All</button>{{chips}}</div>
+<div class="cards" id="cards">{{games}}</div><p id="none" hidden>No game matches that. Try another word.</p><button class="btn" id="more" hidden>Show more games</button></div></section>
+
+<section class="light sec"><div class="in two">
+ <div><h2>How to play Ring Out</h2><dl class="keys">
+  <dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt><dd>Roll around. Arrow keys work too</dd>
+  <dt><kbd>Space</kbd></dt><dd>Dash. This is how you hit hard. A left click does the same</dd>
+  <dt><kbd>Shift</kbd></dt><dd>Hold to brace. You can’t roll, but you’re three times heavier</dd>
+  <dt><kbd>E</kbd></dt><dd>Your power. It fills up as you trade hits</dd>
+  <dt><kbd>P</kbd></dt><dd>Pause</dd></dl>
+  <p class="phone">On a phone, roll with the stick on the left and use the buttons on the right. The ring gets smaller twice, so don’t wait around.</p>
+  <h3 class="roc">Ring Out challenges</h3><ul class="chl" id="roch"><li><b>Shutout</b> Win without losing a round</li><li><b>Bare marble</b> Win without using your power</li><li><b>Big hit</b> Land a hit of 130 kg·m/s and win</li><li><b>Grudge match</b> Win on Hard</li><li><b>Whole gang</b> Win once with every marble</li></ul></div>
+ <div><h2>Their powers</h2><div class="pow">
+  <div><img style="--bg:#ffb566" src="img/zip-face.webp" alt="" width="84" height="84" loading="lazy"><div><h3>Zip: Bolt</h3><p>Shoots at Grudge at 24 metres a second.</p><small>Light things need speed: momentum is mass × velocity.</small></div></div>
+  <div><img style="--bg:#a9d5ff" src="img/tonk-face.webp" alt="" width="84" height="84" loading="lazy"><div><h3>Tonk: Ground Pound</h3><p>Jumps, lands, and a shockwave shoves Grudge away.</p><small>The closer he is, the bigger the push.</small></div></div>
+  <div><img style="--bg:#d9c0ff" src="img/pogo-face.webp" alt="" width="84" height="84" loading="lazy"><div><h3>Pogo: Spring Shell</h3><p>For a few seconds, hits on Pogo go back to whoever threw them.</p><small>A bouncy collision hands more speed back.</small></div></div>
+  <div><img style="--bg:#a5e6a8" src="img/grudge-face.webp" alt="" width="84" height="84" loading="lazy"><div><h3>Grudge: Big Pull</h3><p>Drags you in, then hits you. Brace when he starts to glow.</p></div></div>
+ </div></div>
+</div></section>
+
+<section class="pass" id="pass"><div class="in"><div class="tx"><h2>Every game, one {{pass_name}}</h2><p>Play all {{count}} games for as long as you like, plus every new one while you’re a member. {{pass_price}} a month, and you can cancel anytime.</p><a class="btn" href="{{pass_url}}">Get {{pass_name}}</a><p class="fine">On Gumroad it’s called Physics Arcade Pass.</p></div><img class="g" src="img/group.webp" alt="Tonk, Pogo and Zip, three cartoon marbles" width="1400" height="700" loading="lazy"></div></section>
+
+<section class="light sec" id="labs"><div class="in"><h2>Labs you can pull apart</h2><p class="sub">Simulators for classrooms and curious people. Download one, open it in any browser, and change everything. They work offline.</p><div class="labs">{{labs}}</div>
+{{downloads}}<div class="packline"><div><h3>{{pack_title}}</h3><p>{{pack_text}}</p></div><a class="btn" href="{{pack_buy}}">Get the pack, {{pack_price}}</a></div></div></section>
+
+<section class="sec" id="questions"><div class="in"><h2>Questions</h2><div class="qa">
+<details><summary>What’s free?</summary><p>The first minute of every game. It only counts while you’re playing, and a small clock shows what’s left. The Pendulum Wave Lab is free too: name any price, including zero.</p></details>
+<details><summary>What happens when my minute runs out?</summary><p>The game freezes where you are. Get {{pass_name}}, paste the key from your Gumroad receipt, and it carries on from that exact moment. The key works on up to three of your own devices.</p></details>
+<details><summary>I bought one game, not the pass. Does it still work?</summary><p>Yes. Your key still unlocks that game in full.</p></details>
+<details><summary>Will it run on my phone?</summary><p>Yes. The games run in any modern browser on a phone, tablet or computer. The labs are files you download, and they’re easiest to use on a computer or tablet.</p></details>
+<details><summary>Can I use these in class?</summary><p>Yes. The labs are built for lessons, and the Motion &amp; Forces pack comes with a teacher guide and worksheets. Please don’t pass on the files or your key.</p></details>
+<details><summary>How do I cancel {{pass_name}}?</summary><p>Use the membership link in your Gumroad receipt. You can cancel whenever you like.</p></details>
+<details><summary>What do you store about me?</summary><p>This site has no accounts, ads or trackers. Your progress, settings and unlocked games are saved in your own browser. When you buy something or enter a license key, Gumroad handles it.</p></details>
+</div></div></section>
+</main>
+<footer><div class="in"><div><a class="brand" href="./"><img src="img/logo.svg" alt="" width="44" height="44">Gamey Sims</a><p>Physics games and labs for the browser. Formerly Code Based Physics.</p></div><ul><li><a href="{{store}}">Gumroad store</a></li><li><a href="#games">Games</a></li><li><a href="#labs">Labs</a></li><li><a href="#questions">Questions</a></li></ul></div></footer>
+</div>
+<div id="stage" hidden></div>
+<script type="module" src="js/site.js"></script>
+</body></html>

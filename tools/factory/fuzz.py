@@ -1,0 +1,6 @@
+s=open('e2e.py').read().split("PLAY=")[0];exec(s)
+JS='''()=>{const z=zipUp;z.stop();document.querySelector('#gob').click();let bad=[],seed=5;const R=()=>(seed=seed*16807%2147483647)/2147483647;let ix=0,iz=0,h=0,hold=0;z.auto={drive(b){b.ix=ix;b.iz=iz;b.hold=h;if(hold){b.jump=.1;hold=0;}}};let A=z.auto;for(let i=0;i<60*300;i++){if(i%14===0){const a=R()*7;ix=Math.cos(a);iz=Math.sin(a);if(R()<.55)iz=1;h=R()<.6;hold=R()<.4;}z.auto={drive(b){b.ix=ix;b.iz=iz;b.hold=h;if(hold){b.jump=.1;hold=0;}}};z.step(1/60);const b=z.b;if(![b.x,b.y,b.z,b.vx,b.vy,b.vz].every(Number.isFinite)){bad.push('NaN '+i);break;}if(b.y<-40||b.y>400||Math.hypot(b.vx,b.vy,b.vz)>60){bad.push('escaped '+i+' '+b.y.toFixed(0));break;}if(z.mode==='end')document.querySelector('#end [data-a=again]').click();if(i%600===0){z.draw(.016);z.hud();}}return [z.falls,z.best.toFixed(0),bad]}'''
+with sync_playwright() as p:
+  b=p.chromium.launch(args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader'])
+  for s in sl:
+    c=b.new_context(viewport={'width':640,'height':360});g=c.new_page();er=[];g.on('pageerror',lambda e:er.append(str(e)[:160]));g.add_init_script('window.zipKeep=1');g.goto(U+s+'.html');g.wait_for_function('window.zipUp');print(s,g.evaluate(JS),er,flush=True);c.close()

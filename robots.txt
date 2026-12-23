@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sorenmckenzie73-lang.github.io/gamey-sims/sitemap.xml

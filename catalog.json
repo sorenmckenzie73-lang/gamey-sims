@@ -1,0 +1,191 @@
+{
+ "site": {
+  "name": "Gamey Sims",
+  "url": "https://sorenmckenzie73-lang.github.io/gamey-sims/",
+  "store": "https://sorenmckenzie3.gumroad.com",
+  "pass_url": "https://sorenmckenzie3.gumroad.com/l/arcade-pass",
+  "pass_price": "$15.99",
+  "pass_name": "Game Pass"
+ },
+ "games": [
+  {
+   "slug": "ballista-bastion",
+   "title": "Ballista Bastion",
+   "tagline": "Hold the castle with real projectile physics: set your angle and launch speed, beat the wind, and stop 24 Christmas sieges.",
+   "category": "Aim",
+   "tags": [
+    "projectile motion",
+    "tower defense",
+    "christmas",
+    "angle",
+    "launch speed",
+    "wind"
+   ],
+   "file": "ballista-bastion.html",
+   "thumb": "bb_card.jpg",
+   "product_id": "urvWbEQEcs5LkGZkTqL_IA==",
+   "buy": "https://sorenmckenzie3.gumroad.com/l/ballista-bastion",
+   "price": "$9",
+   "free": "First minute free",
+   "date": "2026-12-08"
+  },
+  {
+   "slug": "sky-courier",
+   "title": "Sky Courier",
+   "tagline": "Fly a tiny plane across an open archipelago: deliveries, ring trails, races and storms with real lift, drag and thermals.",
+   "category": "Flying",
+   "tags": [
+    "flight",
+    "lift",
+    "drag",
+    "open world",
+    "racing",
+    "arcade"
+   ],
+   "file": "sky-courier.html",
+   "thumb": "sc_card.jpg",
+   "product_id": "Y7VnBmpZuPDRNcSmpvB3fw==",
+   "buy": "https://sorenmckenzie3.gumroad.com/l/sky-courier",
+   "price": "$9",
+   "free": "First minute free",
+   "date": "2026-12-01"
+  },
+  {
+   "slug": "marble-run",
+   "title": "Marble Run Architect",
+   "tagline": "Place ramps, trampolines and bumpers, then drop the marble and let real physics do the rest.",
+   "category": "Puzzle",
+   "tags": [
+    "marble",
+    "ramps",
+    "bounce",
+    "friction",
+    "builder",
+    "puzzle"
+   ],
+   "file": "marble-run.html",
+   "thumb": "mr_card.jpg",
+   "product_id": "gtt1STJN6RuZVP-mOin2WQ==",
+   "buy": "https://sorenmckenzie3.gumroad.com/l/marble-run",
+   "price": "$9",
+   "free": "First minute free",
+   "date": "2026-12-01"
+  },
+  {
+   "slug": "gravity-slingshot",
+   "title": "Gravity Slingshot",
+   "tagline": "Bend your rocket's path around planets, moons, black holes and twin suns using real gravity.",
+   "category": "Space",
+   "tags": [
+    "space",
+    "black hole",
+    "orbit",
+    "inverse square",
+    "puzzle"
+   ],
+   "file": "gravity-slingshot.html",
+   "thumb": "gs_card.jpg",
+   "product_id": "fHhbDvBlIRMWl_qJ6foxtQ==",
+   "buy": "https://sorenmckenzie3.gumroad.com/l/gravity-slingshot",
+   "price": "$9",
+   "free": "First minute free",
+   "date": "2026-11-30"
+  }
+ ],
+ "next": null,
+ "downloads": [
+  {
+   "title": "Blob Gauntlet",
+   "text": "Six obstacle levels and 11 rival blobs. Downloads once, then plays offline.",
+   "price": "$5",
+   "buy": "https://sorenmckenzie3.gumroad.com/l/blob-gauntlet"
+  }
+ ],
+ "labs": [
+  {
+   "sim": "pendulum",
+   "title": "Pendulum Wave Lab",
+   "text": "Pendulums drift apart into waves, then snap back into line.",
+   "price": "Free",
+   "buy": "https://sorenmckenzie3.gumroad.com/l/pendulum-wave-lab"
+  },
+  {
+   "sim": "collision",
+   "title": "Collision Lab",
+   "text": "Crash two carts and track momentum and energy.",
+   "price": "$7",
+   "buy": "https://sorenmckenzie3.gumroad.com/l/collision-lab"
+  },
+  {
+   "sim": "projectile",
+   "title": "Projectile Launcher",
+   "text": "Set the launch and follow the path.",
+   "price": "$7",
+   "buy": "https://sorenmckenzie3.gumroad.com/l/projectile-launcher"
+  },
+  {
+   "sim": "orbit",
+   "title": "Orbit Sandbox",
+   "text": "Gravity and planets, yours to rearrange.",
+   "price": "$7",
+   "buy": "https://sorenmckenzie3.gumroad.com/l/orbit-sandbox"
+  },
+  {
+   "sim": "spring",
+   "title": "Spring & Mass Lab",
+   "text": "Simple harmonic motion you can stretch.",
+   "price": "$6",
+   "buy": "https://sorenmckenzie3.gumroad.com/l/spring-mass-lab"
+  },
+  {
+   "sim": "chaos",
+   "title": "Double Pendulum Chaos",
+   "text": "Start two almost the same. Watch them disagree.",
+   "price": "$7",
+   "buy": "https://sorenmckenzie3.gumroad.com/l/double-pendulum-chaos"
+  },
+  {
+   "sim": "lens",
+   "title": "Lens Ray Bench",
+   "text": "Ray diagrams for thin lenses.",
+   "price": "$7",
+   "buy": "https://sorenmckenzie3.gumroad.com/l/lens-ray-bench"
+  },
+  {
+   "sim": "circuit",
+   "title": "Circuit Lab",
+   "text": "Series and parallel circuits.",
+   "price": "$7",
+   "buy": "https://sorenmckenzie3.gumroad.com/l/circuit-lab"
+  },
+  {
+   "sim": "gas",
+   "title": "Gas Particles",
+   "text": "Heat it, squeeze it, and measure the pressure.",
+   "price": "$7",
+   "buy": "https://sorenmckenzie3.gumroad.com/l/gas-particles"
+  }
+ ],
+ "pack": {
+  "title": "Motion & Forces Simulation Pack",
+  "text": "Five labs with a teacher guide and worksheets.",
+  "price": "$17",
+  "buy": "https://sorenmckenzie3.gumroad.com/l/motion-forces-pack"
+ },
+ "note": "Factory games come from g/*.json and get their page, card and place on the home page by themselves. \"games\" here lists only the hand-made ones. \"front\" orders the first cards.",
+ "front": [
+  "stickman-sprint",
+  "evolve-island",
+  "zip-up",
+  "soda-rising",
+  "rush-hour",
+  "moon-hop",
+  "slippery-snow",
+  "dont-stop",
+  "windy-rooftops",
+  "pirate-planks",
+  "lights-out",
+  "cant-stop-bouncing",
+  "rolling-pins"
+ ]
+}

@@ -1,0 +1,22 @@
+# For any Claude working on Gamey Sims
+
+This repository is the live website. Everything on `main` goes public at the address in `catalog.json`. Read `README.md` too: it has the game factory and the list of things that must not change.
+
+## Add a product
+All product listings live in `catalog.json`. Copy an existing entry, change it, then run `node tools/build.mjs`.
+- **A download sold on Gumroad:** add to `downloads` with `title`, `text`, `price`, `buy` (the Gumroad link).
+- **A physics lab:** add to `labs` with `sim`, `title`, `text`, `price`, `buy`. `sim` must be a preview that `js/site.js` already draws, or add a new one there.
+- **A hand-made game:** put its `.html` file and cover picture here and add it to `games`. Load `js/pass.js` first in its `<head>` and call `GSPass.game({...})`, as `ballista-bastion.html` does, so it gets the free minute and the pass.
+- **A factory game:** follow `README.md`. It needs no entry in `catalog.json`. Add its slug to `front` to move it up the page.
+
+Never invent a price or a link: use what is on the Gumroad product page. The product must exist on Gumroad first.
+
+## Before you push
+1. `git pull` first. Another Claude may have pushed since you started. Never force-push.
+2. Run `node tools/build.mjs` and open `index.html` and the new page through a local server. Check a phone width as well.
+3. Commit only the files you meant to change, with a message that says what was added.
+
+## Never
+- Put passwords, keys or customer details in this repository. It is public.
+- Change `product_id` values, game file names, or the storage name `cbp-arcade-lic-v1`: customers' unlocked games depend on them.
+- Edit `index.html` or a factory game's page by hand. The build overwrites them.

@@ -1,6 +1,6 @@
 import os
 ROOT=os.environ.get('SITE','/home/claude/site');T=open(ROOT+'/tools/game.html').read();head=T[:T.index('<body')]
-for k,v in {'{{title}}':'Near Miss','{{tag}}':'Drive fast, pass close and don’t touch anything. 24 jobs, eight cars to tune and paint, traffic, snow, night rain and police.','{{hook}}':'So close. Do it again.','{{url}}':'https://sorenmckenzie73-lang.github.io/gamey-sims/','{{slug}}':'near-miss'}.items():head=head.replace(k,v)
+for k,v in {'{{title}}':'Near Miss','{{tag}}':'You get paid for every car you nearly hit. There are 24 jobs, eight cars to tune and paint, and the police turn up.','{{hook}}':'Miss the truck by an inch. Get paid for it.','{{url}}':'https://sorenmckenzie73-lang.github.io/gamey-sims/','{{slug}}':'near-miss'}.items():head=head.replace(k,v)
 head=head.replace('</head>','''<style>
 #menu h1{color:#ff5a5f;--ol:#4a0d2a}.mbox{max-width:430px}.gar{display:grid;gap:9px;width:100%}.gn{display:flex;align-items:center;gap:10px}.gn button{width:48px;height:48px;border:4px solid #1a0f38;border-radius:12px 17px 11px 16px;background:#fff;font:900 26px/1 Londrina,Rubik;cursor:pointer;color:#1a0f38}.gn b{font:900 32px/1 Londrina,Rubik;min-width:190px;text-align:center}.cs{font:900 30px Londrina,Rubik;color:#5dff7a}
 #sts{display:grid;grid-template-columns:auto 1fr auto 1fr;gap:5px 10px;font-size:14.500px;align-items:center}#sts i{height:11px;border:3px solid #1a0f38;border-radius:7px;background:linear-gradient(90deg,#ffd23f var(--v),#ffffff33 0)}

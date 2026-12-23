@@ -38,3 +38,8 @@ Robots find faults; they can't say if a game is fun. Never call a game "4 or 5 s
 
 ## Crash guard
 `js/pass.js` protects every game: a bad frame is skipped, the spot is saved every 5 seconds while playing, and if the 3D picture is lost the player gets one button to carry on. A new game must pass `live` and `onHold` (its save) to `GSPass.game`.
+
+## Sound human, look hand-made
+Run the Humanizer skill over any new wording. On this site that means: say one odd, specific thing about the game instead of listing features; no rows of short dramatic fragments ("One ball. One chain."), no "not X but Y", no lists of three by habit, no closing line that repeats the point, no dashes as glue. Jokes are welcome when they are about the game.
+For pictures: ink outlines and pencil shading from `ink.js`, uneven corners on buttons, Londrina Solid for headings. No gradient cards, no glow, no emoji, no stock icon rows.
+The About page says the games are made with AI tools. Keep it: it is true, and players must not be told otherwise.

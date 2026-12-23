@@ -1,10 +1,10 @@
 <!doctype html>
-<!-- BALLISTA BASTION · © Gamey Sims · Single-file offline edition. Personal use. -->
+<!-- BALLISTA BASTION, © Gamey Sims, Single-file offline edition. Personal use. -->
 <html lang="en"><head><meta charset="utf-8"><!--gs--><script>window.GSCFG={"home":"https://sorenmckenzie73-lang.github.io/gamey-sims/","hosts":["sorenmckenzie73-lang.github.io"],"api":"https://gamey-sims.sorenmckenzie73.workers.dev","gid":"730282442311-p50fm0su76ern490ivu1j7v332rh9mp7.apps.googleusercontent.com"}</script><script src="js/pass.js?v=fa87a2a6"></script><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><meta name="theme-color" content="#3b2a5c">
 <title>Ballista Bastion | Gamey Sims</title><meta name="description" content="Hold the castle with real projectile physics: set your angle and launch speed, beat the wind, and stop 24 Christmas sieges."><link rel="canonical" href="https://sorenmckenzie73-lang.github.io/gamey-sims/ballista-bastion.html">
 <style>
 :root{--ink:#10141f;--panel:rgba(20,16,40,.8);--line:rgba(255,255,255,.2);--txt:#f7f4ff;--soft:#d4cbe8;--mint:#5dffb0;--gold:#ffd23f;--coral:#ff6b5c;--sky:#7fd8ff;--pink:#ff7ad9;--sb:env(safe-area-inset-bottom,0px);--st:env(safe-area-inset-top,0px);--sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px)}
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#241a3d;color:var(--txt);font-family:"Inter Display","Inter",system-ui,-apple-system,"Segoe UI",sans-serif;user-select:none;-webkit-user-select:none;overscroll-behavior:none}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#241a3d;color:var(--txt);font-family:Rubik,system-ui,-apple-system,"Segoe UI",sans-serif;user-select:none;-webkit-user-select:none;overscroll-behavior:none}
 button{font:inherit;font-weight:900;color:var(--ink);background:#f7f4ff;border:3px solid var(--ink);border-radius:16px;min-height:48px;padding:8px 16px;cursor:pointer;box-shadow:0 5px 0 rgba(0,0,0,.4);touch-action:manipulation}
 button:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.4)}button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}button:disabled{opacity:.45;cursor:default}.go{background:var(--mint)}.gold{background:var(--gold)}.ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5);box-shadow:none}
 #cv{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}.hidden{display:none!important}
@@ -64,7 +64,7 @@ button:active{transform:translateY(4px);box-shadow:inset 0 -3px 0 rgba(16,20,31,
 .menu button{border-radius:18px}
 #mapTop .pnl{background:linear-gradient(#3b3070,#251c4a);border:3px solid #10141f;box-shadow:0 4px 0 #10141f;color:#fff}
 .pnl{border-radius:16px}
-</style></head><body>
+</style><link rel="stylesheet" href="engine/old.css?v=fd58f22f"></head><body>
 <canvas id="cv"></canvas>
 <div id="hud" class="hidden">
  <div id="hTop" class="pnl"><div><small>GOLD</small><b id="hGold">0</b></div><div><small>SCORE</small><b id="hScore">0</b></div><div><small>WALL</small><b id="hWall">100%</b></div></div>
@@ -75,7 +75,7 @@ button:active{transform:translateY(4px);box-shadow:inset 0 -3px 0 rgba(16,20,31,
  <div id="pups" class="pnl"></div>
 </div>
 <div id="title" class="screen">
- <div class="eye">GAMEY SIMS · PROJECTILE DEFENSE</div>
+ <div class="eye">GAMEY SIMS, PROJECTILE DEFENSE</div>
  <h1>BALLISTA<span>BASTION</span></h1>
  <p>Hold the castle. Aim, set your launch speed and let gravity do the rest. Every shot follows real projectile motion.</p>
  <div class="menu">
@@ -96,7 +96,7 @@ button:active{transform:translateY(4px);box-shadow:inset 0 -3px 0 rgba(16,20,31,
 <script>
 'use strict';
 /* ====================================================================================
-   BALLISTA BASTION — projectile-motion castle defense.
+   BALLISTA BASTION, projectile-motion castle defense.
    World units are metres (y up). Gravity g = 9.8 m/s². No air drag on most ammo, so the
    flight is a true parabola: x = v·cosθ·t, y = v·sinθ·t − ½gt². Wind adds a constant
    horizontal acceleration. Impact damage scales with kinetic energy (∝ v²).
@@ -176,7 +176,7 @@ const isLocked=lv=>lv.id>=FREE_N&&!full&&!(CH&&CH.lv===lv);
 function unlockedNode(lv){if(lv.id===0)return true;const L=lv.land,i=lv.node;if(i===0)return !!save.stars[(L-1)*8+7];return PRE[i].some(p=>save.stars[L*8+p]);}
 function dailyLevel(dateStr){const ds=dateStr||new Date().toISOString().slice(0,10);let h=0;for(const c of ds)h=(h*31+c.charCodeAt(0))|0;const rng=mulberry(h);const L=Math.floor(rng()*3);const waves=[];
  for(let w=0;w<4;w++){const list=[];const n=10+w*4;for(let j=0;j<n;j++){const r=rng();list.push([r<.25?'runner':r<.45?'shield':r<.55?'balloon':j%8===7?'ram':j%10===9?'catapult':'grunt',j*(2.2-w*.25)+rng()]);}if(w===3)list.push(['tower',6]);waves.push(list);}
- return{id:'daily',daily:true,date:ds,land:L,node:0,name:'DAILY SIEGE · '+ds,waves,wind:+((rng()-.5)*2.4).toFixed(2),seed:h,hp:1.35};}
+ return{id:'daily',daily:true,date:ds,land:L,node:0,name:'DAILY SIEGE, '+ds,waves,wind:+((rng()-.5)*2.4).toFixed(2),seed:h,hp:1.35};}
 let CH=null;(function(){const c=Q.get('challenge');if(!c)return;const m=c.match(/^(\d+)-(\d+)$/);if(!m)return;const lv=LEVELS[+m[1]-1];if(lv)CH={lv,score:+m[2]};})();
 
 /* ---------------- game state ---------------- */
@@ -214,7 +214,7 @@ function stepProjectile(p,dt){p.vx+=S.wind*dt;p.vy-=G*dt;p.x+=p.vx*dt;p.y+=p.vy*
  if(p.x>WORLD_W+40||p.x<-20)p.dead=true;}
 function impactSpeed(p){return Math.hypot(p.vx,p.vy);}
 function damage(e,p,direct){const v=impactSpeed(p),k=p.am.k==='bolt'||p.am.k==='bomblet'?1:clamp((v/26)*(v/26),.45,2.6);let d=p.am.dmg*k;
- if(ET[e.t].shield&&direct){const angDown=Math.atan2(-p.vy,Math.abs(p.vx))*180/Math.PI;if(angDown<38){d*=.2;floatTxt(e.x,e.y+e.h+1.2,'BLOCKED · lob it higher','#9fd3ff');SFX.block();}}
+ if(ET[e.t].shield&&direct){const angDown=Math.atan2(-p.vy,Math.abs(p.vx))*180/Math.PI;if(angDown<38){d*=.2;floatTxt(e.x,e.y+e.h+1.2,'BLOCKED, lob it higher','#9fd3ff');SFX.block();}}
  hurt(e,d,p);S.lastHitV=v;}
 function hurt(e,d,p){if(e.dead)return;e.hp-=d;e.hitT=.12;S.hits++;floatTxt(e.x+rnd(-.5,.5),e.y+e.h+.6,Math.round(d)+'',d>60?'#ffd23f':'#fff');
  if(e.hp<=0){e.dead=true;const et=ET[e.t];const g=Math.round(et.gold*(1+.15*save.up.gold));S.gold+=g;S.kills++;S.comboT=1.6;S.combo++;const mult=1+Math.min(4,Math.floor(S.combo/3))*.25;S.score+=Math.round(et.pts*mult);
@@ -366,7 +366,7 @@ function render(){const c=ctx,L=LANDS[S.lv.land],z=S.cam.z;c.save();if(S.shake>0
  if(S.wind){const fx=wx(WALL_X-3),fy=wy(WALL_TOP+8);c.strokeStyle='#10141f';c.lineWidth=3;c.beginPath();c.moveTo(fx,fy+z*4);c.lineTo(fx,fy);c.stroke();const len=z*(1+Math.abs(S.wind)*1.4),dir=Math.sign(S.wind);c.fillStyle='#ff6b5c';c.beginPath();c.moveTo(fx,fy);c.quadraticCurveTo(fx+dir*len*.5,fy+Math.sin(S.t*8)*3,fx+dir*len,fy+z*.6);c.lineTo(fx,fy+z*1.3);c.fill();c.stroke();}
  // offscreen enemies: edge markers with distance
  const off=S.noRadar?[]:S.en.filter(e=>wx(e.x)>W+4);if(off.length){const n=off.reduce((a,e)=>a.x<e.x?a:e);const y=clamp(wy(n.y+n.h/2),H*.3,H*.7);c.fillStyle='rgba(255,107,92,.92)';c.strokeStyle='#10141f';c.lineWidth=3;c.beginPath();c.moveTo(W-8,y);c.lineTo(W-30,y-14);c.lineTo(W-30,y+14);c.closePath();c.fill();c.stroke();
-  c.font='900 13px Inter,system-ui';c.textAlign='right';c.lineWidth=4;c.strokeText(Math.round(n.x-BAL.x)+' m · '+off.length,W-36,y+5);c.fillStyle='#fff';c.fillText(Math.round(n.x-BAL.x)+' m · '+off.length,W-36,y+5);}
+  c.font='900 13px Inter,system-ui';c.textAlign='right';c.lineWidth=4;c.strokeText(Math.round(n.x-BAL.x)+' m, '+off.length,W-36,y+5);c.fillStyle='#fff';c.fillText(Math.round(n.x-BAL.x)+' m, '+off.length,W-36,y+5);}
  c.restore();fallSnow(c,W,H,S.t,L.night?110:80);drawRadar(c);c.save();
  c.restore();}
 function drawRadar(c){if(S.demo||S.noRadar)return;const w=Math.min(380,W*.36),x0=W/2-w/2,y0=(W<=760||H<=500?80:84)+(parseFloat(getComputedStyle(document.body).getPropertyValue('--st'))||0);c.fillStyle='rgba(20,16,40,.72)';c.beginPath();c.roundRect(x0-8,y0-7,w+16,22,10);c.fill();
@@ -548,8 +548,8 @@ function drawAimPreview(c,z){if(S.done)return;const am=availAmmo()[ammoSel];cons
 /* ---------------- HUD ---------------- */
 function buildAmmoBar(){const el=$('ammo');const av=availAmmo();el.innerHTML='';av.forEach((a,i)=>{const b=document.createElement('button');b.innerHTML=`<kbd>${i+1}</kbd>${a.ico}<small>${a.name}</small>`;if(i===ammoSel)b.classList.add('sel');b.title=a.tip;b.addEventListener('pointerdown',e=>{e.stopPropagation();ammoSel=i;buildAmmoBar();SFX.click();if(av.length>1)coachStep('ammo');});el.appendChild(b);});}
 function hud(){if(!S)return;$('hGold').textContent=save.gold+S.gold;$('hScore').textContent=S.score;$('hWall').textContent=Math.max(0,Math.round(S.wall/S.wallMax*100))+'%';$('hWall').style.color=S.wall/S.wallMax<.35?'var(--coral)':'';
- $('hWTop').textContent=S.mode==='endless'?'ENDLESS SIEGE':S.mode==='daily'?'DAILY SIEGE':(S.lv.id+1)+' · '+S.lv.name;
- const left=S.en.length+S.queue.filter(q=>!q.s).length;$('hWTxt').textContent=S.mode==='endless'?`Wave ${S.wave+1} · ${left} left`:`Wave ${S.wave+1} / ${S.lv.waves.length} · ${left} left`;$('hWBar').style.width=(100*(1-left/Math.max(1,S.waveTotal)))+'%';
+ $('hWTop').textContent=S.mode==='endless'?'ENDLESS SIEGE':S.mode==='daily'?'DAILY SIEGE':(S.lv.id+1)+', '+S.lv.name;
+ const left=S.en.length+S.queue.filter(q=>!q.s).length;$('hWTxt').textContent=S.mode==='endless'?`Wave ${S.wave+1}, ${left} left`:`Wave ${S.wave+1} / ${S.lv.waves.length}, ${left} left`;$('hWBar').style.width=(100*(1-left/Math.max(1,S.waveTotal)))+'%';
  const deg=Math.round(aim.ang*180/Math.PI),am=availAmmo()[ammoSel],v=aim.v*am.vm;$('aAng').textContent=deg+'°';$('aSpd').textContent=v.toFixed(1)+' m/s';$('aRng').textContent=Math.round(v*v*Math.sin(2*aim.ang)/G)+' m';
  $('aWind').textContent=S.wind?(S.wind>0?'→ ':'← ')+Math.abs(S.wind).toFixed(1)+' m/s²':'calm';
  const p=$('pups');p.innerHTML=Object.keys(S.pups).map(k=>`<span>${PU[k][0]} ${PU[k][1]} ${Math.ceil(S.pups[k])}s</span>`).join('');}
@@ -577,14 +577,14 @@ $('bEndless').onclick=()=>{SFX.unlock();startBattle({id:'endless',land:CH?0:Math
 $('bDaily').onclick=()=>{SFX.unlock();startBattle(dailyLevel(RECORD&&Q.get('date')?Q.get('date'):null),{mode:'daily'});};
 $('bShop').onclick=()=>{SFX.click();shopModal();};$('mapShop').onclick=()=>{SFX.click();shopModal();};$('mapBack').onclick=()=>{SFX.click();show('title');mode='title';refreshTitle();};
 function refreshTitle(){$('bSound').textContent='SOUND: '+(save.sound?'ON':'OFF');const st=Object.values(save.stars).reduce((a,b)=>a+b,0);const H_=AL&&AL.holder();
- $('foot').innerHTML=`🪙 ${save.gold} gold · ★ ${st}/72 stars · best endless: wave ${save.endless}`+(full?(H_?` · <b style="color:var(--mint)">Unlocked</b> (${H_.email})`:' · <b style="color:var(--mint)">Full game</b>'):` · first minute free · <a href="#" id="unl" style="color:var(--gold)">unlock all 24</a>`);
- const u=$('unl');if(u)u.onclick=e=>{e.preventDefault();unlockModal('');};$('campSub').textContent=`★ ${st}/72 · 24 sieges across 3 lands`;}
+ $('foot').innerHTML=`🪙 ${save.gold} gold, ★ ${st}/72 stars, best endless: wave ${save.endless}`+(full?(H_?`, <b style="color:var(--mint)">Unlocked</b> (${H_.email})`:', <b style="color:var(--mint)">Full game</b>'):`, first minute free, <a href="#" id="unl" style="color:var(--gold)">unlock all 24</a>`);
+ const u=$('unl');if(u)u.onclick=e=>{e.preventDefault();unlockModal('');};$('campSub').textContent=`★ ${st}/72, 24 sieges across 3 lands`;}
 const UPICO={"power": "<svg viewBox=\"0 0 40 40\"><path d=\"M6 30 L26 10 M26 10 L18 10 M26 10 L26 18\" stroke=\"#10141f\" stroke-width=\"7\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M6 30 L26 10 M26 10 L18 10 M26 10 L26 18\" stroke=\"#ff8a2a\" stroke-width=\"3.5\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"31\" cy=\"31\" r=\"5\" fill=\"#ffd23f\" stroke=\"#10141f\" stroke-width=\"2.5\"/></svg>", "reload": "<svg viewBox=\"0 0 40 40\"><circle cx=\"20\" cy=\"21\" r=\"14\" fill=\"#fff\" stroke=\"#10141f\" stroke-width=\"3\"/><path d=\"M20 21 L20 11 M20 21 L27 25\" stroke=\"#10141f\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><rect x=\"16\" y=\"2\" width=\"8\" height=\"5\" rx=\"2\" fill=\"#e8202a\" stroke=\"#10141f\" stroke-width=\"2\"/></svg>", "wall": "<svg viewBox=\"0 0 40 40\"><g stroke=\"#10141f\" stroke-width=\"2.5\"><rect x=\"3\" y=\"10\" width=\"16\" height=\"9\" fill=\"#c9b79c\"/><rect x=\"21\" y=\"10\" width=\"16\" height=\"9\" fill=\"#b39c7d\"/><rect x=\"3\" y=\"21\" width=\"9\" height=\"9\" fill=\"#b39c7d\"/><rect x=\"14\" y=\"21\" width=\"12\" height=\"9\" fill=\"#c9b79c\"/><rect x=\"28\" y=\"21\" width=\"9\" height=\"9\" fill=\"#c9b79c\"/></g><path d=\"M3 10 Q8 5 13 9 Q18 4 23 9 Q29 4 37 10\" fill=\"#fff\" stroke=\"#10141f\" stroke-width=\"2\"/></svg>", "spotter": "<svg viewBox=\"0 0 40 40\"><path d=\"M3 20 Q20 4 37 20 Q20 36 3 20Z\" fill=\"#fff\" stroke=\"#10141f\" stroke-width=\"3\"/><circle cx=\"20\" cy=\"20\" r=\"7\" fill=\"#3a8bff\" stroke=\"#10141f\" stroke-width=\"2.5\"/><circle cx=\"18\" cy=\"18\" r=\"2\" fill=\"#fff\"/></svg>", "archers": "<svg viewBox=\"0 0 40 40\"><path d=\"M10 4 Q30 20 10 36\" fill=\"none\" stroke=\"#10141f\" stroke-width=\"6\"/><path d=\"M10 4 Q30 20 10 36\" fill=\"none\" stroke=\"#b97b3a\" stroke-width=\"3\"/><path d=\"M10 4 L10 36\" stroke=\"#10141f\" stroke-width=\"1.5\"/><path d=\"M6 20 L34 20\" stroke=\"#10141f\" stroke-width=\"3\"/><path d=\"M34 20 L28 16 L28 24Z\" fill=\"#10141f\"/></svg>", "gold": "<svg viewBox=\"0 0 40 40\"><circle cx=\"20\" cy=\"20\" r=\"15\" fill=\"#ffd23f\" stroke=\"#10141f\" stroke-width=\"3\"/><circle cx=\"20\" cy=\"20\" r=\"9.5\" fill=\"none\" stroke=\"#c0700a\" stroke-width=\"2.5\"/><path d=\"M13 12 Q16 9 19 11\" stroke=\"#fff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>"};
 function shopModal(){const items=UPS.map(u=>{const l=save.up[u.k],max=l>=u.max,c=upCost(u);return `<button data-k="${u.k}" ${max||save.gold<c?'disabled':''}>${UPICO[u.k]||''}${u.name}<small>${u.d}</small><small>${max?'MAXED':c+' gold'}</small><div class="pips">${Array.from({length:u.max},(_,i)=>`<i class="${i<l?'on':''}"></i>`).join('')}</div></button>`;}).join('');
  modal(`<div class="eye">ARMORY</div><h2>Upgrades</h2><p>🪙 ${save.gold} gold. Earn gold by defeating enemies, then spend it here.</p><div class="shop">${items}</div><div class="row"><button class="go" id="shopX">DONE</button></div>`);
  $('box').querySelectorAll('.shop button').forEach(b=>b.onclick=()=>{const u=UPS.find(x=>x.k===b.dataset.k);const c=upCost(u);if(save.gold>=c&&save.up[u.k]<u.max){save.gold-=c;save.up[u.k]++;persist();SFX.coin();shopModal();refreshTitle();if(window.mapOpen)drawMap();}});$('shopX').onclick=()=>{closeModal();refreshTitle();if(window.mapOpen)drawMap();};}
 function unlockModal(msg){const pass=AL?AL.PASS_URL:'#';modal(`<div class="eye">FULL GAME</div><h2>Unlock all 24 sieges</h2><p>${msg||''} Your first minute is free. The full game has all 24 sieges, 3 bosses and all 6 ammo types.</p>
- <div class="row"><a class="lnk go" href="${pass}" target="_blank" rel="noopener">ARCADE PASS<small>Every game + new ones weekly · $15.99/mo</small></a><a class="lnk" href="${GAME_URL}" target="_blank" rel="noopener">BUY THIS GAME<small>$9 one time</small></a></div>
+ <div class="row"><a class="lnk go" href="${pass}" target="_blank" rel="noopener">ARCADE PASS<small>Every game + new ones weekly, $15.99/mo</small></a><a class="lnk" href="${GAME_URL}" target="_blank" rel="noopener">BUY THIS GAME<small>$9 one time</small></a></div>
  <p style="margin-top:14px">Already bought it? Paste the licence key from your Gumroad receipt:</p><input id="licKey" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" autocomplete="off"><p id="licMsg" style="color:var(--coral)"></p>
  <div class="row"><button class="go" id="licGo">UNLOCK</button><button class="ghost" id="licNo">NOT NOW</button></div><p style="font-size:12px">Your key works on up to ${AL?AL.MAXDEV:3} of your own devices.</p>`);
  $('licNo').onclick=closeModal;$('licGo').onclick=async()=>{if(!AL){$('licMsg').textContent='Licence check unavailable offline.';return;}$('licMsg').style.color='var(--soft)';$('licMsg').textContent='Checking…';const e=await AL.activate($('licKey').value);if(e){$('licMsg').style.color='var(--coral)';$('licMsg').textContent=e;}else{full=true;$('licMsg').style.color='var(--mint)';$('licMsg').textContent='Unlocked! Enjoy all 24 sieges.';setTimeout(()=>{closeModal();refreshTitle();if(window.mapOpen)drawMap();},900);}};}
@@ -640,17 +640,17 @@ function drawMap(){const mc=$('mapCv'),c=mc.getContext('2d'),w=innerWidth,h=inne
     for(let k=0;k<3;k++)star5(c,x+(k-1)*s*.55,ry,s*.24,k<st?'#ffd23f':'#2a3a30');}
    mapHit.push({x,y,r:s+10,lv,open});}
   c.restore();c.fillStyle='#10141f';c.fillRect(0,y0+bandH-2,w,3);}
- $('mapInfo').innerHTML=`<b>${save.gold}</b> gold · <b>${Object.values(save.stars).reduce((a,b)=>a+b,0)}</b>/72 stars · tap a siege`;}
+ $('mapInfo').innerHTML=`<b>${save.gold}</b> gold, <b>${Object.values(save.stars).reduce((a,b)=>a+b,0)}</b>/72 stars, tap a siege`;}
 $('mapCv').addEventListener('pointerdown',e=>{const h=mapHit.find(n=>Math.hypot(n.x-e.clientX,n.y-e.clientY)<n.r);if(!h)return;SFX.unlock();SFX.click();
  if(!h.open){toast('🔒 LOCKED','win the siege before it first');return;}if(isLocked(h.lv)){unlockModal('This siege is part of the full game.');return;}levelModal(h.lv);});
 function levelModal(lv){const st=save.stars[lv.id]||0,types=[...new Set(lv.waves.flat().map(q=>q[0]))];
- modal(`<div class="eye">${LANDS[lv.land].name} · SIEGE ${lv.id+1}</div><h2>${lv.name}</h2><div class="stars">${'★'.repeat(st)}${'☆'.repeat(3-st)}</div>
- <p>${lv.waves.length} waves · wind ${lv.wind?(lv.wind>0?'→ ':'← ')+Math.abs(lv.wind)+' m/s²':'calm'} · enemies: ${types.map(t=>t==='golem'?'<b>BOSS</b>':t).join(', ')}</p>${save.best[lv.id]?`<p>Best score: <b>${save.best[lv.id]}</b></p>`:''}
- <p style="font-size:13px">★ survive · ★★ wall above 40% · ★★★ wall above 80%</p><div class="row"><button class="go" id="lvGo">DEFEND!</button><button class="ghost" onclick="closeModal()">BACK</button></div>`);$('lvGo').onclick=()=>{closeModal();startBattle(lv,{mode:'campaign'});};}
+ modal(`<div class="eye">${LANDS[lv.land].name}, SIEGE ${lv.id+1}</div><h2>${lv.name}</h2><div class="stars">${'★'.repeat(st)}${'☆'.repeat(3-st)}</div>
+ <p>${lv.waves.length} waves, wind ${lv.wind?(lv.wind>0?'→ ':'← ')+Math.abs(lv.wind)+' m/s²':'calm'}, enemies: ${types.map(t=>t==='golem'?'<b>BOSS</b>':t).join(', ')}</p>${save.best[lv.id]?`<p>Best score: <b>${save.best[lv.id]}</b></p>`:''}
+ <p style="font-size:13px">★ survive, ★★ wall above 40%, ★★★ wall above 80%</p><div class="row"><button class="go" id="lvGo">DEFEND!</button><button class="ghost" onclick="closeModal()">BACK</button></div>`);$('lvGo').onclick=()=>{closeModal();startBattle(lv,{mode:'campaign'});};}
 
 /* ---------------- battle flow ---------------- */
 function startBattle(lv,opts){closeModal();window.__mute=false;newBattle(lv,opts);mode='battle';show('battle');paused=false;window.mapOpen=false;coachStart();
- const intro=opts.mode==='endless'?['ENDLESS SIEGE','hold as long as you can']:opts.mode==='daily'?['DAILY SIEGE',lv.date]:[lv.name.toUpperCase(),LANDS[lv.land].name+' · '+lv.waves.length+' waves'];toast(intro[0],intro[1]);
+ const intro=opts.mode==='endless'?['ENDLESS SIEGE','hold as long as you can']:opts.mode==='daily'?['DAILY SIEGE',lv.date]:[lv.name.toUpperCase(),LANDS[lv.land].name+', '+lv.waves.length+' waves'];toast(intro[0],intro[1]);
  if(CH&&CH.lv===lv)setTimeout(()=>toast('CHALLENGE','beat '+CH.score+' points'),1900);}
 function pause(on){if(!S||S.done)return;paused=on;if(on){modal(`<div class="eye">PAUSED</div><h2>${S.mode==='campaign'?S.lv.name:S.mode==='daily'?'Daily Siege':'Endless Siege'}</h2>${howHTML().split('<h2>Hold the castle</h2>')[1]}<div class="row"><button class="go" id="pRes">RESUME</button><button class="ghost" id="pRetry">RESTART</button><button class="ghost" id="pQuit">QUIT</button></div>`);
  $('pRes').onclick=()=>pause(false);$('pRetry').onclick=()=>{const lv=S.lv,m=S.mode;closeModal();startBattle(lv,{mode:m});};$('pQuit').onclick=()=>{closeModal();quit();};}else closeModal();}
@@ -660,7 +660,7 @@ function resultModal(){const win=S.win,lv=S.lv,acc=S.shots?Math.round(100*S.hits
  const nextLv=S.mode==='campaign'&&win?LEVELS.find(l=>!save.stars[l.id]&&unlockedNode(l)&&!isLocked(l)):null;
  const lockedNext=S.mode==='campaign'&&win&&!full&&lv.id>=FREE_N-1;
  modal(`<div class="eye">${S.mode==='endless'?'ENDLESS SIEGE':S.mode==='daily'?'DAILY SIEGE':'SIEGE '+(lv.id+1)}</div><h2>${S.mode==='endless'?'Reached wave '+(S.wave+1):win?'Castle held!':'The wall fell'}</h2>${win&&S.mode!=='endless'?`<div class="stars">${'★'.repeat(S.stars)}${'☆'.repeat(3-S.stars)}</div>`:''}
- <p>Score <b>${S.score}</b> · ${S.kills} defeated · ${S.shots} shots · 🪙 +${S.gold} gold</p>${ch}
+ <p>Score <b>${S.score}</b>, ${S.kills} defeated, ${S.shots} shots, 🪙 +${S.gold} gold</p>${ch}
  ${win?'':'<p>Tip: lob high shots over shields, and use the distance markers to judge range.</p>'}
  ${lockedNext?'<p>Unlock the full game for 18 more sieges, 3 bosses and every ammo type.</p>':''}
  <div class="row">${nextLv?'<button class="go" id="rNext">NEXT SIEGE</button>':''}${lockedNext?'<button class="gold" id="rUnl">UNLOCK ALL 24</button>':''}<button class="${nextLv?'ghost':'go'}" id="rRetry">${win?'PLAY AGAIN':'TRY AGAIN'}</button><button class="ghost" id="rShop">ARMORY</button><button class="ghost" id="rMap">${S.mode==='campaign'?'MAP':'MENU'}</button></div>`);

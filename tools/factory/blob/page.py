@@ -3,7 +3,7 @@ def cut(a,b):
     global T
     i=T.index(a);j=T.index(b,i);T=T[:i]+T[j:]
 head=T[:T.index('<body')]
-R={'{{title}}':'Blob Gauntlet','{{tag}}':'Twelve jelly blobs, six courses, and the last two pop every round. Be the last blob standing.','{{hook}}':'12 blobs. One survives.','{{url}}':'https://sorenmckenzie73-lang.github.io/gamey-sims/','{{slug}}':'blob-gauntlet'}
+R={'{{title}}':'Blob Gauntlet','{{tag}}':'Race eleven other jelly blobs over six courses. The last two home pop every round.','{{hook}}':'Twelve blobs go in. One comes out.','{{url}}':'https://sorenmckenzie73-lang.github.io/gamey-sims/','{{slug}}':'blob-gauntlet'}
 for k,v in R.items(): head=head.replace(k,v)
 head=head.replace('</head>','''<style>
 @media(min-width:761px) and (max-width:1000px){#trk{width:32vw;left:58%}#zn{white-space:nowrap}}#menu h1{color:#ff8fd0;--ol:#5a1240}#pick{display:grid;grid-template-columns:repeat(6,46px);gap:9px}#pick button{width:46px;height:46px;border:4px solid #1a0f38;border-radius:50% 50% 38% 38%/62% 62% 34% 34%;background:var(--c);cursor:pointer;position:relative;padding:0}#pick i{position:absolute;left:9px;right:9px;top:13px;height:10px;background:radial-gradient(circle at 25% 50%,#1a0f38 4px,#0000 4.500px),radial-gradient(circle at 75% 50%,#1a0f38 4px,#0000 4.500px)}#pick button[aria-pressed=true]{outline:4px solid #ffd23f;outline-offset:2px;transform:translateY(-3px)}
@@ -13,7 +13,7 @@ head=head.replace('</head>','''<style>
 SVGS={'snd':'<button id="snd" data-a="sound" aria-label="Sound on or off"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l6 5V4L8 9z"/><path class="w" d="M17 8.500a5 5 0 0 1 0 7"/></svg></button><button data-a="pause" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>'}
 body='''<body class="gm"><main id="stage"><canvas id="c" aria-label="Blob Gauntlet, a 3D race"></canvas>
 <div id="load"><img src="img/zip-face.webp" alt="" width="90" height="90"><p>Loading Blob Gauntlet</p></div>
-<section id="menu" hidden><div class="mbox"><a class="brand" href="./"><img src="img/logo.svg" alt="" width="34" height="34">Gamey Sims</a><h1>Blob Gauntlet</h1><p class="big">12 blobs. One survives.</p><ul class="stars" id="mstars"></ul>
+<section id="menu" hidden><div class="mbox"><a class="brand" href="./"><img src="img/logo.svg" alt="" width="34" height="34">Gamey Sims</a><h1>Blob Gauntlet</h1><p class="big">Twelve blobs go in. One comes out.</p><ul class="stars" id="mstars"></ul>
 <p class="sm">You are <b id="who"></b></p><div id="pick" role="group" aria-label="Choose your blob"></div>
 <div class="go2"><button class="btn go" id="cont" data-a="cont" hidden>Carry on</button><button class="btn go start" id="gob" data-a="go">Play</button></div><p class="sm"><b id="best"></b> <span id="own"></span> <span id="chn"></span></p>
 <p class="ctl"><span class="k"><kbd>WASD</kbd> move <kbd>Space</kbd> jump <kbd>F</kbd> shove</span></p><span class="ln"><button class="lnk" data-a="how">How to play</button> <button class="lnk" data-a="share">Challenge a friend</button> <button class="lnk" id="key" data-a="key">I have a key</button> <button class="lnk" data-a="film">Make a video</button></span></div></section>

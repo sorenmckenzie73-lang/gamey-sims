@@ -1,0 +1,6 @@
+/* brings the four older games into the site's lettering */
+@font-face{font-family:Rubik;font-weight:400;src:url(../fonts/rubik-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Rubik;font-weight:600;src:url(../fonts/rubik-latin-600-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Rubik;font-weight:900;src:url(../fonts/rubik-latin-900-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Londrina;font-weight:900;src:url(../fonts/londrina-solid-latin-900-normal.woff2) format("woff2");font-display:swap}
+h1,h2,h3,button{font-family:Londrina,Rubik,sans-serif!important;font-style:normal!important;letter-spacing:0!important}h1 span{font-style:normal!important}button{border-radius:13px 22px 12px 20px/20px 13px 22px 12px!important}button small,button span,button div{font-family:Rubik,sans-serif;font-weight:600}

@@ -1,6 +1,6 @@
 import os
 ROOT=os.environ.get('SITE','/home/claude/site');T=open(ROOT+'/tools/game.html').read();head=T[:T.index('<body')]
-for k,v in {'{{title}}':'Swing Thing','{{tag}}':'You have a wrecking ball on a chain. The food has legs. Swing, smash, upgrade and fuse your way through five tables and five bosses.','{{hook}}':'One ball. One chain. A lot of angry food.','{{url}}':'https://sorenmckenzie73-lang.github.io/gamey-sims/','{{slug}}':'swing-thing'}.items():head=head.replace(k,v)
+for k,v in {'{{title}}':'Swing Thing','{{tag}}':'Your lunch has grown legs and it’s coming for you. Swing a wrecking ball through five tables, with a boss on each.','{{hook}}':'The food has legs. You have a wrecking ball.','{{url}}':'https://sorenmckenzie73-lang.github.io/gamey-sims/','{{slug}}':'swing-thing'}.items():head=head.replace(k,v)
 head=head.replace('</head>','''<style>
 #menu h1{color:#ffd23f;--ol:#7a2c08}#num{position:absolute;inset:0;pointer-events:none}.mbox{max-width:470px}
 .hs,.as{display:flex;gap:9px}.hs button{width:86px;border:4px solid #1a0f38;border-radius:14px 20px 13px 18px;background:#ffffff26;color:#fff;padding:4px 4px 7px;cursor:pointer;font:900 17px Londrina,Rubik,sans-serif;display:grid;justify-items:center}.hs img{width:66px;height:66px}.hs button[aria-pressed=true]{background:#7c5cff;outline:4px solid #ffd23f;outline-offset:1px}.hs .lock img{filter:brightness(0) opacity(.5)}.hs .lock b::before{content:"";display:inline-block;width:13px;height:13px;border-radius:50%;background:#ffd23f;border:2px solid #1a0f38;margin-right:5px;vertical-align:-2px}

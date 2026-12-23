@@ -1,10 +1,10 @@
 <!doctype html>
-<!-- SKY COURIER · © Gamey Sims · Single-file offline edition. Personal use. -->
+<!-- SKY COURIER, © Gamey Sims, Single-file offline edition. Personal use. -->
 <html lang="en"><head><meta charset="utf-8"><!--gs--><script>window.GSCFG={"home":"https://sorenmckenzie73-lang.github.io/gamey-sims/","hosts":["sorenmckenzie73-lang.github.io"],"api":"https://gamey-sims.sorenmckenzie73.workers.dev","gid":"730282442311-p50fm0su76ern490ivu1j7v332rh9mp7.apps.googleusercontent.com"}</script><script src="js/pass.js?v=fa87a2a6"></script><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><meta name="theme-color" content="#2a6fb0">
 <title>Sky Courier | Gamey Sims</title><meta name="description" content="Fly a tiny plane across an open archipelago: deliveries, ring trails, races and storms with real lift, drag and thermals."><link rel="canonical" href="https://sorenmckenzie73-lang.github.io/gamey-sims/sky-courier.html">
 <style>
 :root{--ink:#10141f;--panel:rgba(12,22,40,.78);--line:rgba(255,255,255,.2);--txt:#f4f8ff;--soft:#c3d4ee;--mint:#5dffb0;--gold:#ffd23f;--coral:#ff6b5c;--sky:#7fd8ff;--sb:env(safe-area-inset-bottom,0px);--st:env(safe-area-inset-top,0px)}
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#0d2a4a;color:var(--txt);font-family:"Inter Display","Inter",system-ui,-apple-system,"Segoe UI",sans-serif;user-select:none;-webkit-user-select:none;overscroll-behavior:none}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#0d2a4a;color:var(--txt);font-family:Rubik,system-ui,-apple-system,"Segoe UI",sans-serif;user-select:none;-webkit-user-select:none;overscroll-behavior:none}
 button{font:inherit;font-weight:900;color:var(--ink);background:#f4f8ff;border:3px solid var(--ink);border-radius:16px;min-height:48px;padding:8px 16px;cursor:pointer;box-shadow:0 5px 0 rgba(0,0,0,.4);touch-action:manipulation}
 button:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.4)}button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.go{background:var(--mint)}.gold{background:var(--gold)}.ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5);box-shadow:none}
 #cv{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}.hidden{display:none!important}
@@ -47,7 +47,7 @@ body.touch #coach{bottom:auto;top:calc(150px + var(--st))}
 .shop{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;text-align:left;margin-top:10px}.shop button{min-height:90px;font-size:15px;line-height:1.15}.shop button small{display:block;font-size:11px;opacity:.75;margin-top:4px}
 @media (max-height:500px){#box{padding:12px 16px;max-height:94vh}#box h2{font-size:22px;margin:2px 0 6px}.ctl{gap:4px 12px;margin:6px auto;font-size:13px}.ctl kbd{padding:1px 6px}#box p{font-size:13px;margin:6px 0}#box .row{margin-top:8px}#box .row:last-child{position:sticky;bottom:-12px;background:#132743;padding:6px 0}.screen{padding:14px 22px}.screen h1{font-size:46px}.screen h1 span{display:inline;padding-left:.25em}.screen p{display:none}.menu{grid-template-columns:1fr 1fr;width:min(620px,94vw);gap:8px;margin-top:10px}.menu button{min-height:48px;font-size:16px;padding:6px 12px}.menu button small{font-size:11px}}
 @media (max-width:760px),(max-height:500px){#toast{font-size:clamp(22px,5vw,40px)}#meters{width:120px;top:calc(10px + var(--st));right:70px;bottom:auto;padding:4px 8px}#meters .bar{height:8px;margin:2px 0 4px}#map{width:110px;height:110px;top:calc(70px + var(--st));bottom:auto}#hMission{min-width:180px}#pups{top:calc(78px + var(--st));bottom:auto!important}#pups.empty{display:none}#hMission b{font-size:14px}#pups{bottom:calc(200px + var(--sb))}}
-</style></head><body>
+</style><link rel="stylesheet" href="engine/old.css?v=fd58f22f"></head><body>
 <canvas id="cv"></canvas>
 <div id="hud" class="hidden">
  <div id="hTop" class="pnl"><div><small>COINS</small><b id="hCoins">0</b></div><div><small>SPEED</small><b id="hSpd">0</b></div><div><small>ALT</small><b id="hAlt">0</b></div></div>
@@ -60,8 +60,8 @@ body.touch #coach{bottom:auto;top:calc(150px + var(--st))}
 <div id="touch"><div id="stick" class="tc"><div id="knob"></div></div><div id="tBoost" class="tc">BOOST</div><div id="tBrake" class="tc">BRAKE</div><div id="tTrick" class="tc">ROLL</div><div id="tPow" class="tc">POWER</div></div>
 <div id="title" class="screen">
  <h1>SKY<span>COURIER</span></h1>
- <p>A tiny plane. A whole archipelago. Deliver parcels, race the wind, pop balloons and chase storms — with real lift, drag and thermals.</p>
- <div class="menu"><button class="go" id="bFly">FLY<small id="bFlySub">Open world · missions everywhere</small></button><button id="bMissions">MISSIONS<small>24 missions · daily trail · medals</small></button><button id="bHangar">HANGAR<small>Upgrades & paint</small></button><button id="bHow">HOW TO FLY<small>Keyboard · gamepad · touch</small></button><button id="bSound" class="ghost">SOUND: ON</button></div>
+ <p>A tiny plane. A whole archipelago. Deliver parcels, race the wind, pop balloons and chase storms, with real lift, drag and thermals.</p>
+ <div class="menu"><button class="go" id="bFly">FLY<small id="bFlySub">Open world, missions everywhere</small></button><button id="bMissions">MISSIONS<small>24 missions, daily trail, medals</small></button><button id="bHangar">HANGAR<small>Upgrades & paint</small></button><button id="bHow">HOW TO FLY<small>Keyboard, gamepad, touch</small></button><button id="bSound" class="ghost">SOUND: ON</button></div>
  <div id="foot" style="margin-top:14px;font-size:12px;opacity:.7"></div>
 </div>
 <div id="modal" class="hidden"><div id="box"></div></div>

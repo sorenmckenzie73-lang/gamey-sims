@@ -6,7 +6,7 @@ crons = ["17 4 * * *"]
 [[d1_databases]]
 binding = "DB"
 database_name = "gamey-sims"
-database_id = "FILL-IN-AFTER-CREATING"
+database_id = "c8f72c4e-8473-42a1-8d09-46ff4826ef82"
 [vars]
 # every address the site lives at, commas between
 SITES = "https://sorenmckenzie73-lang.github.io"

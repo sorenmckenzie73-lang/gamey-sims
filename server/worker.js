@@ -23,14 +23,14 @@ async function gumroad(env,pid,k){
 }
 function judge(j){
   const p=j&&j.purchase;if(!j?.success||!p)return'That key was not found. Copy it exactly from your Gumroad receipt.';const past=d=>d&&Date.parse(d)<Date.now();
-  if(p.refunded||p.chargebacked||p.disputed)return'That purchase was refunded or disputed, so its key is off.';if(past(p.subscription_ended_at)||past(p.subscription_cancelled_at))return'This membership has ended. Join again to keep playing.';
+  if(p.refunded||p.chargebacked||p.disputed)return'That purchase was refunded or disputed, so its key is off.';if(past(p.subscription_ended_at)||past(p.subscription_cancelled_at))return'This membership has ended, so its key is off. Get Game Pass again and add the new key you’re given.';
   if(p.subscription_failed_at&&Date.now()-Date.parse(p.subscription_failed_at)>3*DAY)return'The last payment failed. Update your payment details on Gumroad to keep playing.';return'';
 }
 const who=async(db,t)=>{const r=t&&await db.prepare('SELECT d.id dev,d.user,d.seen,u.email,u.play_dev,u.play_seen FROM devices d JOIN users u ON u.id=d.user WHERE d.token=?').bind(await sha(String(t))).first();if(!r)throw new Bad('Signed out. Sign in again.',401,{signedOut:true});return r;};
-async function owned(env,user){
+async function owned(env,user,show){
   const out=[];for(const r of(await env.DB.prepare('SELECT * FROM keys WHERE user=?').bind(user).all()).results){let ok=r.ok,note=r.note;
     if(Date.now()-r.checked>RECHECK){const j=await gumroad(env,r.pid,r.k);if(j.net){if(Date.now()-r.checked>GRACE){ok=0;note='We could not reach Gumroad to check this membership. Try again soon.';}}else{note=judge(j);ok=note?0:1;await env.DB.prepare('UPDATE keys SET ok=?,note=?,checked=? WHERE k=?').bind(ok,note,Date.now(),r.k).run();}}
-    out.push({pid:r.pid,ok:!!ok,note});}return out;
+    out.push({pid:r.pid,ok:!!ok,note,...(show?{key:r.k}:{})});}return out;
 }
 const label=ua=>/iPad|Tablet/.test(ua)?'Tablet':/iPhone/.test(ua)?'iPhone':/Android/.test(ua)?(/Mobile/.test(ua)?'Android phone':'Android tablet'):/Windows/.test(ua)?'Windows computer':/Macintosh/.test(ua)?'Mac':/CrOS/.test(ua)?'Chromebook':'Computer';
 const today=(o=0)=>new Date(Date.now()-o*DAY).toISOString().slice(0,10),KINDS=['view','start','held','buy','unlock'];
@@ -44,7 +44,7 @@ const R={
     return{token:t,...await R.me({token:t},env)};},
   async me(b,env){const u=await who(env.DB,b.token);if(Date.now()-u.seen>36e5)await env.DB.prepare('UPDATE devices SET seen=? WHERE id=?').bind(Date.now(),u.dev).run();
     const d=(await env.DB.prepare('SELECT id,label,seen FROM devices WHERE user=? ORDER BY seen DESC').bind(u.user).all()).results;
-    return{email:u.email,owns:await owned(env,u.user),devices:d.map(x=>({label:x.label,seen:x.seen,here:x.id===u.dev})),owner:isOwner(env,u)};},
+    return{email:u.email,owns:await owned(env,u.user,true),devices:d.map(x=>({label:x.label,seen:x.seen,here:x.id===u.dev})),owner:isOwner(env,u)};},
   async claim(b,env){const u=await who(env.DB,b.token),k=String(b.key||'').trim().toUpperCase();if(!/^[\w-]{10,80}$/.test(k))throw new Bad('Paste the whole key.');const owner=()=>env.DB.prepare('SELECT user FROM keys WHERE k=?').bind(k).first();
     const had=await owner();if(had&&had.user!==u.user)throw new Bad(TAKEN,403);
     for(const pid of String(env.PRODUCTS).split(',').map(s=>s.trim())){const j=await gumroad(env,pid,k);if(j.net)throw new Bad('Gumroad didn’t answer. Try again in a minute.',503);if(!j.success)continue;const no=judge(j);if(no)throw new Bad(no,403);

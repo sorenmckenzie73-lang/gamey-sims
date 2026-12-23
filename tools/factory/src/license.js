@@ -16,7 +16,7 @@ const ArcadeLicense = (() => {
     const p = j && j.purchase; if (!j || !j.success || !p) return 'This key was not found. Check it was copied exactly from your Gumroad receipt.';
     if (p.refunded || p.chargebacked || p.disputed) return 'This purchase was refunded or disputed, so the key is no longer active.';
     const now = Date.now(), ended = p.subscription_ended_at && Date.parse(p.subscription_ended_at) < now, canc = p.subscription_cancelled_at && Date.parse(p.subscription_cancelled_at) < now, failed = p.subscription_failed_at && now - Date.parse(p.subscription_failed_at) > 3 * 864e5;
-    if (ended || canc) return 'This membership has ended. Rejoin the Physics Arcade Pass to keep playing.';
+    if (ended || canc) return 'This membership has ended, so its key is off. Get Game Pass again and use the new key you’re given.';
     if (failed) return 'The last membership payment failed. Update your payment details on Gumroad to keep playing.';
     return '';
   }

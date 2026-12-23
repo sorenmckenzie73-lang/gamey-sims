@@ -14,6 +14,63 @@
  },
  "games": [
   {
+   "slug": "dino-valley",
+   "title": "Dino Valley",
+   "tagline": "Fill a valley with dinosaurs, ferns and one asteroid. Press play and see who is left after 120 years. 18 endings.",
+   "category": "World building",
+   "tags": [
+    "dinosaurs",
+    "simulator",
+    "sandbox",
+    "pixel art",
+    "endings",
+    "science"
+   ],
+   "file": "dino-valley.html",
+   "thumb": "covers/dino-valley.jpg",
+   "free": "First minute free",
+   "date": "2026-12-23",
+   "short": "Build a lost world. See who survives."
+  },
+  {
+   "slug": "deep-reef",
+   "title": "Deep Reef",
+   "tagline": "Stock an ocean with fish, coral and sharks, keep it clean and cool, and try not to empty it. 16 endings.",
+   "category": "World building",
+   "tags": [
+    "ocean",
+    "simulator",
+    "sandbox",
+    "pixel art",
+    "sharks",
+    "science"
+   ],
+   "file": "deep-reef.html",
+   "thumb": "covers/deep-reef.jpg",
+   "free": "First minute free",
+   "date": "2026-12-23",
+   "short": "Fill an ocean. Try not to empty it."
+  },
+  {
+   "slug": "tiny-town",
+   "title": "Tiny Town",
+   "tagline": "Build houses, farms and shops, let the neighbours in, then see what goes wrong. 14 endings.",
+   "category": "World building",
+   "tags": [
+    "town",
+    "city",
+    "simulator",
+    "sandbox",
+    "pixel art",
+    "zombies"
+   ],
+   "file": "tiny-town.html",
+   "thumb": "covers/tiny-town.jpg",
+   "free": "First minute free",
+   "date": "2026-12-23",
+   "short": "Build a town. Then see what goes wrong."
+  },
+  {
    "slug": "pocket-money",
    "title": "Pocket Money",
    "tagline": "Pull back, let go, and flick your coins into the corners before a very serious wizard does. 24 rivals, trick shots, and two players on one screen.",

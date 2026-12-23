@@ -1,0 +1,2 @@
+const SIM = require('./sim.js'), fs = require('fs'); const n = process.argv[2], P = eval(fs.readFileSync(__dirname + `/packs/${n}.js`, 'utf8')); let t = Date.now(); console.log('random', SIM.bots(P, 300), Date.now() - t, 'ms');
+const plans = JSON.parse(process.argv[3] || '{}'); for (const k in plans) { const o = SIM.bots(P, 40, 7, plans[k]); console.log(k, Object.entries(o).filter(e => e[1]).sort((a, b) => b[1] - a[1]).map(e => e.join(':')).join(' ')); }

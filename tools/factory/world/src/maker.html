@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Simulator Maker</title>
+<meta name="claude:search" content="Simulator Maker is a builder for pixel art life simulator games. Start from dinosaurs, an ocean or a town, change the creatures, plants, places, powers and endings, play-test it, check how often each ending comes up, and export a finished game file to sell.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><style>{{FONTS}}
+:root{--bg:#174a38;--panel:#1f6249;--card:#fff1cc;--ink:#23301f;--accent:#ff7a3c;--soft:#bfe39a}
+html{font-variant-ligatures:none}*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif}
+h1,h2,h3,button,.px{font-family:'Pixelify Sans',Rubik,sans-serif;font-weight:600;line-height:1.1}
+button{font-size:17px;border:0;cursor:pointer;color:inherit;background:none;min-height:44px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn{background:var(--soft);color:var(--ink);padding:8px 18px;border-radius:6px;box-shadow:inset 0 -4px 0 rgba(0,0,0,.18),0 0 0 3px var(--ink)}.btn.go{background:var(--accent)}.btn.sm{font-size:15px;min-height:38px;padding:4px 12px}.btn:disabled{opacity:.5}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+</style></head><body>
+<style>
+header{color:#fff;padding:14px 18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}header h1{font-size:30px;margin:0 auto 0 0}
+nav{display:flex;gap:2px;overflow-x:auto;padding:0 18px;scrollbar-width:none}nav button{color:#fff;opacity:.75;padding:0 18px;flex:none}nav button.on{opacity:1;background:var(--card);color:var(--ink);border-radius:8px 8px 0 0}
+#main{background:var(--card);min-height:calc(100vh - 118px);padding:22px 18px 60px}#main>div{max-width:1240px;margin:0 auto}
+h2{font-size:30px;margin:0 0 6px}h3{font-size:21px;margin:24px 0 8px}p{margin:0 0 12px;max-width:68ch}
+label{display:block;font-size:15px;font-weight:500;margin:10px 0 4px}
+input[type=text],input[type=number],input[type=url],textarea,select{width:100%;font:16px Rubik,sans-serif;padding:8px 10px;border:2px solid rgba(0,0,0,.28);border-radius:6px;background:#fff;color:#1d1a24;min-height:44px}
+input[type=color]{width:100%;height:44px;border:2px solid rgba(0,0,0,.28);border-radius:6px;padding:2px;background:#fff}input[type=checkbox]{width:22px;height:22px;accent-color:var(--accent)}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0 16px}
+.bases{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:14px}.bases button{border-radius:10px;color:#fff;padding:0;overflow:hidden;text-align:left;box-shadow:0 0 0 4px var(--ink)}.bases button.on{box-shadow:0 0 0 6px var(--accent)}.bases canvas{display:block;width:100%;height:auto;image-rendering:pixelated}.bases b{display:block;font-size:26px;padding:12px 16px 0}.bases span{display:block;font:16px/1.4 Rubik;padding:4px 16px 14px}
+#two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px;align-items:start}@media(max-width:860px){#two{grid-template-columns:minmax(0,1fr)}}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}.it{background:#fff;border-radius:7px;padding:6px;display:flex;flex-direction:column;align-items:center;gap:2px;box-shadow:inset 0 0 0 2px rgba(0,0,0,.12)}.it canvas,.it img{width:76px;height:54px;object-fit:contain;image-rendering:pixelated}.it span{font-size:15px;text-align:center}.it.on{box-shadow:0 0 0 4px var(--accent)}.it.off{opacity:.4}
+.ed{background:rgba(255,255,255,.62);border-radius:10px;padding:16px;box-shadow:inset 0 0 0 2px rgba(0,0,0,.1)}
+.rule{display:grid;grid-template-columns:minmax(0,1fr) 108px 84px 44px;gap:6px;margin:6px 0;align-items:center}.fx{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0;align-items:center}.fx>select{flex:2 1 150px;width:auto}.fx>input{flex:0 1 84px;width:84px}.fx+.btn,.rule+.btn{margin:4px 0 14px}.x{background:rgba(0,0,0,.09);border-radius:6px;font-size:20px;width:44px}
+@media(max-width:560px){.rule{grid-template-columns:minmax(0,1fr) 100px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{background:rgba(0,0,0,.08);border-radius:6px;padding:4px 11px;min-height:36px;font:15px Rubik}.chips button.on{background:var(--accent);color:var(--ink);font-weight:500}
+.end{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:12px;align-items:center;background:#fff;border-radius:7px;padding:8px 10px 8px 0;margin:6px 0;width:100%;text-align:left;box-shadow:inset 0 0 0 2px rgba(0,0,0,.1);overflow:hidden}.end i{align-self:stretch;margin:-8px 0}.end.on{box-shadow:0 0 0 4px var(--accent)}.end small{font:14px Rubik;display:block;opacity:.85}
+.bar{height:12px;background:rgba(0,0,0,.12);border-radius:3px;overflow:hidden}.bar b{display:block;height:100%}.res{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr) 54px;gap:10px;align-items:center;margin:5px 0;font-size:15px}@media(max-width:560px){.res{grid-template-columns:minmax(0,130px) minmax(0,1fr) 46px}}
+#play{width:100%;height:min(78vh,760px);border:0;border-radius:10px;box-shadow:0 0 0 4px var(--ink);background:#000}
+.note{background:var(--soft);border-radius:7px;padding:10px 14px;margin:12px 0}#msg{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:7px;display:none;z-index:9;max-width:92vw}
+</style>
+<header><h1>Simulator Maker</h1><button class="btn sm" id="saveproj">Save project</button><button class="btn sm" id="openproj">Open project</button><input type="file" id="projfile" accept=".json" hidden></header>
+<nav id="nav" aria-label="Steps"></nav><div id="main"><div id="body"></div></div><div id="msg" role="status"></div>
+<script type="application/json" id="tpl">{{TPL}}</script><script type="application/json" id="packs">{{PACKS}}</script>
+<script>
+{
+{{JS}}
+}
+</script></body></html>

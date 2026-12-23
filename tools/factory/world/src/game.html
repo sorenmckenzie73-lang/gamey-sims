@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>{{TITLE}}</title>
+<meta name="claude:search" content="{{ABOUT}}">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>{{FONTS}}
+{{CSS}}</style></head><body>
+<div id="app"><div id="stage"><canvas id="cv" aria-label="The world. Pick something below, then tap here to add it."></canvas>
+<div id="feed" aria-live="polite"></div><canvas id="map" height="24" aria-hidden="true"></canvas>
+<div id="hud"><button class="chip" id="menu" aria-label="Menu">Menu</button><div class="chip px" id="year"><span></span><i><b></b></i></div><div class="chip" id="meters"></div><div class="chip" id="ctl"></div></div><div id="tip"></div>
+<div class="ov on" id="title"><h1></h1><p></p><button class="btn big" id="play">Play</button><div class="row"><button class="btn two" id="free">Free build</button><button class="btn two" id="showalbum"></button><button class="btn two" id="showhelp">How to play</button><button class="btn two" id="showcode">World code</button></div></div></div>
+<div id="tray"><div id="bar"><div id="tabs"></div><div id="en"><span>Energy</span><i><b></b></i><strong></strong></div></div><div id="cards"></div><div id="say"></div></div>
+<div class="ov sheet" id="end"><div class="box"></div></div><div class="ov sheet" id="sheet"><div class="box"></div></div></div>
+<script type="application/json" id="pack">{{PACK}}</script>
+<script>
+{
+{{JS}}
+}
+</script></body></html>

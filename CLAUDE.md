@@ -20,3 +20,6 @@ Never invent a price or a link: use what is on the Gumroad product page. The pro
 - Put passwords, keys or customer details in this repository. It is public.
 - Change `product_id` values, game file names, or the storage name `cbp-arcade-lic-v1`: customers' unlocked games depend on them.
 - Edit the finished pages in the top folder by hand (only the four older games are hand-made files). Change `tools/pages`, `tools/layout.html` or `tools/game.html` and run the build.
+
+## Controls rule
+Every game must work on a phone, a tablet and a computer. Before publishing, run `tools/factory/all.py` (factory games and Ring Out on five device types, with real finger input) and `old2.py` (the four older games). Anything touch-only must also switch on at the first finger on a touch-screen laptop.

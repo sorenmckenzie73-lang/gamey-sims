@@ -43,7 +43,7 @@ export function start({mount,hero,level,onExit}){
   <div class="ro-say" aria-live="polite"></div><div class="ro-pops" aria-hidden="true"></div>
   <div class="ro-stick" hidden><i></i></div><div class="ro-btns" hidden><button data-k="brace">Brace</button><button data-k="power">${POWER[hero]}</button><button data-k="dash">Dash</button></div>
   <div class="ro-hint"></div><div class="ro-end" hidden></div>`;
-  const q=s=>ui.querySelector(s),cv=q('canvas'),touch=matchMedia('(pointer: coarse)').matches;
+  const q=s=>ui.querySelector(s),cv=q('canvas');let touch=matchMedia('(pointer: coarse)').matches;
   let ren;try{ren=new THREE.WebGLRenderer({canvas:cv,antialias:true,powerPreference:'high-performance'});}catch(e){ui.innerHTML='<div class="ro-end"><h2>This browser can’t show 3D</h2><p>Turn on hardware acceleration in your browser’s settings, or try another browser.</p><button class="btn go" data-a="exit">Back to the site</button></div>';ui.querySelector('button').onclick=()=>{ui.remove();onExit();};return{exit(){ui.remove()}};}
   ren.shadowMap.enabled=true;ren.shadowMap.type=THREE.PCFShadowMap;
   const scene=new THREE.Scene();scene.background=new THREE.Color(0x1b0f3f);scene.fog=new THREE.Fog(0x1b0f3f,30,75);lights(scene);
@@ -94,12 +94,13 @@ export function start({mount,hero,level,onExit}){
   ui.addEventListener('click',e=>{const a=e.target.closest('[data-a]');if(a){act(a.dataset.a);a.dataset.a!=='exit'&&a.dataset.a!=='again'&&a.blur();}});
   cv.addEventListener('pointerdown',e=>{if(mode==='pause')return pause(false);if(e.pointerType==='mouse'){if(e.button===0)btn.dash=1;if(e.button===2)keys.brace=1;}});
   addEventListener('pointerup',mu);function mu(e){if(e.pointerType==='mouse'&&e.button===2)keys.brace=0;}cv.addEventListener('contextmenu',e=>e.preventDefault());
-  if(touch){const st=q('.ro-stick'),nub=st.firstChild;st.hidden=false;q('.ro-btns').hidden=false;let id=null;
+  function touchOn(){touch=true;const st=q('.ro-stick'),nub=st.firstChild;st.hidden=false;q('.ro-btns').hidden=false;let id=null;
     const mv=e=>{const r=st.getBoundingClientRect(),R=r.width/2;let x=(e.clientX-r.left-R)/R,y=(e.clientY-r.top-R)/R;const l=Math.hypot(x,y);if(l>1){x/=l;y/=l;}stick.x=x;stick.z=y;nub.style.transform=`translate(${x*R*.6}px,${y*R*.6}px)`;};
     const up=e=>{if(e.pointerId===id){id=null;stick.x=stick.z=0;nub.style.transform='';}};
     st.addEventListener('pointerdown',e=>{if(mode==='pause')pause(false);id=e.pointerId;st.setPointerCapture(id);mv(e);});st.addEventListener('pointermove',e=>{if(e.pointerId===id)mv(e);});['pointerup','pointercancel','lostpointercapture'].forEach(t=>st.addEventListener(t,up));
-    q('.ro-btns').querySelectorAll('button').forEach(b=>{const k=b.dataset.k;b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);if(k==='brace')keys.brace=1;else btn[k]=1;});['pointerup','pointercancel','lostpointercapture'].forEach(t=>b.addEventListener(t,()=>{if(k==='brace')keys.brace=0;}));});}
-  q('.ro-hint').innerHTML=touch?'Push Grudge off the ring. Drag to roll, then dash into him.':'Push Grudge off the ring. <kbd>WASD</kbd> roll <kbd>Space</kbd> dash <kbd>Shift</kbd> brace <kbd>E</kbd> power';setTimeout(()=>ui.classList.add('hintoff'),9000);
+    q('.ro-btns').querySelectorAll('button').forEach(b=>{const k=b.dataset.k;b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);if(k==='brace')keys.brace=1;else btn[k]=1;});['pointerup','pointercancel','lostpointercapture'].forEach(t=>b.addEventListener(t,()=>{if(k==='brace')keys.brace=0;}));});q('.ro-hint').textContent='Push Grudge off the ring. Drag to roll, then dash into him.';}
+  const ft=e=>{if(e.pointerType==='touch'&&!touch)touchOn();};addEventListener('pointerdown',ft,true);
+  q('.ro-hint').innerHTML=touch?'Push Grudge off the ring. Drag to roll, then dash into him.':'Push Grudge off the ring. <kbd>WASD</kbd> roll <kbd>Space</kbd> dash <kbd>Shift</kbd> brace <kbd>E</kbd> power';setTimeout(()=>ui.classList.add('hintoff'),9000);if(touch)touchOn();
   const ax=new THREE.Vector3(),dq=new THREE.Quaternion(),look=new THREE.Vector3(),want=new THREE.Vector3();cam.position.set(0,20,24);
   function draw(dt){T+=dt;boil(T);const[a,b]=sim.balls;
     sim.balls.forEach((o,i)=>{const v=views[i],foe=sim.balls[1-i];v.root.position.set(o.x,o.y+o.r,o.z);v.root.visible=o.y>-30;
@@ -131,7 +132,7 @@ export function start({mount,hero,level,onExit}){
     else btn.dash=btn.power=0;}
   let auto=false;
   function frame(now){if(dead)return;raf=requestAnimationFrame(frame);const dt=Math.min(.05,(now-last)/1000);last=now;if(mode!=='pause'){tick(dt);snd.music(sim.stage===2);draw(dt);}else snd.next=(snd.ctx?.currentTime||0)+.05;}
-  function exit(){if(dead)return;dead=true;cancelAnimationFrame(raf);ro.disconnect();removeEventListener('keydown',kd);removeEventListener('keyup',ku);removeEventListener('blur',blur);removeEventListener('pointerup',mu);document.removeEventListener('visibilitychange',vis);snd.ctx?.close();scene.traverse(o=>{o.geometry?.dispose();[].concat(o.material||[]).forEach(m=>{m.map?.dispose();m.dispose();});});ren.dispose();ui.remove();onExit?.();}
+  function exit(){if(dead)return;dead=true;cancelAnimationFrame(raf);ro.disconnect();removeEventListener('keydown',kd);removeEventListener('keyup',ku);removeEventListener('blur',blur);removeEventListener('pointerup',mu);removeEventListener('pointerdown',ft,true);document.removeEventListener('visibilitychange',vis);snd.ctx?.close();scene.traverse(o=>{o.geometry?.dispose();[].concat(o.material||[]).forEach(m=>{m.map?.dispose();m.dispose();});});ren.dispose();ui.remove();onExit?.();}
   newCount();hud();raf=requestAnimationFrame(frame);
   return{exit,_test:{sim,tick,draw,info:()=>ren.info.render,auto:v=>auto=v,stop:()=>cancelAnimationFrame(raf),mode:()=>mode},live:()=>mode==='play',nice:()=>mode==='play'&&sim.t>4&&(Math.hypot(sim.balls[0].x,sim.balls[0].z)>sim.R*.62||Math.hypot(sim.balls[1].x,sim.balls[1].z)>sim.R*.62),safe:()=>!sim.balls.some(b=>b.out),status:()=>({now:`Round ${sim.round}. You ${sim.wins[0]}, Grudge ${sim.wins[1]}.`})};
 }

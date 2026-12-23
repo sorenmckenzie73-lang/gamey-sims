@@ -4,7 +4,10 @@
    so the arcade needs no server and scales with any number of games and players. */
 const ArcadeLicense = (() => {
   const PASS_PID = 'QWjiHzyuknJlSXA7fL9JjQ==', STORE = 'https://sorenmckenzie3.gumroad.com', PASS_URL = STORE + '/l/arcade-pass';
-  const KEY = 'cbp-arcade-lic-v1', MAXDEV = 3, RECHECK = 7 * 864e5, GRACE = 10 * 864e5;
+  const KEY = 'cbp-arcade-lic-v1', MAXDEV = 3, RECHECK = 864e5, GRACE = 3 * 864e5;
+  // Two devices for anyone who buys from TWO_FROM on. Earlier buyers were promised three and keep them.
+  // Off (Infinity) until the Gumroad pages stop saying 3; then set it to that moment, e.g. Date.UTC(2026, 11, 24).
+  const TWO_FROM = Infinity, devices = p => Date.parse((p && (p.sale_timestamp || p.created_at)) || '') >= TWO_FROM ? 2 : 3;
   let cfg = { gamePid: null, gameUrl: null, gameName: 'this game', price: '' }, store = {};
   function load() { try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && typeof s === 'object') store = s; } catch (e) { store = {}; } }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
@@ -21,31 +24,51 @@ const ArcadeLicense = (() => {
     try { const r = await fetch('https://api.gumroad.com/v2/licenses/verify', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'product_id=' + encodeURIComponent(pid) + '&license_key=' + encodeURIComponent(key.trim()) + '&increment_uses_count=' + (inc ? 'true' : 'false') }); return await r.json(); }
     catch (e) { return { net: true }; }
   }
+  // ---- accounts: switched on by an "api" address in catalog.json. The server decides; this only remembers its last answer. ----
+  const API = (window.GSCFG || {}).api || '', ACCT = 'gs-acct';
+  const acct = () => { try { return JSON.parse(localStorage.getItem(ACCT)); } catch (e) { return null; } };
+  const setAcct = a => { try { a ? localStorage.setItem(ACCT, JSON.stringify(a)) : localStorage.removeItem(ACCT); } catch (e) {} };
+  async function call(path, body) {
+    const a = acct();
+    try { const r = await fetch(API + '/' + path, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(Object.assign({ token: a && a.t }, body)) }), j = await r.json(); if (j.signedOut) setAcct(null); return j; }
+    catch (e) { return { net: true, error: 'No connection. Check your internet and try again.' }; }
+  }
+  function keep(j) { const a = acct() || {}; if (j.token) a.t = j.token; if (j.email) a.email = j.email; if (j.owns) { a.owns = j.owns.filter(o => o.ok).map(o => o.pid); a.c = Date.now(); } if (a.t) setAcct(a); return a; }
+  const has = a => !!a && Array.isArray(a.owns) && pids().some(p => a.owns.includes(p));
+  async function checkAccount() {
+    const a = acct(); if (!a || !a.t) return false; const age = Date.now() - (a.c || 0);
+    if (has(a) && age >= -6e5 && age < 36e5) return true;
+    const j = await call('me'); if (j.net) return has(a) && age >= -6e5 && age < GRACE; if (j.error) return false;
+    return has(keep(j));
+  }
   const pids = () => [PASS_PID, cfg.gamePid].filter(Boolean);
   async function activate(key) {
+    if (API) { if (!acct()) return 'Sign in on the Account page first, then add your key there.'; const j = await call('claim', { key }); if (j.error) return j.error; keep(j); return ''; }
     let hit = null, j = null;
     for (const pid of pids()) { j = await verifyPid(pid, key, false); if (j.net) return 'No internet connection. Connect once to unlock, then you can play offline.'; if (j.success) { hit = pid; break; } }
     if (!hit) return judge(j); const bad = judge(j); if (bad) return bad;
     const already = store[hit] && store[hit].k === key.trim();
-    if (!already && (j.uses || 0) >= MAXDEV) return 'This key is already active on ' + MAXDEV + ' devices. Each key is for one person. Contact support through Gumroad if you changed devices.';
-    if (!already) await verifyPid(hit, key, true);
+    const max = devices(j.purchase);
+    if (!already && (j.uses || 0) >= max) return 'This key has already been used on ' + max + ' devices. Each key is for one person. Changed devices? Reply to your Gumroad receipt and we’ll sort it out.';
+    if (!already) { const u = await verifyPid(hit, key, true); if (!u.success) return 'Could not finish unlocking. Check your connection and try again.'; if ((u.uses || 0) > max) return 'This key has already been used on ' + max + ' devices. Each key is for one person.'; }
     store[hit] = { k: key.trim(), e: mask((j.purchase || {}).email), c: Date.now() }; save(); return '';
   }
-  // Returns true if this game is unlocked (pass or own purchase). Re-verifies weekly, offline grace period.
+  // Returns true if this game is unlocked (pass or own purchase). Re-verifies daily, with three days' grace offline.
   async function check() {
+    if (API) return checkAccount();
     load(); let ok = false;
     for (const pid of pids()) {
       const l = store[pid]; if (!l || typeof l.k !== 'string') continue;
-      if (Date.now() - l.c < RECHECK) { ok = true; continue; }
+      const age = Date.now() - l.c; if (age >= -6e5 && age < RECHECK) { ok = true; continue; }
       const j = await verifyPid(pid, l.k, false);
-      if (j.net) { if (Date.now() - l.c < GRACE) ok = true; continue; }
+      if (j.net) { if (age >= -6e5 && age < GRACE) ok = true; continue; }
       if (judge(j)) { delete store[pid]; save(); continue; }
       l.c = Date.now(); save(); ok = true;
     }
     return ok;
   }
-  function holder() { for (const pid of pids()) if (store[pid]) return { email: store[pid].e, pass: pid === PASS_PID }; return null; }
+  function holder() { if (API) { const a = acct(); return has(a) ? { email: mask(a.email), pass: a.owns.includes(PASS_PID) } : null; } for (const pid of pids()) if (store[pid]) return { email: store[pid].e, pass: pid === PASS_PID }; return null; }
   function configure(c) { cfg = Object.assign(cfg, c); load(); }
-  return { configure, activate, check, holder, judge, mask, PASS_PID, PASS_URL, MAXDEV };
+  return { configure, activate, check, holder, judge, mask, API, acct, setAcct, call, keep, has, PASS_PID, PASS_URL, MAXDEV };
 })();
 export default ArcadeLicense;

@@ -5,7 +5,12 @@
   "store": "https://sorenmckenzie3.gumroad.com",
   "pass_url": "https://sorenmckenzie3.gumroad.com/l/arcade-pass",
   "pass_price": "$15.99",
-  "pass_name": "Game Pass"
+  "pass_name": "Game Pass",
+  "api": "",
+  "google_client_id": "",
+  "old_urls": [
+   "https://sorenmckenzie73-lang.github.io/gamey-sims/"
+  ]
  },
  "games": [
   {

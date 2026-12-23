@@ -23,3 +23,6 @@ Never invent a price or a link: use what is on the Gumroad product page. The pro
 
 ## Controls rule
 Every game must work on a phone, a tablet and a computer. Before publishing, run `tools/factory/all.py` (factory games and Ring Out on five device types, with real finger input) and `old2.py` (the four older games). Anything touch-only must also switch on at the first finger on a touch-screen laptop.
+
+## Accounts, sharing and visitor numbers
+The site's address, server address and Google client ID live only in `catalog.json` under `site`. Server code and setup steps: `server/README.md`. Never put anyone's email address, a password or a secret in this repository: it is public. The licence check has one source, `tools/factory/src/license.js`, bundled into `js/pass.js`; the older games use it through `window.GSLicense`.

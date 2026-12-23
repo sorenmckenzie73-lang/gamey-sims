@@ -1,6 +1,11 @@
 // Gamey Sims: the picker, the "unlocked" badges and the little live labs.
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
+// --- visitor counts (only when the site has its server) ---
+const CFG=window.GSCFG||{},page=(location.pathname.split('/').pop()||'index').replace('.html','');
+if(!window.GSHit)window.GSHit=(kind,what,from)=>{if(!CFG.api||navigator.globalPrivacyControl||navigator.doNotTrack==='1')return;try{navigator.sendBeacon(CFG.api+'/hit',JSON.stringify({kind,what,from}));}catch{}};
+if(page!=='stats'){let f='';try{f=new URL(document.referrer).hostname;}catch{}if(!(window.GSPass&&page!=='index'))GSHit('view',page==='index'?'home':page,f===location.hostname?'':f);}
+addEventListener('click',e=>{if(e.target.closest?.('a[href*="arcade-pass"]'))GSHit('buy',page==='index'?'home':page);});
 // --- start the free game ---
 const startBtn=$('#start');
 if(startBtn){const stage=$('#stage');let loaded;const load=()=>loaded??=import('./ring-out.js?v=3164726a').catch(e=>{loaded=null;throw e;});
@@ -19,7 +24,7 @@ const loadRest=async()=>{if(rest||!find)return;rest=[];try{const r=await(await f
 const shelf=()=>{const q=find.value.trim().toLowerCase().split(/\s+/).filter(Boolean);let n=0;for(const e of cards.children){const ok=(!cat||e.dataset.cat===cat)&&q.every(w=>e.dataset.q.includes(w));if(ok)n++;e.hidden=!ok||n>shown;}more.hidden=n<=shown;$('#none').hidden=n>0;};
 const redo=async()=>{shown=24;await loadRest();shelf();};if(find){find.addEventListener('input',redo);$$('[data-cat]').forEach(b=>b.tagName==='BUTTON'&&b.addEventListener('click',()=>{cat=b.dataset.cat;$$('.chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));redo();}));more.addEventListener('click',async()=>{await loadRest();shown+=24;shelf();});}
 // --- what this browser remembers: bests, places to carry on from, and unlocked games ---
-function badge(){let s={};try{s=JSON.parse(store.get('cbp-arcade-lic-v1')||'{}')||{};}catch{}const pass=s['QWjiHzyuknJlSXA7fL9JjQ=='];for(const e of $$('.card')){if(e.querySelector('i'))continue;const k=e.dataset.slug,spot=store.get(`gs-${k}-spot`),best=+store.get(`gs-${k}-best`)||0,st=+store.get(`gs-${k}-stars`)||0,n=(st&1)+(st>>1&1)+(st>>2&1),t=spot&&spot!=='null'?'Carry on':n?'★'.repeat(n)+'☆'.repeat(3-n):best>=1?`Best ${best.toFixed(0)} m`:pass||s[e.dataset.pid]?'Unlocked':'';if(t)e.insertAdjacentHTML('beforeend',`<i>${t}</i>`);}}
+function badge(){let s={};try{s=JSON.parse(store.get('cbp-arcade-lic-v1')||'{}')||{};}catch{}try{const a=CFG.api&&JSON.parse(store.get('gs-acct')||'null');if(CFG.api){s={};for(const p of a?.owns||[])s[p]=1;}}catch{}const pass=s['QWjiHzyuknJlSXA7fL9JjQ=='];for(const e of $$('.card')){if(e.querySelector('i'))continue;const k=e.dataset.slug,spot=store.get(`gs-${k}-spot`),best=+store.get(`gs-${k}-best`)||0,st=+store.get(`gs-${k}-stars`)||0,n=(st&1)+(st>>1&1)+(st>>2&1),t=spot&&spot!=='null'?'Carry on':n?'★'.repeat(n)+'☆'.repeat(3-n):best>=1?`Best ${best.toFixed(0)} m`:pass||s[e.dataset.pid]?'Unlocked':'';if(t)e.insertAdjacentHTML('beforeend',`<i>${t}</i>`);}}
 function roch(){if(!$('#roch'))return;try{const d=JSON.parse(store.get('gs-ringout')||'{}').ch||[];[...$('#roch').children].forEach((e,i)=>e.classList.toggle('on',d.includes(i)));}catch{}}
 roch();
 badge();if(find)loadRest().then(shelf);

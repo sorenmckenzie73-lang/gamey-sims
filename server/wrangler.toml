@@ -1,0 +1,15 @@
+name = "gamey-sims"
+main = "worker.js"
+compatibility_date = "2026-10-01"
+[triggers]
+crons = ["17 4 * * *"]
+[[d1_databases]]
+binding = "DB"
+database_name = "gamey-sims"
+database_id = "FILL-IN-AFTER-CREATING"
+[vars]
+# every address the site lives at, commas between
+SITES = "https://sorenmckenzie73-lang.github.io"
+GOOGLE_CLIENT_ID = "FILL-IN"
+PRODUCTS = "QWjiHzyuknJlSXA7fL9JjQ==,urvWbEQEcs5LkGZkTqL_IA==,Y7VnBmpZuPDRNcSmpvB3fw==,gtt1STJN6RuZVP-mOin2WQ==,fHhbDvBlIRMWl_qJ6foxtQ=="
+# Private settings, never in this file: OWNER (the Google address allowed to see analytics) and SALT (any long random text)

@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS users(id TEXT PRIMARY KEY,email TEXT NOT NULL,created INTEGER NOT NULL,play_dev TEXT,play_seen INTEGER DEFAULT 0);
+-- a key belongs to the first account that adds it, for good
+CREATE TABLE IF NOT EXISTS keys(k TEXT PRIMARY KEY,user TEXT NOT NULL,pid TEXT NOT NULL,ok INTEGER NOT NULL,note TEXT,checked INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS keys_user ON keys(user);
+CREATE TABLE IF NOT EXISTS devices(id TEXT PRIMARY KEY,user TEXT NOT NULL,token TEXT NOT NULL UNIQUE,label TEXT,seen INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS devices_user ON devices(user);
+-- analytics: daily totals only
+CREATE TABLE IF NOT EXISTS events(day TEXT NOT NULL,kind TEXT NOT NULL,what TEXT NOT NULL,n INTEGER NOT NULL,PRIMARY KEY(day,kind,what));
+CREATE TABLE IF NOT EXISTS visitors(day TEXT NOT NULL,h TEXT NOT NULL,PRIMARY KEY(day,h));

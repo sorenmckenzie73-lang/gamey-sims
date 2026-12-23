@@ -14,6 +14,25 @@
  },
  "games": [
   {
+   "slug": "light-work",
+   "title": "Light Work",
+   "tagline": "Bounce, bend and split a beam of light until every sleeping lamp wakes up. 24 puzzles built on real optics, and an open bench to play with.",
+   "category": "Science",
+   "tags": [
+    "light",
+    "optics",
+    "physics",
+    "puzzle",
+    "learning",
+    "school"
+   ],
+   "file": "light-work.html",
+   "thumb": "covers/light-work.jpg",
+   "free": "First minute free",
+   "date": "2026-12-23",
+   "short": "Bend the light. Wake the lamps."
+  },
+  {
    "slug": "dino-valley",
    "title": "Dino Valley",
    "tagline": "Fill a valley with dinosaurs, ferns and one asteroid. Press play and see who is left after 120 years. 18 endings.",
@@ -394,6 +413,7 @@
   "ballista-bastion": "stone",
   "sky-courier": "box",
   "marble-run": "wood",
-  "gravity-slingshot": "night"
+  "gravity-slingshot": "night",
+  "light-work": "wood"
  }
 }

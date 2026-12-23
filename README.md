@@ -37,6 +37,9 @@ Source in `tools/factory/bone`. `bake.py` turns the KayKit character, skeleton a
 ## Painted menus
 Every game's menus, pause boxes, buttons and score plates are painted pictures, never plain web boxes. `catalog.json` "skins" says which material a game wears: wood, farm, road, candy, chalk, stone, ice, night, box. The pictures come from `tools/factory/ui/paint.js` (run `paint.py`) and are laid on by `css/skin.css` (`css/skin-old.css` for the four oldest games). `build.mjs` adds them to each page. A new game needs one line in "skins". Look at the result with `ui/see.py dpl <slug>`.
 
+## Light Work, and every new game from now on
+`tools/factory/kit` is the shared core (menus, saves, input, sound, recording, 30-player test) with the source of Light Work, a science puzzle game on real optics. New games start there: see the head of `kit.js` and `make.py`. The owner has the full studio, with starters and guides, as the `game-studio` skill.
+
 ## World builders: Dino Valley, Deep Reef, Tiny Town
 Source in `tools/factory/world`. One engine (`site/sim.js` rules, `site/game.js` screen) and one data file per world in `src/packs`. `site/extra.py` holds the website words, unlocks and challenges. A new world is a new pack, a new entry in extra.py, a frame in skin.py and a catalog entry. A world is saved as the list of choices and played back, so positions must stay whole numbers. `site/reach.cjs` proves every unlock can be reached; `thirty.py` is the 30-player test. Their pixel frames come from `skin.py`, not from "skins".
 

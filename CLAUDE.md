@@ -43,3 +43,6 @@ Robots find faults; they can't say if a game is fun. Never call a game "4 or 5 s
 Run the Humanizer skill over any new wording. On this site that means: say one odd, specific thing about the game instead of listing features; no rows of short dramatic fragments ("One ball. One chain."), no "not X but Y", no lists of three by habit, no closing line that repeats the point, no dashes as glue. Jokes are welcome when they are about the game.
 For pictures: ink outlines and pencil shading from `ink.js`, uneven corners on buttons, Londrina Solid for headings. No gradient cards, no glow, no emoji, no stock icon rows.
 The About page says the games are made with AI tools. Keep it: it is true, and players must not be told otherwise.
+
+## Record button and video makers
+Every game page gets a Record button from `js/pass.js` (source in the shared pass file): whole tab, just the game wide, or tall; optional voice and face; saved on the player's device only. Players may post and earn from videos (`make-videos.html`, and Terms). New games need nothing extra as long as they call `GSPass.game` and draw on a canvas. Test with `tools/factory/recd.py`.

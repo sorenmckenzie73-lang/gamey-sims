@@ -4,7 +4,7 @@ Google sign-in, automatic pass enforcement and visitor numbers. Optional: while 
 ## Switch it on (once)
 1. **Cloudflare** (free plan): the owner makes an account. Then, in this folder: `npx wrangler login`, `npx wrangler d1 create gamey-sims` (put the id it prints in `wrangler.toml`), `npx wrangler d1 execute gamey-sims --remote --file schema.sql`.
 2. **Google sign-in**: in Google Cloud Console, make a project, fill in the consent screen (External, published, only the basic email scope), and create an OAuth client ID of type "Web application". Authorised JavaScript origin: the site's address without the path. Put the client ID in `wrangler.toml` and in `catalog.json` as `google_client_id`.
-3. Private settings, typed by the owner: `npx wrangler secret put OWNER` (the Google address allowed to see visitor numbers) and `npx wrangler secret put SALT` (long random text).
+3. Private setting, typed by the owner: `npx wrangler secret put OWNER` (the Google address allowed to see visitor numbers).
 4. `npx wrangler deploy`. Put the address it prints in `catalog.json` as `api` (no slash at the end). Run `node tools/build.mjs` and publish.
 5. Test with a real purchase before telling anyone.
 

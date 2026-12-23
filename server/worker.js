@@ -35,6 +35,8 @@ async function owned(env,user,show){
 const label=ua=>/iPad|Tablet/.test(ua)?'Tablet':/iPhone/.test(ua)?'iPhone':/Android/.test(ua)?(/Mobile/.test(ua)?'Android phone':'Android tablet'):/Windows/.test(ua)?'Windows computer':/Macintosh/.test(ua)?'Mac':/CrOS/.test(ua)?'Chromebook':'Computer';
 const today=(o=0)=>new Date(Date.now()-o*DAY).toISOString().slice(0,10),KINDS=['view','start','held','buy','unlock'];
 const bump=(db,k,w)=>db.prepare('INSERT INTO events VALUES(?,?,?,1) ON CONFLICT(day,kind,what) DO UPDATE SET n=n+1').bind(today(),k,w);
+// a random code for today, made here and thrown away every night, so visitor marks can't be traced back
+let S={};async function salt(db){const d=today();if(S.d!==d){await db.prepare('INSERT OR IGNORE INTO meta VALUES(?,?)').bind('salt-'+d,rnd()).run();S={d,v:(await db.prepare('SELECT v FROM meta WHERE k=?').bind('salt-'+d).first()).v};}return S.v;}
 const isOwner=(env,u)=>!!env.OWNER&&u.email.toLowerCase()===env.OWNER.trim().toLowerCase();
 const R={
   async signin(b,env,q){const g=await google(env,b.credential),db=env.DB,now=Date.now(),t=rnd(),dev=/^[\w-]{16,64}$/.test(b.device||'')?await sha(g.id+b.device):rnd();
@@ -58,7 +60,7 @@ const R={
   // removes the person's email and devices. The key stays tied to the same Google ID so it can't be passed on.
   async forget(b,env){const u=await who(env.DB,b.token),db=env.DB;await db.batch([db.prepare('DELETE FROM devices WHERE user=?').bind(u.user),db.prepare('DELETE FROM users WHERE id=?').bind(u.user)]);return{ok:true};},
   async hit(b,env,q){const k=String(b.kind),w=String(b.what||''),db=env.DB;if(!KINDS.includes(k)||!/^[a-z0-9-]{1,40}$/.test(w))throw new Bad('no');const ua=q.headers.get('user-agent')||'';if(/bot|crawl|spider|preview/i.test(ua))return{};const L=[bump(db,k,w)];
-    if(k==='view'){const ip=q.headers.get('cf-connecting-ip')||'';L.push(db.prepare('INSERT OR IGNORE INTO visitors VALUES(?,?)').bind(today(),(await sha(today()+env.SALT+ip+ua)).slice(0,20)));
+    if(k==='view'){const ip=q.headers.get('cf-connecting-ip')||'';L.push(db.prepare('INSERT OR IGNORE INTO visitors VALUES(?,?)').bind(today(),(await sha(await salt(db)+ip+ua)).slice(0,20)));
       L.push(bump(db,'device',/Mobi|iPhone/.test(ua)?'Phone':/iPad|Android|Tablet/.test(ua)?'Tablet':'Computer'));const c=q.cf?.country;if(c)L.push(bump(db,'country',c));const r=String(b.from||'');if(/^[a-z0-9.-]{3,60}$/.test(r))L.push(bump(db,'from',r));}
     await db.batch(L);return{};},
   async stats(b,env){const u=await who(env.DB,b.token);if(!isOwner(env,u))throw new Bad('This page is only for the owner.',403);const n=[7,28,90].includes(+b.days)?+b.days:28,since=today(n-1),db=env.DB,all=async q=>(await db.prepare(q).bind(since).all()).results,one=async q=>(await db.prepare(q).first()).n;
@@ -70,5 +72,5 @@ export default{
     try{const t=await q.text();if(t.length>8000)throw new Bad('Too long',413);let b;try{b=JSON.parse(t);}catch{throw new Bad('Bad request');}if(!b||typeof b!=='object')throw new Bad('Bad request');return say(await R[f](b,env,q));}
     catch(e){if(e instanceof Bad)return say({error:e.message,...e.x},e.c);console.error(e);return say({error:'Something went wrong. Try again.'},500);}},
   // every night: drop old analytics fingerprints
-  async scheduled(_,env){await env.DB.prepare('DELETE FROM visitors WHERE day<?').bind(today(95)).run();}
+  async scheduled(_,env){await env.DB.batch([env.DB.prepare('DELETE FROM visitors WHERE day<?').bind(today(95)),env.DB.prepare("DELETE FROM meta WHERE k LIKE 'salt-%' AND k<?").bind('salt-'+today())]);}
 };

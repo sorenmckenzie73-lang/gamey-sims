@@ -12,4 +12,4 @@ database_id = "c8f72c4e-8473-42a1-8d09-46ff4826ef82"
 SITES = "https://sorenmckenzie73-lang.github.io"
 GOOGLE_CLIENT_ID = "FILL-IN"
 PRODUCTS = "QWjiHzyuknJlSXA7fL9JjQ==,urvWbEQEcs5LkGZkTqL_IA==,Y7VnBmpZuPDRNcSmpvB3fw==,gtt1STJN6RuZVP-mOin2WQ==,fHhbDvBlIRMWl_qJ6foxtQ=="
-# Private settings, never in this file: OWNER (the Google address allowed to see analytics) and SALT (any long random text)
+# Private setting, never in this file: OWNER (the Google address allowed to see analytics)

@@ -19,4 +19,4 @@ Never invent a price or a link: use what is on the Gumroad product page. The pro
 ## Never
 - Put passwords, keys or customer details in this repository. It is public.
 - Change `product_id` values, game file names, or the storage name `cbp-arcade-lic-v1`: customers' unlocked games depend on them.
-- Edit `index.html` or a factory game's page by hand. The build overwrites them.
+- Edit the finished pages in the top folder by hand (only the four older games are hand-made files). Change `tools/pages`, `tools/layout.html` or `tools/game.html` and run the build.

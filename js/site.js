@@ -2,23 +2,27 @@
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
 // --- start the free game ---
-const startBtn=$('#start'),stage=$('#stage');let loaded;const load=()=>loaded??=import('./ring-out.js').catch(e=>{loaded=null;throw e;});
+const startBtn=$('#start');
+if(startBtn){const stage=$('#stage');let loaded;const load=()=>loaded??=import('./ring-out.js').catch(e=>{loaded=null;throw e;});
 const last=JSON.parse(store.get('gs-pick')||'null');if(last)for(const[n,v]of Object.entries(last)){const i=document.querySelector(`input[name="${n}"][value="${v}"]`);if(i)i.checked=true;}
+{const as=new URLSearchParams(location.search).get('as'),i=as&&['zip','tonk','pogo'].includes(as)&&$(`input[name=hero][value=${as}]`);if(i)i.checked=true;}
 ['pointerenter','focus','touchstart'].forEach(e=>startBtn.addEventListener(e,()=>load().catch(()=>{}),{once:true,passive:true}));
 const label=startBtn.querySelector('span'),words=label.textContent;
 startBtn.addEventListener('click',async()=>{const hero=$('input[name=hero]:checked').value,level=$('input[name=level]:checked').value;store.set('gs-pick',JSON.stringify({hero,level}));startBtn.setAttribute('aria-busy','true');label.textContent='Loading';
   try{const m=await load();stage.hidden=false;document.body.classList.add('playing');$('#page').inert=true;window.ringOut=m.start({mount:stage,hero,level,onExit(){GSPass.stop();roch();stage.hidden=true;document.body.classList.remove('playing');$('#page').inert=false;startBtn.focus({preventScroll:true});}});{const R=window.ringOut;GSPass.game({slug:'ring-out',name:'Ring Out',live:R.live,nice:R.nice,safe:R.safe,status:R.status});}label.textContent=words;}
   catch(e){console.error(e);label.textContent='Didn’t load. Try again';}startBtn.removeAttribute('aria-busy');});
 $$('[data-start]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();scrollTo({top:0});startBtn.click();}));
+}
 // --- the shelf: search, kinds, more. The first cards are in the page; the rest load from games.json ---
 const cards=$('#cards'),find=$('#find'),more=$('#more');let cat='',rest=null,shown=24;const esc=s=>String(s).replace(/[&<"]/g,c=>({'&':'&amp;','<':'&lt;','"':'&quot;'})[c]);
-const loadRest=async()=>{if(rest)return;rest=[];try{const r=await(await fetch('games.json')).json();cards.insertAdjacentHTML('beforeend',r.map(g=>`<a class="card" href="${esc(g.file)}" data-slug="${esc(g.slug)}" data-cat="${esc(g.cat)}" data-q="${esc([g.title,g.cat,...g.tags].join(' ').toLowerCase())}"><img src="${esc(g.thumb)}" alt="" width="640" height="360" loading="lazy"><b>${esc(g.title)}</b><span>${esc(g.tag)}</span></a>`).join(''));badge();}catch{rest=null;}};
+const loadRest=async()=>{if(rest||!find)return;rest=[];try{const r=await(await fetch('games.json')).json();cards.insertAdjacentHTML('beforeend',r.map(g=>`<a class="card" href="${esc(g.file)}" data-slug="${esc(g.slug)}" data-cat="${esc(g.cat)}" data-q="${esc([g.title,g.cat,...g.tags].join(' ').toLowerCase())}"><img src="${esc(g.thumb)}" alt="" width="640" height="360" loading="lazy"><b>${esc(g.title)}</b><span>${esc(g.tag)}</span></a>`).join(''));badge();}catch{rest=null;}};
 const shelf=()=>{const q=find.value.trim().toLowerCase().split(/\s+/).filter(Boolean);let n=0;for(const e of cards.children){const ok=(!cat||e.dataset.cat===cat)&&q.every(w=>e.dataset.q.includes(w));if(ok)n++;e.hidden=!ok||n>shown;}more.hidden=n<=shown;$('#none').hidden=n>0;};
-const redo=async()=>{shown=24;await loadRest();shelf();};find.addEventListener('input',redo);$$('[data-cat]').forEach(b=>b.tagName==='BUTTON'&&b.addEventListener('click',()=>{cat=b.dataset.cat;$$('.chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));redo();}));more.addEventListener('click',async()=>{await loadRest();shown+=24;shelf();});
+const redo=async()=>{shown=24;await loadRest();shelf();};if(find){find.addEventListener('input',redo);$$('[data-cat]').forEach(b=>b.tagName==='BUTTON'&&b.addEventListener('click',()=>{cat=b.dataset.cat;$$('.chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));redo();}));more.addEventListener('click',async()=>{await loadRest();shown+=24;shelf();});}
 // --- what this browser remembers: bests, places to carry on from, and unlocked games ---
-function badge(){let s={};try{s=JSON.parse(store.get('cbp-arcade-lic-v1')||'{}')||{};}catch{}const pass=s['QWjiHzyuknJlSXA7fL9JjQ=='];for(const e of cards.children){if(e.querySelector('i'))continue;const k=e.dataset.slug,spot=store.get(`gs-${k}-spot`),best=+store.get(`gs-${k}-best`)||0,st=+store.get(`gs-${k}-stars`)||0,n=(st&1)+(st>>1&1)+(st>>2&1),t=spot&&spot!=='null'?'Carry on':n?'★'.repeat(n)+'☆'.repeat(3-n):best>=1?`Best ${best.toFixed(0)} m`:pass||s[e.dataset.pid]?'Unlocked':'';if(t)e.insertAdjacentHTML('beforeend',`<i>${t}</i>`);}}
-const roch=()=>{try{const d=JSON.parse(store.get('gs-ringout')||'{}').ch||[];[...$('#roch').children].forEach((e,i)=>e.classList.toggle('on',d.includes(i)));}catch{}};roch();
-badge();loadRest().then(shelf);
+function badge(){let s={};try{s=JSON.parse(store.get('cbp-arcade-lic-v1')||'{}')||{};}catch{}const pass=s['QWjiHzyuknJlSXA7fL9JjQ=='];for(const e of $$('.card')){if(e.querySelector('i'))continue;const k=e.dataset.slug,spot=store.get(`gs-${k}-spot`),best=+store.get(`gs-${k}-best`)||0,st=+store.get(`gs-${k}-stars`)||0,n=(st&1)+(st>>1&1)+(st>>2&1),t=spot&&spot!=='null'?'Carry on':n?'★'.repeat(n)+'☆'.repeat(3-n):best>=1?`Best ${best.toFixed(0)} m`:pass||s[e.dataset.pid]?'Unlocked':'';if(t)e.insertAdjacentHTML('beforeend',`<i>${t}</i>`);}}
+function roch(){if(!$('#roch'))return;try{const d=JSON.parse(store.get('gs-ringout')||'{}').ch||[];[...$('#roch').children].forEach((e,i)=>e.classList.toggle('on',d.includes(i)));}catch{}}
+roch();
+badge();if(find)loadRest().then(shelf);
 // --- live labs: each card runs the physics it sells ---
 const TAU=Math.PI*2,col=(h,l=62)=>`hsl(${h} 95% ${l}%)`;
 const dot=(c,x,y,r,f)=>{c.fillStyle=f;c.beginPath();c.arc(x,y,r,0,TAU);c.fill();},ln=(c,p,s,w=2)=>{c.strokeStyle=s;c.lineWidth=w;c.beginPath();p.forEach((q,i)=>i?c.lineTo(...q):c.moveTo(...q));c.stroke();};

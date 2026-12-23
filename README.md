@@ -11,7 +11,7 @@ Work in `tools/factory`. First time: `npm i esbuild three@0.188.0`.
 Films without a screen: `render_short.py`.
 
 ## Look after the site
-- Prices, links, order of the first cards (`front`), hand-made games: `catalog.json`, then `node tools/build.mjs`. Never edit `index.html` or a factory game's page by hand; edit `tools/template.html` or `tools/game.html`.
+- Prices, links, order of the first cards (`front`), hand-made games: `catalog.json`, then `node tools/build.mjs`. Words on the main pages: `tools/pages/*.html` (line 1 is the title, line 2 the Google description, the rest is the page). Menu and footer: `tools/layout.html`. Never edit the finished `.html` pages in the top folder by hand, except the four older games.
 - Free minute, pass wording, price line, allowed web addresses (`HOSTS`): top of `tools/factory/src/pass.js`, then `ship.sh`. **If the site moves to a new address, add it to `HOSTS` first or every game will refuse to start.**
 - Look: `tools/factory/src/ink.js` (ink, pencil, paper), `css/site.css`, `engine/engine.css`.
 - Ring Out: `tools/game-src/`, bundled to `js/ring-out.js`.

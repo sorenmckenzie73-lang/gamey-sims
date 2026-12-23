@@ -27,7 +27,8 @@
    "buy": "https://sorenmckenzie3.gumroad.com/l/ballista-bastion",
    "price": "$9",
    "free": "First minute free",
-   "date": "2026-12-08"
+   "date": "2026-12-08",
+   "short": "One ballista. 24 Christmas sieges."
   },
   {
    "slug": "sky-courier",
@@ -48,7 +49,8 @@
    "buy": "https://sorenmckenzie3.gumroad.com/l/sky-courier",
    "price": "$9",
    "free": "First minute free",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "short": "Fly parcels between floating islands."
   },
   {
    "slug": "marble-run",
@@ -69,7 +71,8 @@
    "buy": "https://sorenmckenzie3.gumroad.com/l/marble-run",
    "price": "$9",
    "free": "First minute free",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "short": "Build the track. Drop the marble."
   },
   {
    "slug": "gravity-slingshot",
@@ -89,7 +92,8 @@
    "buy": "https://sorenmckenzie3.gumroad.com/l/gravity-slingshot",
    "price": "$9",
    "free": "First minute free",
-   "date": "2026-11-30"
+   "date": "2026-11-30",
+   "short": "Bend a rocket round the planets."
   }
  ],
  "next": null,

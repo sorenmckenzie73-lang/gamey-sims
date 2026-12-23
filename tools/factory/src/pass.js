@@ -10,9 +10,20 @@ const FREE=60,WAIT=20,NAME='Game Pass',PRICE='$15.99 a month. Cancel anytime.';
 const L=window.GSLicense=ArcadeLicense,mem={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
 // ---- freeze: hold every animation frame and sound, then hand them back ----
 const raf=window.requestAnimationFrame.bind(window),caf=window.cancelAnimationFrame.bind(window),q=new Map(),ctxs=[];let held=false,n=0;
-window.requestAnimationFrame=f=>held?(q.set(--n,f),n):raf(f);window.cancelAnimationFrame=i=>i<0?q.delete(i):caf(i);
+// ---- crash guard: one bad frame never ends a game, and a picture that has died never costs a save ----
+let asked=0,bad1=0,badAt=0,down=false,ranAt=performance.now();
+const run=f=>raf(t=>{ranAt=performance.now();const b=asked;try{f(t);}catch(e){console.error(e);oops(e);if(asked===b&&!down)run(f);}});
+function oops(){const t=performance.now();if(t-badAt>6000){bad1=0;badAt=t;}if(++bad1===1)hit('error',location.pathname.split('/').pop().replace('.html','')||'index');if(bad1>40)stuck('Something went wrong');}
+const saveNow=()=>{try{g?.onHold?.();}catch{}};
+function stuck(why){if(down||!g)return;down=true;saveNow();hold();const f=panel(`<h2>${why}</h2><p>${g.status?'Your spot is saved. One tap and you’re back.':'One tap and you’re back.'}</p><button type="button" class="go2">Start it again</button><a class="lk" href="games.html">Try another game</a>`);f('.go2').onclick=()=>location.reload();f('.go2').focus({preventScroll:true});}
+addEventListener('error',e=>{if(e.error)oops();});addEventListener('unhandledrejection',()=>oops());
+// phones drop the 3D picture when they run low on memory. Save at once; if it doesn't come back by itself, offer a restart
+let lost=0;document.addEventListener('webglcontextlost',e=>{if(!g||!e.target.isConnected)return;e.preventDefault();saveNow();clearTimeout(lost);lost=setTimeout(()=>stuck('The picture stopped'),1500);},true);document.addEventListener('webglcontextrestored',()=>clearTimeout(lost),true);
+// save while playing, not only when leaving
+setInterval(()=>{if(g&&!held&&!document.hidden){let on=false;try{on=g.live();}catch{}if(on)saveNow();}},5000);
+window.requestAnimationFrame=f=>{asked++;return held?(q.set(--n,f),n):run(f);};window.cancelAnimationFrame=i=>i<0?q.delete(i):caf(i);
 for(const k of['AudioContext','webkitAudioContext']){const A=window[k];if(A)window[k]=class extends A{constructor(...a){super(...a);ctxs.push(this);}resume(){return held?Promise.resolve():super.resume();}};}
-const hold=()=>{held=true;ctxs.forEach(c=>c.state==='running'&&c.suspend());},release=()=>{held=false;const f=[...q.values()];q.clear();f.forEach(g=>raf(g));ctxs.forEach(c=>c.state==='suspended'&&c.resume());};
+const hold=()=>{held=true;ctxs.forEach(c=>c.state==='running'&&c.suspend());},release=()=>{held=false;const f=[...q.values()];q.clear();f.forEach(g=>run(g));ctxs.forEach(c=>c.state==='suspended'&&c.resume());};
 const inside=e=>host&&e.composedPath().includes(host);
 for(const k of['keydown','keyup','pointerdown','pointermove','pointerup','mousedown','touchstart','click'])addEventListener(k,e=>{if(held&&!inside(e))e.stopImmediatePropagation();},{capture:true});
 // losing focus to the key box or the shop tab must not open a game's own pause screen underneath

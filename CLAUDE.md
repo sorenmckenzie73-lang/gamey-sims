@@ -26,3 +26,15 @@ Every game must work on a phone, a tablet and a computer. Before publishing, run
 
 ## Accounts, sharing and visitor numbers
 The site's address, server address and Google client ID live only in `catalog.json` under `site`. Server code and setup steps: `server/README.md`. Never put anyone's email address, a password or a secret in this repository: it is public. The licence check has one source, `tools/factory/src/license.js`, bundled into `js/pass.js`; the older games use it through `window.GSLicense`.
+
+## The 30-player gate
+No new game goes live until it passes. `tools/factory/swing/thirty.py` is the pattern: 30 robot players with different skill, device and habits, each with something going wrong (phone dies, storage full or damaged, 3D picture lost, screen turned, keys mashed, two tabs, slow internet, no sound). Release only when:
+1. All 30 pass on the final build: no page errors, no broken numbers, nothing off screen, a run always ends, and playing again always works.
+2. Progress survives a reload, a closed tab and one damaged save.
+3. Balance: a new player wins the first level roughly half the time, no level kills everyone, and playing still for a few seconds is not instant death.
+4. You have looked at screenshots of every screen on a phone, a phone sideways and a computer.
+5. The video maker opens on action, not an empty scene.
+Robots find faults; they can't say if a game is fun. Never call a game "4 or 5 stars" from this test: only real players can give stars.
+
+## Crash guard
+`js/pass.js` protects every game: a bad frame is skipped, the spot is saved every 5 seconds while playing, and if the 3D picture is lost the player gets one button to carry on. A new game must pass `live` and `onHold` (its save) to `GSPass.game`.

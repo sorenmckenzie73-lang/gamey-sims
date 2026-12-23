@@ -14,6 +14,25 @@
  },
  "games": [
   {
+   "slug": "swing-thing",
+   "title": "Swing Thing",
+   "tagline": "You have a wrecking ball on a chain. The food has legs. Swing, smash, upgrade and fuse through five tables and five bosses.",
+   "category": "Fighting",
+   "tags": [
+    "wrecking ball",
+    "upgrades",
+    "bosses",
+    "survive",
+    "roguelite",
+    "food"
+   ],
+   "file": "swing-thing.html",
+   "thumb": "covers/swing-thing.jpg",
+   "free": "First minute free",
+   "date": "2026-12-23",
+   "short": "One ball. One chain. A lot of angry food."
+  },
+  {
    "slug": "ballista-bastion",
    "title": "Ballista Bastion",
    "tagline": "Hold the castle with real projectile physics: set your angle and launch speed, beat the wind, and stop 24 Christmas sieges.",
@@ -202,6 +221,7 @@
  },
  "note": "Factory games come from g/*.json and get their page, card and place on the home page by themselves. \"games\" here lists only the hand-made ones. \"front\" orders the first cards.",
  "front": [
+  "swing-thing",
   "stickman-sprint",
   "evolve-island",
   "blob-gauntlet",

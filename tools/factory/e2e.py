@@ -1,6 +1,6 @@
 import threading,http.server,sys,os,json
 from playwright.sync_api import sync_playwright
-S=__import__('os').path.abspath(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'..','..'))
+S='/home/claude/site'
 class Q(http.server.SimpleHTTPRequestHandler):
   def __init__(s,*a,**k):super().__init__(*a,directory=S,**k)
   def log_message(s,*a):pass

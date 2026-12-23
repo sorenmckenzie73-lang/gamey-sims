@@ -15,6 +15,7 @@ Films without a screen: `render_short.py`.
 - Free minute, pass wording, price line, allowed web addresses (`HOSTS`): top of `tools/factory/src/pass.js`, then `ship.sh`. **If the site moves to a new address, add it to `HOSTS` first or every game will refuse to start.**
 - Look: `tools/factory/src/ink.js` (ink, pencil, paper), `css/site.css`, `engine/engine.css`.
 - Ring Out: `tools/game-src/`, bundled to `js/ring-out.js`.
+- Swing Thing: `tools/factory/swing/` (`sim.js` rules, tables, bosses, upgrades; `draw.js` looks; `main.js` controls, menus, saves, video maker; `page.py` page text; `build.sh` bundles). `node test.mjs 16` plays hundreds of runs for balance.
 - Blob Gauntlet: `tools/factory/blob/` (`sim.js` rules and courses, `draw.js` looks, `main.js` controls and menus, `page.py` page text). `node blob/test.mjs 60 .8` races it 60 times per round. Bundle: `npx esbuild blob/main.js --bundle --format=esm --minify --loader:.json=json --outfile=<site>/engine/blob.js`, then run the build.
 
 ## Do not change

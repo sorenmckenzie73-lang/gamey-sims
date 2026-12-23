@@ -30,6 +30,9 @@ function ask(){hold();pill?.remove();pill=null;const say=g.status?.()||{},f=pane
 <a class="go" href="${L.PASS_URL}" target="_blank" rel="noopener">Get ${NAME}</a><p class="sm">Every game on Gamey Sims. ${PRICE} It’s called Physics Arcade Pass on Gumroad.</p>${g.buy?`<a class="lk" href="${esc(g.buy)}" target="_blank" rel="noopener">Or get just this game for ${esc(g.price)}</a>`:''}
 <form><label for="k">Already have it? Paste the key from your receipt</label><div class="row"><input id="k" autocomplete="off" spellcheck="false" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX"><button>Continue</button></div></form><p id="m" role="status"></p><a class="lk" href="./#games">Try another game</a>${window.GS_PREVIEW?'<button id="pv" type="button">Preview only: pretend I have it</button>':''}`);
   const m=f('#m');f('form').onsubmit=async e=>{e.preventDefault();const v=f('#k').value.trim();if(v.length<10){m.textContent='Paste the whole key.';return;}m.textContent='Checking…';const r=await L.activate(v).catch(()=>'That didn’t work. Try again.');if(r)m.textContent=r;else unlocked();};if(f('#pv'))f('#pv').onclick=unlocked;f('.go').focus({preventScroll:true});}
+// the same key box, opened from a menu: nothing is frozen and it can be closed
+function enter(){if(own||!g)return;const f=panel(`<h2>Enter your key</h2><p>Paste the key from your Gumroad receipt. It opens every game on this device.</p><form><label for="k">Key</label><div class="row"><input id="k" autocomplete="off" spellcheck="false" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX"><button>Unlock</button></div></form><p id="m" role="status"></p><a class="lk" href="${L.PASS_URL}" target="_blank" rel="noopener">I don’t have one yet</a><button type="button" id="no">Close</button>`);
+  const m=f('#m');f('form').onsubmit=async e=>{e.preventDefault();const v=f('#k').value.trim();if(v.length<10){m.textContent='Paste the whole key.';return;}m.textContent='Checking…';const r=await L.activate(v).catch(()=>'That didn’t work. Try again.');if(r)m.textContent=r;else unlocked();};f('#no').onclick=()=>{host?.remove();host=null;};f('#k').focus();}
 function unlocked(){own=true;host?.remove();host=null;pill?.remove();pill=null;release();g.onUnlock?.();}
 // the key was entered in another tab: carry on here too
 addEventListener('storage',async e=>{if(e.key==='cbp-arcade-lic-v1'&&g&&!own&&await L.check())unlocked();});
@@ -42,6 +45,6 @@ if(bad){hold();const go=()=>panel(`<h2>${bad}</h2><p>Play it, and every other ga
 window.GSPass={blocked:!!bad,NAME,FREE,get own(){return own},get left(){return Math.max(0,FREE-spent)},get held(){return held},
   // game({slug,name,pid,buy,price, live, nice, safe, status, onHold, onUnlock})
   game(o){g=o;own=false;spent=mem.get('gs-min-'+o.slug,0);over=spent>=FREE?WAIT-3:0;L.configure({gameName:o.name,gamePid:o.pid||null});ready=L.check().then(ok=>{if(ok){own=true;pill?.remove();pill=null;if(held&&host)unlocked();else o.onUnlock?.();}return ok;}).catch(()=>false);return ready;},
-  stop(){g=null;pill?.remove();pill=null;}};
+  enter,stop(){g=null;pill?.remove();pill=null;}};
 if(!bad)setInterval(tick,100);
 })();

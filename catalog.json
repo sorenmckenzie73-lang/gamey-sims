@@ -6,8 +6,8 @@
   "pass_url": "https://sorenmckenzie3.gumroad.com/l/arcade-pass",
   "pass_price": "$15.99",
   "pass_name": "Game Pass",
-  "api": "",
-  "google_client_id": "",
+  "api": "https://gamey-sims.sorenmckenzie73.workers.dev",
+  "google_client_id": "730282442311-p50fm0su76ern490ivu1j7v332rh9mp7.apps.googleusercontent.com",
   "old_urls": [
    "https://sorenmckenzie73-lang.github.io/gamey-sims/"
   ]

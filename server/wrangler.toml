@@ -10,6 +10,6 @@ database_id = "c8f72c4e-8473-42a1-8d09-46ff4826ef82"
 [vars]
 # every address the site lives at, commas between
 SITES = "https://sorenmckenzie73-lang.github.io"
-GOOGLE_CLIENT_ID = "FILL-IN"
+GOOGLE_CLIENT_ID = "730282442311-p50fm0su76ern490ivu1j7v332rh9mp7.apps.googleusercontent.com"
 PRODUCTS = "QWjiHzyuknJlSXA7fL9JjQ==,urvWbEQEcs5LkGZkTqL_IA==,Y7VnBmpZuPDRNcSmpvB3fw==,gtt1STJN6RuZVP-mOin2WQ==,fHhbDvBlIRMWl_qJ6foxtQ=="
 # Private setting, never in this file: OWNER (the Google address allowed to see analytics)

@@ -1,5 +1,5 @@
 # The Gamey Sims server
-Google sign-in, automatic pass enforcement and visitor numbers. Optional: while `api` in `catalog.json` is empty the site runs without it.
+Google sign-in, automatic pass enforcement and visitor numbers. Switched on in December 2026. If `api` in `catalog.json` is emptied, the site runs without it.
 
 ## Switch it on (once)
 1. **Cloudflare** (free plan): the owner makes an account. Then, in this folder: `npx wrangler login`, `npx wrangler d1 create gamey-sims` (put the id it prints in `wrangler.toml`), `npx wrangler d1 execute gamey-sims --remote --file schema.sql`.

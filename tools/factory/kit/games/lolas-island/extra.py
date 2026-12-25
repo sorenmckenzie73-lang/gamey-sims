@@ -30,6 +30,7 @@ def extra(g,J,fail,note):
     g.wait_for_timeout(1000);J("Object.values(lol.W()).every(w=>w.due>Date.now()+2*864e5)") or fail.append('gap did not grow after bringing words back');note.append('faded words brought back, next gap is 3 days')
     # own word
     J("game.K.menu()");g.wait_for_timeout(80);g.click('text=Keep your own word');g.wait_for_timeout(100);g.fill('#wt','Quetzalito');g.fill('#wp','my bird');g.click('.wf .btn.go');g.wait_for_timeout(80);J("lol.W().x1.es")=='Quetzalito' or fail.append('own word not kept');J("lol.W().x1.due=1;0");J("window.kitNoAsk=1;game.K.start(0);0");J("game.K.menu()");g.wait_for_timeout(80);g.click('text=Your words');g.wait_for_timeout(80);g.locator('#card .btn').first.click();g.wait_for_timeout(120);g.click('[data-c=go]');g.wait_for_timeout(60);J("lol.q.t")=='own' or fail.append('own word never asked');g.wait_for_timeout(60);g.fill('#wt','quetzalito');g.keyboard.press('Enter');g.wait_for_timeout(40);J("lol.s.ok") or fail.append('own word marked wrong');note.append('own word asked back')
+    J("window.sp=[];speechSynthesis.speak=u=>sp.push(u.text);lol.say('Quetzalito',true);sp.length")==0 or fail.append('own word sent to an online voice')
     any('quetzal' in q.lower() for q in sent) and fail.append('own word left the device');J("game.K.start(0)")
     # every kind of question, answered with real clicks
     J("lol.seed(36,0)");seen=[]

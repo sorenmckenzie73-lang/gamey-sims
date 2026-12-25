@@ -1,7 +1,7 @@
 // Six monsters and sixteen snacks, all made from simple glossy shapes.
 import{T}from'../../core/three/gloss3d.js';import{bake}from'../../core/three/bake.js';import{RoundedBoxGeometry}from'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 export function larder(V){const{PI,sin,cos,abs}=Math,mc={},M=(c,r=.2,o)=>mc[c+'/'+r+JSON.stringify(o||0)]??=V.lac(c,{roughness:r,...o}),tint=(c,k)=>{const q=new T.Color(c);return(k>0?q.lerp(new T.Color(0xffffff),k):q.multiplyScalar(1+k)).getHex();},
- S=(g,r,m,x=0,y=0,z=0,a=1,b=1,c=1)=>{const o=V.mesh(new T.SphereGeometry(r,26,18),m,x,y,z,g);o.scale.set(a,b,c);return o;},C=(g,a,b,h,m,x=0,y=0,z=0,n=28)=>V.mesh(new T.CylinderGeometry(a,b,h,n),m,x,y,z,g),K=(g,r,h,m,x=0,y=0,z=0,n=22)=>V.mesh(new T.ConeGeometry(r,h,n),m,x,y,z,g),R=(g,r,t,m,x=0,y=0,z=0,arc=PI*2)=>V.mesh(new T.TorusGeometry(r,t,12,34,arc),m,x,y,z,g),B=(g,w,h,d,m,x=0,y=0,z=0,r=.05)=>V.mesh(new RoundedBoxGeometry(w,h,d,3,r),m,x,y,z,g);
+ S=(g,r,m,x=0,y=0,z=0,a=1,b=1,c=1)=>{const o=V.mesh(new T.SphereGeometry(r,...(r<.12?[12,8]:r<.3?[18,12]:r<.7?[24,16]:[40,28])),m,x,y,z,g);o.scale.set(a,b,c);return o;},C=(g,a,b,h,m,x=0,y=0,z=0,n=28)=>V.mesh(new T.CylinderGeometry(a,b,h,n),m,x,y,z,g),K=(g,r,h,m,x=0,y=0,z=0,n=22)=>V.mesh(new T.ConeGeometry(r,h,n),m,x,y,z,g),R=(g,r,t,m,x=0,y=0,z=0,arc=PI*2)=>V.mesh(new T.TorusGeometry(r,t,12,34,arc),m,x,y,z,g),B=(g,w,h,d,m,x=0,y=0,z=0,r=.05)=>V.mesh(new RoundedBoxGeometry(w,h,d,3,r),m,x,y,z,g);
  const COLS=[0xf0304a,0x2f8cff,0xffc81f,0x34bf62],ink=M(0x17122c,.08),wh=M(0xffffff,.15),hi=new T.MeshBasicMaterial({color:0xffffff});
  // the snacks sit on the plate with their feet at 0 and are about 1 wide
  function snack(k,c){const g=new T.Group(),col=COLS[c],m=M(col,.12),dk=M(tint(col,-.35)),lt=M(tint(col,.55));

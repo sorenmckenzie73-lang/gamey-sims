@@ -14,6 +14,24 @@
  },
  "games": [
   {
+   "slug": "burnt-toast",
+   "title": "Burnt Toast",
+   "tagline": "The bakery clock has stopped, so you’re the clock. Put things in the oven, stack cakes while you wait, and take them out when it feels right. 36 mornings of finding out how long things really take.",
+   "category": "Brain games",
+   "tags": [
+    "3d",
+    "bakery",
+    "time",
+    "focus",
+    "cooking"
+   ],
+   "file": "burnt-toast.html",
+   "thumb": "covers/burnt-toast.jpg",
+   "free": "First minute free",
+   "date": "2026-12-25",
+   "short": "The clock’s broken. You’re the clock."
+  },
+  {
    "slug": "shadow-museum",
    "title": "The Shadow Museum",
    "tagline": "Every statue has gone and only the shadows are left. Build them back out of glossy blocks, spot the fakes and work out who took the photos. 36 rooms that train you to think in 3D.",
@@ -813,6 +831,7 @@
   "lolas-island": "gloss",
   "old-stone-knees": "gloss",
   "fooled-by-a-fox": "gloss",
-  "shadow-museum": "gloss"
+  "shadow-museum": "gloss",
+  "burnt-toast": "gloss"
  }
 }

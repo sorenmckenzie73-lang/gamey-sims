@@ -14,6 +14,24 @@
  },
  "games": [
   {
+   "slug": "too-close",
+   "title": "Too Close",
+   "tagline": "You’re looking at something from much too near. Step back as little as you can and say what it is. 42 things to work out, from your own kitchen to the far side of the solar system, and every one has a reason for looking like that.",
+   "category": "Brain games",
+   "tags": [
+    "3d",
+    "guess",
+    "looking",
+    "science",
+    "curiosity"
+   ],
+   "file": "too-close.html",
+   "thumb": "covers/too-close.jpg",
+   "free": "First minute free",
+   "date": "2026-12-25",
+   "short": "What is it?"
+  },
+  {
    "slug": "keep-digging",
    "title": "Keep Digging",
    "tagline": "Dig from your own back garden to the middle of the Earth. Crocodile dens, a train station, worms living in solid rock, and a sea of liquid iron. 29 real things at their real depths. Have a guess, then go and see.",
@@ -889,6 +907,7 @@
   "burnt-toast": "gloss",
   "dont-open-it": "gloss",
   "picky-eater": "gloss",
-  "keep-digging": "gloss"
+  "keep-digging": "gloss",
+  "too-close": "gloss"
  }
 }

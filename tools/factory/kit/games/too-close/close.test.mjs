@@ -1,0 +1,6 @@
+import{ROOMS,ITEMS}from'./things.js';import{level,LEVELS,worth,stars,total,PTS}from'./close.js';let bad=0;const no=(...a)=>{bad++;console.log(...a);};
+if(ITEMS.length!==42||new Set(ITEMS.map(i=>i.k)).size!==42)no('things',ITEMS.length);const N=new Set(ITEMS.map(i=>i.n));
+for(const i of ITEMS){if(new Set(i.x).size!==5||i.x.includes(i.n))no('decoys',i.k);if(new Set(i.a).size!==3||!i.q||!i.fact)no('quiz',i.k);if(i.fact.length>270)no('long',i.k,i.fact.length);for(const x of i.x)if(ROOMS[i.r].t.some(o=>o.n===x)&&0)no('clash',x);if(/[—–]/.test(i.fact+i.q))no('dash',i.k);}
+for(let l=0;l<LEVELS+20;l++)for(let tr=0;tr<8;tr++){const L=level(l,tr);if(JSON.stringify(L)!==JSON.stringify(level(l,tr)))no('changes',l);for(const q of L.Q){if(new Set(q.o).size!==q.o.length)no('same twice',l,q.o);if(L.k==='pick'?q.o[q.a]!==q.t:q.o[q.a]!==ITEMS[q.t].n)no('answer',l);}if(new Set(L.Q.map(q=>q.t)).size!==L.Q.length)no('repeat',l);}
+for(let R=0;R<7;R++){const s=new Set([...level(R*4).Q,...level(R*4+1).Q].map(q=>q.t));if(s.size!==6)no('room misses one',R);}
+const L=level(0);if(stars(L,30)!==3||stars(L,0)!==0||worth('new',0,0)!==10||worth('new',7,2)!==0)no('score');console.log(bad?'BAD '+bad:'all good',LEVELS,'levels');

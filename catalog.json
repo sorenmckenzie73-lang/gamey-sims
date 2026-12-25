@@ -14,6 +14,24 @@
  },
  "games": [
   {
+   "slug": "forgetful-ghost",
+   "title": "The Forgetful Ghost",
+   "tagline": "Leave odd things around a haunted house, then walk back and remember them. Learn the memory palace, from 4 things to 20, and use it on your own lists.",
+   "category": "Brain games",
+   "tags": [
+    "memory",
+    "study",
+    "brain",
+    "ghost",
+    "learning"
+   ],
+   "file": "forgetful-ghost.html",
+   "thumb": "covers/forgetful-ghost.jpg",
+   "free": "First minute free",
+   "date": "2026-12-25",
+   "short": "Remember for it. Learn to remember."
+  },
+  {
    "slug": "dragon-wants-it",
    "title": "Dragon Wants It",
    "tagline": "You hold the purse at the fair, and your dragon wants everything. Spot the sellers’ tricks, keep it calm, and save for the den. 36 days, 6 fairs.",
@@ -680,6 +698,7 @@
   "two-minute-boss": "gloss",
   "keep-the-fire": "gloss",
   "paper-lanterns": "gloss",
-  "dragon-wants-it": "gloss"
+  "dragon-wants-it": "gloss",
+  "forgetful-ghost": "gloss"
  }
 }

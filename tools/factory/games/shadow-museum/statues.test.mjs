@@ -1,0 +1,7 @@
+import{level,LEVELS,solved,isSame,photo,ROT,turnB,NAMES,shadows}from'./statues.js';let bad=0;const no=(...a)=>{bad++;if(bad<9)console.log(...a);};if(ROT.length!==24)no('turns',ROT.length);const c={};
+// the fewest blocks, worked out the slow way on small ones, must be the number the game says
+const least=q=>{const cells=[];for(let y=0;y<q.N;y++)for(let x=0;x<q.N;x++)for(let z=0;z<q.N;z++)if(q.F[y][x]&&q.S[y][z]&&(!q.top||q.T[x][z]))cells.push([x,y,z]);let best=99;const go=(i,B)=>{if(B.length>=best)return;if(solved(q,B)){best=B.length;return;}if(i>=cells.length)return;go(i+1,[...B,cells[i]]);go(i+1,B);};if(cells.length<=17)go(0,[]);return best;};
+let chk=0;for(let l=0;l<LEVELS+10;l++)for(let tr=0;tr<12;tr++){const t0=Date.now(),L=level(l,tr);if(Date.now()-t0>250)no('slow',l,Date.now()-t0);for(const q of L){c[q.t]=(c[q.t]||0)+1;if(q.t==='build'){if(!solved(q,q.A))no('own answer wrong',l);if(solved(q,q.A.slice(1)))no('one too many',l);if(q.N===3&&tr<5){const b=least(q);if(b<99){chk++;if(b!==q.par)no('fewest is',b,'not',q.par);}}}
+ if(q.t==='turn'){q.O.forEach((B,i)=>{if(isSame(q.A,B)!==(i===q.ans))no('fake is real',l,i);if(B.length!==q.A.length)no('blocks');});if(JSON.stringify(turnB(q.A,ROT[q.r]))==='')no();}
+ if(q.t==='peek'){const P=[...Array(q.V).keys()].map(v=>JSON.stringify(photo(q.B,q.C,q.N,v)));if(P.filter(p=>p===P[q.ans]).length!==1)no('two guards',l);}}}
+console.log(c,'fewest blocks checked the slow way on',chk,'. pictures:',NAMES.length);console.log(bad?'BAD '+bad:'all good');

@@ -14,6 +14,24 @@
  },
  "games": [
   {
+   "slug": "shadow-museum",
+   "title": "The Shadow Museum",
+   "tagline": "Every statue has gone and only the shadows are left. Build them back out of glossy blocks, spot the fakes and work out who took the photos. 36 rooms that train you to think in 3D.",
+   "category": "Brain games",
+   "tags": [
+    "3d",
+    "shadows",
+    "blocks",
+    "puzzle",
+    "spatial"
+   ],
+   "file": "shadow-museum.html",
+   "thumb": "covers/shadow-museum.jpg",
+   "free": "First minute free",
+   "date": "2026-12-25",
+   "short": "The statues are gone. The shadows stayed."
+  },
+  {
    "slug": "fooled-by-a-fox",
    "title": "Fooled by a Fox",
    "tagline": "A fox runs a fair where every tent uses a trick that works on nearly everybody. Get fooled, see how he did it, then beat him at it. 36 games, five tricks.",
@@ -794,6 +812,7 @@
   "late-post": "gloss",
   "lolas-island": "gloss",
   "old-stone-knees": "gloss",
-  "fooled-by-a-fox": "gloss"
+  "fooled-by-a-fox": "gloss",
+  "shadow-museum": "gloss"
  }
 }

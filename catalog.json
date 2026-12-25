@@ -14,6 +14,24 @@
  },
  "games": [
   {
+   "slug": "lolas-island",
+   "title": "Lola’s Island",
+   "tagline": "Say it in Spanish and it’s real. Every word you learn becomes something on your island, and fades until you call it back. 36 days, 96 words and phrases.",
+   "category": "Brain games",
+   "tags": [
+    "spanish",
+    "language",
+    "words",
+    "learning",
+    "island"
+   ],
+   "file": "lolas-island.html",
+   "thumb": "covers/lolas-island.jpg",
+   "free": "First minute free",
+   "date": "2026-12-25",
+   "short": "Say it in Spanish and it’s real."
+  },
+  {
    "slug": "late-post",
    "title": "The Late Post",
    "tagline": "A glossy little mail train that runs on your typing. Learn every key, two at a time, with no clock. 36 runs, six lines, and your real speed before and after.",
@@ -737,6 +755,7 @@
   "dragon-wants-it": "gloss",
   "forgetful-ghost": "gloss",
   "who-had-the-soup": "gloss",
-  "late-post": "gloss"
+  "late-post": "gloss",
+  "lolas-island": "gloss"
  }
 }

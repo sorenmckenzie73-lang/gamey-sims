@@ -14,6 +14,150 @@
  },
  "games": [
   {
+   "slug": "paint-spill",
+   "title": "Paint Spill",
+   "tagline": "Your paint starts in one corner. Pick colours to make it spread, and cover the whole floor before the moves run out.",
+   "category": "Brain games",
+   "tags": [
+    "brain",
+    "planning",
+    "puzzle",
+    "focus",
+    "daily"
+   ],
+   "file": "paint-spill.html",
+   "thumb": "covers/paint-spill.jpg",
+   "free": "First minute free",
+   "date": "2026-12-24",
+   "short": "Flood the floor from one corner."
+  },
+  {
+   "slug": "slippery-business",
+   "title": "Slippery Business",
+   "tagline": "You’re on ice and every push sends you sliding. Plan the slides to pick up every gem and miss every mine.",
+   "category": "Brain games",
+   "tags": [
+    "brain",
+    "planning",
+    "puzzle",
+    "focus",
+    "daily"
+   ],
+   "file": "slippery-business.html",
+   "thumb": "covers/slippery-business.jpg",
+   "free": "First minute free",
+   "date": "2026-12-24",
+   "short": "Get every gem. You can’t stop when you like."
+  },
+  {
+   "slug": "mind-your-step",
+   "title": "Mind Your Step",
+   "tagline": "Clear a field without setting anything off. The numbers always tell you enough, so you never have to guess.",
+   "category": "Brain games",
+   "tags": [
+    "brain",
+    "focus",
+    "puzzle",
+    "focus",
+    "daily"
+   ],
+   "file": "mind-your-step.html",
+   "thumb": "covers/mind-your-step.jpg",
+   "free": "First minute free",
+   "date": "2026-12-24",
+   "short": "Clear the field. No guessing needed."
+  },
+  {
+   "slug": "island-hopper",
+   "title": "Island Hopper",
+   "tagline": "Join every island with the right number of bridges. Draw them with your finger and never cross two.",
+   "category": "Brain games",
+   "tags": [
+    "brain",
+    "logic",
+    "puzzle",
+    "focus",
+    "daily"
+   ],
+   "file": "island-hopper.html",
+   "thumb": "covers/island-hopper.jpg",
+   "free": "First minute free",
+   "date": "2026-12-24",
+   "short": "Build the bridges. Reach every island."
+  },
+  {
+   "slug": "camp-rules",
+   "title": "Camp Rules",
+   "tagline": "Pitch one tent for every tree on the campsite, and keep the campers from ever touching each other.",
+   "category": "Brain games",
+   "tags": [
+    "brain",
+    "logic",
+    "puzzle",
+    "focus",
+    "daily"
+   ],
+   "file": "camp-rules.html",
+   "thumb": "covers/camp-rules.jpg",
+   "free": "First minute free",
+   "date": "2026-12-24",
+   "short": "Every tree gets a tent. Tents hate neighbours."
+  },
+  {
+   "slug": "knot-again",
+   "title": "Knot Again",
+   "tagline": "A knot of dots and lines. Drag the dots about until not one line crosses another.",
+   "category": "Brain games",
+   "tags": [
+    "brain",
+    "spatial",
+    "puzzle",
+    "focus",
+    "daily"
+   ],
+   "file": "knot-again.html",
+   "thumb": "covers/knot-again.jpg",
+   "free": "First minute free",
+   "date": "2026-12-24",
+   "short": "Move the dots until no lines cross."
+  },
+  {
+   "slug": "turntable",
+   "title": "Turntable",
+   "tagline": "Numbered tiles on a turntable. Spin blocks of four or nine until every tile is back in its place.",
+   "category": "Brain games",
+   "tags": [
+    "brain",
+    "spatial",
+    "puzzle",
+    "focus",
+    "daily"
+   ],
+   "file": "turntable.html",
+   "thumb": "covers/turntable.jpg",
+   "free": "First minute free",
+   "date": "2026-12-24",
+   "short": "Turn the blocks until it all lines up."
+  },
+  {
+   "slug": "branch-line",
+   "title": "Branch Line",
+   "tagline": "Lay a single railway from A to B, using the counts along the edges to work out where the track runs.",
+   "category": "Brain games",
+   "tags": [
+    "brain",
+    "planning",
+    "puzzle",
+    "focus",
+    "daily"
+   ],
+   "file": "branch-line.html",
+   "thumb": "covers/branch-line.jpg",
+   "free": "First minute free",
+   "date": "2026-12-24",
+   "short": "Lay one railway from A to B."
+  },
+  {
    "slug": "light-work",
    "title": "Light Work",
    "tagline": "Bounce, bend and split a beam of light until every sleeping lamp wakes up. 24 puzzles built on real optics, and an open bench to play with.",
@@ -414,6 +558,14 @@
   "sky-courier": "box",
   "marble-run": "wood",
   "gravity-slingshot": "night",
-  "light-work": "wood"
+  "light-work": "wood",
+  "island-hopper": "gloss",
+  "branch-line": "gloss",
+  "knot-again": "gloss",
+  "paint-spill": "gloss",
+  "mind-your-step": "gloss",
+  "slippery-business": "gloss",
+  "turntable": "gloss",
+  "camp-rules": "gloss"
  }
 }

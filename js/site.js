@@ -4,7 +4,7 @@ const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k
 // --- visitor counts (only when the site has its server) ---
 const CFG=window.GSCFG||{},page=(location.pathname.split('/').pop()||'index').replace('.html','');
 if(!window.GSHit)window.GSHit=(kind,what,from)=>{if(!CFG.api||navigator.globalPrivacyControl||navigator.doNotTrack==='1')return;try{navigator.sendBeacon(CFG.api+'/hit',JSON.stringify({kind,what,from}));}catch{}};
-if(page!=='stats'){let f='';try{f=new URL(document.referrer).hostname;}catch{}if(!(window.GSPass&&page!=='index'))GSHit('view',page==='index'?'home':page,f===location.hostname?'':f);}
+if(page!=='stats'){let f=(new URLSearchParams(location.search).get('from')||'').toLowerCase();if(!/^[a-z0-9-]{2,20}$/.test(f)){f='';try{f=new URL(document.referrer).hostname;}catch{}}if(!(window.GSPass&&page!=='index'))GSHit('view',page==='index'?'home':page,f===location.hostname?'':f);}
 addEventListener('click',e=>{if(e.target.closest?.('a[href*="arcade-pass"]'))GSHit('buy',page==='index'?'home':page);});
 // --- start the free game ---
 const startBtn=$('#start');

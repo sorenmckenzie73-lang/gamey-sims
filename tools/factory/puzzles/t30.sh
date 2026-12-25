@@ -1,0 +1,1 @@
+cd /home/claude/kit/game-studio; for s in "$@"; do timeout 1500 python3 core/test30.py $s --site /home/claude/site > /tmp/t30_$s.txt 2>&1; echo "$s $(grep -c ' ok ' /tmp/t30_$s.txt)/30 $(date +%H:%M)" >> /tmp/t30.txt; done

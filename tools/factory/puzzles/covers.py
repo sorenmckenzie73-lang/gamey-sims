@@ -1,0 +1,9 @@
+# 800x450 share picture from real play, with the game's name on it
+import sys;sl=sys.argv[1:];sys.argv=['x','--site','/home/claude/site'];sys.path.insert(0,'/home/claude/kit/game-studio/core')
+from web import *;import subprocess,json
+with sync_playwright() as p:
+    b=chrome(p)
+    for s in sl:
+        J=json.load(open(f'/home/claude/kit/game-studio/games/{s}/game.json'));g=b.new_page(viewport=dict(width=1200,height=675));g.goto(U+s+'.html');g.wait_for_function('!!window.game');g.evaluate("window.kitSkip=1;game.K.start(%d);game.robot={s:.97,seed:5};game.tick(80);game.robot=null;window.GSPass&&GSPass.stop&&GSPass.stop()"%J.get('coverLevel',9));g.wait_for_timeout(300)
+        g.evaluate("""([n,k])=>{game.K.pause();document.querySelector('#pause').hidden=true;document.querySelector('#hud').hidden=true;document.querySelectorAll('body>*:not(#stage)').forEach(e=>{e.style&&(e.style.display='none')});const d=document.createElement('div');d.style.cssText='position:fixed;left:44px;top:50%;transform:translateY(-50%);width:410px;z-index:99;font-family:Poppins';d.innerHTML=`<div style="padding:0 8px 10px 0;font:800 72px/.94 Poppins;letter-spacing:-.04em;background:linear-gradient(180deg,#fff 15%,var(--t1) 50%,var(--t2) 100%);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 4px 0 #0a0f2c) drop-shadow(0 10px 16px #000b)">${n}</div><div style="font:700 23px/1.25 Poppins;color:#fff;margin-top:8px;text-shadow:0 2px 8px #000">${k}</div><div style="display:flex;align-items:center;gap:10px;margin-top:22px;font:700 21px Poppins;color:#fff;text-shadow:0 2px 8px #000"><img src="img/logo.svg" width=38>Gamey Sims</div>`;document.body.append(d);puz.shift(.66)}""",[J['title'],J['hook']]);g.wait_for_timeout(300);g.screenshot(path='/tmp/c.png');subprocess.run(['convert','/tmp/c.png','-resize','800x450','-quality','86',f'/home/claude/kit/game-studio/games/{s}/cover.jpg']);g.close()
+    b.close()

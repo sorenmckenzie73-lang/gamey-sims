@@ -71,7 +71,7 @@ with sync_playwright() as pw:
         if q in('keys','pad'):
             a=J(SN);cam=J("JSON.stringify(game.K.input)")
             if q=='keys':
-                g.keyboard.down('ArrowRight');g.wait_for_timeout(400);x=J("game.K.input.x");g.keyboard.up('ArrowRight');g.keyboard.down('d');g.wait_for_timeout(100);x2=J("game.K.input.x");g.keyboard.up('d');g.wait_for_timeout(80);r=J("game.K.input.x");g.keyboard.press('Escape');pz=J("game.mode");g.keyboard.press('Escape');pr=J("game.mode")
+                g.keyboard.down('ArrowRight');g.wait_for_timeout(60);x=J("game.K.input.x");g.wait_for_timeout(340);g.keyboard.up('ArrowRight');J("game.K.cardOpen()") and J(CLOSE);g.keyboard.down('d');g.wait_for_timeout(60);x2=J("game.K.input.x");g.keyboard.up('d');g.wait_for_timeout(300);J("game.K.cardOpen()") and J(CLOSE);r=J("game.K.input.x");g.keyboard.press('Escape');pz=J("game.mode");g.keyboard.press('Escape');pr=J("game.mode")
             else:
                 J("__p.axes[0]=.9;0");g.wait_for_timeout(400);x=x2=J("game.K.input.x");J("__p.axes[0]=0;0");g.wait_for_timeout(80);r=J("game.K.input.x");pz=pr=''
                 for want in('pause','play'):

@@ -34,7 +34,7 @@ def site(name,S):
 ''')
     F=f'{S}tools/factory/kit/';os.makedirs(F+'games',exist_ok=True)
     for f in('kit.js','kit.css','make.py','test30.py','shots.py'):shutil.copy(R+'core/'+f,F+f)
-    shutil.copytree(f'{R}games/{name}',F+'games/'+name,dirs_exist_ok=True);subprocess.run(['node','tools/build.mjs'],check=True,cwd=S);print('On the site as',sl+'.html. Look at it, run the tests with --site, then publish.')
+    [shutil.copytree(f'{R}games/{q}',F+'games/'+q,dirs_exist_ok=True) for q in(name,'_puzzle') if os.path.isdir(f'{R}games/{q}')];subprocess.run(['node','tools/build.mjs'],check=True,cwd=S);print('On the site as',sl+'.html. Look at it, run the tests with --site, then publish.')
 if __name__=='__main__':
     if '--site' in sys.argv:site(sys.argv[1],sys.argv[sys.argv.index('--site')+1])
     else:one(sys.argv[1])

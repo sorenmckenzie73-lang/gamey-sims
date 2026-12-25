@@ -1,0 +1,90 @@
+// PUZZLE TABLE: puts one puzzle from Simon Tatham's Portable Puzzle Collection (MIT) on a painted table, with levels, a daily puzzle,
+// endless new ones, undo, notes, long press and saves. The puzzle rules run in engine/puzzles.wasm; this file is everything you see and touch.
+import{Kit,esc,rng}from'../../core/kit.js';import{SKIN,wear}from'./skins.js';import{win as glassWin}from'../../core/gloss.js';import{SCENE}from'../../core/scenes.js';
+const{min,max,abs,floor,round,sin,PI}=Math,L=0x200,R=0x202,CU=0x209,SEL=0x20d,SEL2=0x20e,$=s=>document.querySelector(s);
+
+export function puzzle(P){
+const SK=SKIN[P.engine],SC=SCENE[SK.scene],CALM=matchMedia('(prefers-reduced-motion:reduce)').matches;let T=0;
+let K,E,call,bd=document.createElement('canvas'),x=bd.getContext('2d'),col=[],B={x:0,y:0,w:1,h:1},bl={},bn=1,lines='',loaded='',kind='day',rp=0,over=0,used=false,sit=1,un=0,clean=1,time=0,mark=false,hold=null,last=null,cur=null,ended=false,num=1,bg=null,bgk='',err='',pk=0,bot=0,idle=0;
+const day=()=>floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
+// ---- colours: the engine's plain ones become paint ----
+const hx=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),mix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t),INK=hx('#241a22'),PAPER=hx(P.paper||'#f7ead0'),WHITE=hx('#fffaf0');
+function paint(r,g,b){const q=[r/.965,g/.91,b/.8],hi=max(...q),lo=min(...q),sp=max(r,g,b)-min(r,g,b);if(hi-lo<.04||sp<.02){const v=sp<.02?r:q[0];return v>=.99?(sp<.02?WHITE:PAPER):mix(INK,PAPER,v**.92);}
+  const mx=max(r,g,b),mn=min(r,g,b),d=mx-mn;let h=mx===r?((g-b)/d+6)%6:mx===g?(b-r)/d+2:(r-g)/d+4,s=d/mx,v=mx;s=s*.8;v=v*.9+.04;const f=n=>{const k=(n+h)%6;return 255*(v-v*s*max(0,min(k,4-k,1)));};return[f(5),f(3),f(1)];}
+const C=i=>i<0?null:col[i]||'#000';
+const H0={err(m){err=m;console.error(m);},rect(a,b,w,h,c){x.fillStyle=C(c);x.fillRect(a,b,w,h);},line(a,b,c,d,w,k){x.strokeStyle=C(k);x.lineWidth=max(w,u());x.lineCap=w>2?'round':'square';x.beginPath();x.moveTo(a+.5,b+.5);x.lineTo(c+.5,d+.5);x.stroke();},
+ poly(p,n,f,o){x.beginPath();for(let i=0;i<n;i++)x[i?'lineTo':'moveTo'](p[i*2]+.5,p[i*2+1]+.5);x.closePath();if(f>=0){x.fillStyle=C(f);x.fill();}if(o>=0){x.strokeStyle=C(o);x.lineWidth=u();x.lineJoin='round';x.stroke();}},
+ circ(a,b,r,f,o){x.beginPath();x.arc(a+.5,b+.5,r,0,7);if(f>=0){x.fillStyle=C(f);x.fill();}if(o>=0){x.strokeStyle=C(o);x.lineWidth=u();x.stroke();}},
+ text(a,b,ft,s,al,c,t){x.font=`600 ${s}px Rubik,sans-serif`;x.fillStyle=C(c);x.textAlign=['left','center','right'][al&3];x.textBaseline=al&256?'middle':'alphabetic';x.fillText(t,a,b+(al&256?s*.05:0));},
+ clip(a,b,w,h){x.save();x.beginPath();x.rect(a,b,w,h);x.clip();},unclip(){x.restore();},bnew(w,h){const c=document.createElement('canvas');c.width=max(1,w);c.height=max(1,h);bl[bn]=c;return bn++;},bfree(i){delete bl[i];},
+ bsave(i,a,b){const c=bl[i],y=c.getContext('2d');y.clearRect(0,0,c.width,c.height);y.drawImage(bd,-a,-b);},bload(i,a,b){x.drawImage(bl[i],a,b);},status(t){lines=t;}},H=wear(P.engine,H0,()=>({x,k:B.k,t:tz(),C}));
+const u=()=>max(1,B.k*1.2|0);
+const tz=()=>E?E._g_tile():32;
+const key=(a,b,k)=>{idle=0;E._g_key(round(a),round(b),k);};
+const g=(n,r,a=[],v=[])=>call(n,r,a,v);
+function fit(){if(!K||!loaded)return;const w=K.w,h=K.h,pt=h>w,low=h<480,d=K.dpr,tr=$('#tray').offsetHeight||60,top=low?(window.GSPass&&!GSPass.own?50:14):pt?122:78,bot=low?14:tr+26,sideL=low?tray():16,aw=max(80,w-(low?sideL+16+70:32)),ah=max(80,h-top-bot),pad=low?11:20;
+  const z=E._g_size(round((aw-pad*2)*d),round((ah-pad*2)*d)),W=floor(z/10000),Hh=z%10000;bd.width=W;bd.height=Hh;x=bd.getContext('2d');B={w:W/d,h:Hh/d,k:d,pad};B.x=(low?sideL:16)+(aw-B.w)/2;B.y=top+(ah-B.h)/2;colours();x.fillStyle=col[0];x.fillRect(0,0,W,Hh);E._g_draw();bgk='';}
+const tray=()=>P.pad?190:112;
+function colours(){const p=E._malloc(2400),n=E._g_colours(p),f=new Float32Array(E.HEAPF32.buffer,p,n*3);col=[];for(let i=0;i<n;i++){const c=(SKIN[P.engine]?.tint?.[i]?hx(SKIN[P.engine].tint[i]):paint(f[i*3],f[i*3+1],f[i*3+2])).map(round);col.push(`rgb(${c})`);}E._free(p);}
+// ---- a puzzle on the table ----
+function open(id){g('g_open','number',['string'],[P.engine]);E._g_presets();if(id.startsWith('SAVE')){const e=g('g_load','string',['string'],[id]);if(e)throw new Error(e);}else{const e=g('g_id','string',['string'],[id]);if(e)throw new Error(e);E._g_new();}loaded=id;fresh();fit();}
+function fresh(){lines='';over=0;used=false;sit=1;un=0;clean=1;time=0;mark=false;hold=last=null;cur=null;bot=0;idle=0;mineMap='';const m=/(\d+)(?:x(\d+))?/.exec(loaded.startsWith('SAVE')?'0':loaded);pk=0;num=P.pad==='digits'?(P.slug==='filling'?9:P.slug==='solo'?(m[2]?+m[1]*+m[2]:+m[1]):+m[1]):0;ended=false;buttons();}
+function newId(p){g('g_open','number',['string'],[P.engine]);E._g_presets();if(typeof p==='number')g('g_preset','string',['number','number'],[p,1]);else{const e=g('g_id','string',['string'],[p]);if(e)throw new Error(e);}E._g_new();return g('g_gameid','string');}
+const label=()=>K.level>=0?`${P.ch[K.level/4|0]} ${K.level%4+1}`:kind==='day'?'Today’s puzzle':P.ch[rp];
+function win(){over=1;K.shake(.15);const d=K.level<0&&kind==='day';if(d){const t=day(),q=K.meta;if(q.day!==t){q.streak=q.day===t-1?(q.streak||0)+1:1;q.day=t;}}K.meta.n=(K.meta.n||0)+1;const s=1+sit+(un<=3?1:0);
+  K.end({win:true,stars:s,got:[1,sit,un<=3?1:0],names:['Solved','In one sitting','3 undos or fewer'],title:P.won||'Solved',text:`${d?`${K.meta.streak} day${K.meta.streak>1?'s':''} in a row. `:''}${mins(time)} on the clock${un?`, ${un} undo${un>1?'s':''}`:''}.`,sit,un,time,lv:K.level,wait:1300});if(K.level<0){delete K.meta.stars[-1];K.saveMeta();}ended=true;}
+const mins=t=>`${floor(t/60)}:${String(floor(t%60)).padStart(2,'0')}`;
+function lost(){if(K.cardOpen()||over)return;over=2;K.sfx('boom');K.shake(.5);K.card({title:P.lost?.[0]||'Out of moves',html:`<p class="big">${esc(P.lost?.[1]||'Take one back, or start this one again.')}</p>`,buttons:[['Take it back',()=>{over=0;undo();},'go'],['Start over',()=>{over=0;again();}]]});}
+function undo(){if(E._g_undo()){un++;key(0,0,117);after();K.sfx('drop',.9);}}
+function redo(){if(E._g_redo()){key(0,0,114);after();K.sfx('pick');}}
+function again(){if(K.level<0||1){E._g_restart();clean=0;after();}}
+function after(){if(over===2)over=0;flags();}
+function answer(){K.card({title:'See the answer?',html:'<p class="big">You’ll see how it goes. This puzzle won’t earn stars, and a new go starts it from the beginning.</p>',buttons:[['Keep trying',null,'go'],['Show me',()=>{show();}]]});}
+const start1=()=>{if(P.engine==='Mines'&&!E._g_undo())click(bd.width/2,bd.height/2,L);};
+function show(){start1();used=true;const e=g('g_solve','string');if(e){K.say(esc(e));used=false;return;}over=3;setTimeout(()=>{if(over===3&&loaded)K.end({win:false,stars:0,names:['Solved','In one sitting','3 undos or fewer'],title:'That’s how it goes',text:'Have another go while it’s fresh.',wait:3200});ended=true;},60);}
+// ---- the row of buttons ----
+const I={undo:'M9 5 4 10l5 5M4 10h9a6 6 0 0 1 0 12h-3',redo:'M15 5l5 5-5 5M20 10h-9a6 6 0 0 0 0 12h3',eye:'M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 9.500a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5z'},svg=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+function buttons(){const t=$('#tray');let h='';if(P.pad){const k=P.pad==='digits'?Array.from({length:num},(_,i)=>String(i+1)):[...P.pad];h+=`<div class="np n${k.length}">${k.map(q=>`<button class="pk" data-k="${q}">${P.names?.[q]||q}</button>`).join('')}<button class="pk er" data-k="x" aria-label="Rub out">×</button></div>`;}
+  h+=`<div class="tr">${P.mark?`<button class="tk mk" data-t="mark" aria-pressed="false">${esc(P.mark)}</button>`:''}<button class="tk" data-t="undo" aria-label="Undo">${svg(I.undo)}</button><button class="tk" data-t="redo" aria-label="Redo">${svg(I.redo)}</button><button class="tk" data-t="eye" aria-label="Show the answer">${svg(I.eye)}</button></div>`;t.innerHTML=h;t.className='pz'+(P.pad?' wide':'');flags();}
+function flags(){const q=n=>$(`#tray [data-t=${n}]`);if(!q('undo'))return;q('undo').disabled=!E._g_undo();q('redo').disabled=!E._g_redo();const m=q('mark');if(m){m.classList.toggle('on',mark);m.setAttribute('aria-pressed',mark);}}
+$tray();function $tray(){document.addEventListener('click',e=>{const b=e.target.closest?.('#tray button');if(!b||game()!=='play')return;b.blur();if(b.dataset.k)digit(b.dataset.k);else if(b.dataset.t==='undo')undo();else if(b.dataset.t==='redo')redo();else if(b.dataset.t==='eye')answer();else{mark=!mark;K.sfx('tap');flags();if(P.pad&&last)click(last[0],last[1],mark?R:L);}});
+ addEventListener('keydown',e=>{if(game()!=='play'||K.cardOpen()||e.ctrlKey||e.metaKey||e.altKey)return;if(P.pad&&(/^[1-9]$/.test(e.key)||e.key.length===1&&P.pad!=='digits'&&P.pad.includes(e.key.toUpperCase())))digit(e.key.toUpperCase());else if(e.key==='Backspace'||e.key==='Delete'){e.preventDefault();if(P.pad)digit('x');else undo();}});}
+const game=()=>window.game?.mode;
+function digit(k){const c=k==='x'?8:(P.pad==='digits'?k:k.toLowerCase()).charCodeAt(0);const a=snap();key(0,0,c);if(a!==snap()){K.sfx('drop',1.1);if(mark&&last)click(last[0],last[1],R);}flags();}
+const snap=()=>g('g_save','string');
+function click(a,b,k){key(a,b,k);key(a,b,k+6);flags();}
+// ---- finger and mouse ----
+const inb=p=>[(p.x-B.x)*B.k,(p.y-B.y)*B.k];
+function pointer(kind,p){if(over||K.cardOpen())return;const[a,b]=inb(p);if(kind==='hover')return;if(kind==='down'){cur=null;const out=a<-20*B.k||b<-20*B.k||a>bd.width+20*B.k||b>bd.height+20*B.k;if(out){hold=null;return;}last=[a,b];const r=(p.b===2)!==mark&&!!P.mark;hold={a,b,x:a,y:b,k:r?R:L,sent:false,t:0};if(!(K.input.touch&&P.mark&&!r)){key(a,b,hold.k);hold.sent=true;}}
+  else if(!hold)return;else if(kind==='move'){hold.x=a;hold.y=b;if(!hold.sent&&max(abs(a-hold.a),abs(b-hold.b))>9*B.k){key(hold.a,hold.b,hold.k);hold.sent=true;}if(hold.sent)key(a,b,hold.k+3);}
+  else{if(!hold.sent)key(hold.a,hold.b,hold.k);key(kind==='cancel'?hold.a:a,kind==='cancel'?hold.b:b,hold.k+6);hold=null;K.sfx('tap',1.2);flags();}}
+// ---- the clock ----
+function step(dt){time+=dt;idle+=dt;if(hold&&!hold.sent&&(hold.t+=dt)>.42){hold.k=R;hold.sent=true;key(hold.a,hold.b,R);navigator.vibrate?.(12);K.sfx('pick');}keys(dt);E._g_tick(dt);{const a=E._g_timer();if(moving&&!a&&!hold&&P.engine!=='Mines')E._g_draw();moving=a;}const s=E._g_state();if(!over&&!used){if(s===1&&!hold)win();else if((s===-1||/DEAD!/.test(lines))&&!hold&&time>.1)lost();}
+  if((time*4|0)!==((time-dt)*4|0)){K.hud(`<div class="chip">${label()}</div>${lines&&P.status?.(lines)?`<div class="chip s">${esc(P.status(lines))}</div>`:`<div class="chip s">${mins(time)}</div>`}`);flags();}}
+const rep={};function keys(dt){const I=K.input;for(const[a,o]of[['up',0],['down',1],['left',2],['right',3]]){let f=I.hit(a);if(I.held[a]){rep[a]=(rep[a]||0)+dt;if(rep[a]>.38){f=true;rep[a]-=.09;}}else rep[a]=0;if(P.hand){if(I.held[a]){cur=cur||{x:bd.width/2,y:bd.height/2,on:false};const v=dt*bd.width*.42;cur.x=max(0,min(bd.width,cur.x+(o===3?v:o===2?-v:0)));cur.y=max(0,min(bd.height,cur.y+(o===1?v:o===0?-v:0)));if(cur.on)key(cur.x,cur.y,L+3);}}else if(f)key(0,0,CU+o);}
+  if(I.pad&&P.pad){const n=$('#tray .np')?.children.length||1;if(I.hit('rb')){pk=(pk+1)%n;pick();}if(I.hit('lb')){pk=(pk+n-1)%n;pick();}if(I.hit('a'))digit($('#tray .np').children[pk].dataset.k);if(I.hit('b'))key(0,0,SEL);}
+  else if(P.hand){if(cur){if(I.held.a&&!cur.on){cur.on=true;key(cur.x,cur.y,L);}if(!I.held.a&&cur.on){cur.on=false;key(cur.x,cur.y,L+6);flags();}}I.hit('a');I.hit('b');}
+  else{if(I.hit('a')){key(0,0,SEL);K.sfx('tap');flags();}if(I.hit('b')){key(0,0,SEL2);flags();}}
+  if(I.hit('c'))undo();if(I.hit('d'))redo();}
+const pick=()=>[...$('#tray .np').children].forEach((b,i)=>b.classList.toggle('on',i===pk));
+// ---- the picture ----
+const film={};let moving=0;let ox=0,oy=0,fg=null,SH=0;
+function table(m){const w=K.w,h=K.h,d=K.dpr;ox=oy=0;if(SH)ox=w*SH-B.x-B.w/2;else if(m){if(w>h)ox=max(0,w*(h<480?.72:.69)-B.x-B.w/2);else oy=max(64,h*.2-B.h/2)-B.y;}const k=[w,h,d,B.x,B.w,ox,oy,loaded].join();if(bgk===k)return;bgk=k;bg=document.createElement('canvas');bg.width=w*d;bg.height=h*d;const c=bg.getContext('2d');c.setTransform(d,0,0,d,0,0);SC.paint(c,w,h);const vg=c.createRadialGradient(w/2,h/2,Math.min(w,h)*.42,w/2,h/2,Math.max(w,h)*.72);vg.addColorStop(0,'rgba(4,4,30,0)');vg.addColorStop(1,'rgba(4,4,30,.4)');c.fillStyle=vg;c.fillRect(0,0,w,h);const q=B.pad,X={x:B.x+ox-q,y:B.y+oy-q,w:B.w+q*2,h:B.h+q*2};fg=document.createElement('canvas');fg.width=bg.width;fg.height=bg.height;const f=fg.getContext('2d');f.setTransform(d,0,0,d,0,0);glassWin(f,X.x,X.y,X.w,X.h,h<480?9:14,{a:col[0],b:col[0]});}
+function draw(c,dt,o){if(!loaded){c.fillStyle='#241a22';c.fillRect(0,0,K.w,K.h);return;}if(o.mode==='end')E._g_tick(min(.05,dt));table(o.mode==='menu');c.drawImage(bg,0,0,K.w,K.h);if(!CALM)T+=dt;c.save();SC.live(c,K.w,K.h,T);c.restore();c.drawImage(fg,0,0,K.w,K.h);c.drawImage(bd,B.x+ox,B.y+oy,B.w,B.h);if(cur&&P.hand){const X=B.x+cur.x/B.k,Y=B.y+cur.y/B.k;c.lineWidth=6;c.strokeStyle='#1d1219';c.beginPath();c.arc(X,Y,cur.on?11:16,0,7);c.stroke();c.lineWidth=3;c.strokeStyle='#ffd23f';c.stroke();}
+  if(hold&&!hold.sent&&hold.t>.12){c.strokeStyle='#ffd23f';c.lineWidth=5;c.beginPath();c.arc(B.x+hold.a/B.k,B.y+hold.b/B.k,34,-PI/2,-PI/2+PI*2*hold.t/.42);c.stroke();}}
+let mineMap='',mq=[];const mineBot=()=>{start1();g('g_solve','string');mineMap=g('g_text','string')||'?';key(0,0,117);E._g_tick(1);const z=tz(),b=z*3/2|0;mq=[];mineMap.replace(/\n+$/,'').split('\n').forEach((l,y)=>[...l].forEach((c,x)=>{if(c!=='*')mq.push([b+x*z+z/2,b+y*z+z/2]);}));},mineGo=()=>{for(let i=0;i<12&&mq.length;i++){const[a,c]=mq.pop();if(E._g_state()===0)click(a,c,L);}if(!mq.length)mineMap='';};
+// ---- robot: pokes the board like a person, then the engine finishes the puzzle ----
+function robot(r){if(over===2){over=0;undo();return;}if(over)return;bot++;const q=rng(r.seed*977+bot);if(bot<60+(1-r.s)*900){if(bot%22===0){const p={x:B.x+q()*B.w,y:B.y+q()*B.h,b:0};pointer('down',p);if(q()<.5)pointer('move',{x:B.x+q()*B.w,y:B.y+q()*B.h,b:0});pointer('up',p);if(P.pad&&q()<.6)digit($('#tray .np').children[q()*num|0].dataset.k);}return;}
+  if(bot%6)return;if(P.engine==='Mines'){if(mineMap==='')mineBot();else mineGo();return;}if(P.finish){P.finish({E,g,key,bd,B,pointer,SEL,CU,bot,click});return;}if(!used){start1();used=true;const n=g('g_solve','string');if(n)console.error('solve: '+n);E._g_tick(1);used=false;}}
+const lv=P.lv.flatMap((c,i)=>c.map(()=>({chapter:P.ch[i]})));
+K=new Kit({slug:P.slug,name:P.name,hook:P.hook,material:'gloss',vars:{t1:SK.hue[0],t2:SK.hue[1],go1:SK.hue[0],go2:SK.hue[1]},what:'a puzzle game',how:[...P.how,...(P.mark?[`On a touch screen, hold your finger on a square for “${P.mark}”.`]:[]),'Three stars: solve it, in one sitting, with 3 undos or fewer. The clock is only there for you.'],
+ controls:[[P.act||'Play','Left click or drag','Tap or drag','A'],...(P.mark?[[P.mark,'Right click','Hold, or the button','B']]:[]),['Move around','Arrow keys','','D-pad'],...(P.pad?[[P.pad==='digits'?'Numbers':'Choose',P.pad==='digits'?'1|9':[...P.pad].join('|'),'Buttons below','LB|RB']]:[]),['Undo, redo','U|Y','Buttons below','X|Y'],['Pause','Esc','Pause button','Start']],keys:{' ':'b',u:'c',y:'d'},
+ music:P.music??{beat:680},levels:lv,spotName:l=>l<0?'your puzzle':null,step,draw,pointer,robot,resize(){if(E)fit();},
+ menu:[{name:'Today’s puzzle',icon:'M4 6h16v14H4zM4 10h16M8 3v5M16 3v5',go(){kind='day';ended=true;K.start(-1);}},{name:'New ones for ever',icon:'M4 4h7v7H4zM13 13h7v7h-7zM13 4h7v7h-7zM4 13h7v7H4z',go(){K.card({title:'How big?',buttons:[...P.ch.map((c,i)=>[c,()=>{kind='rnd';rp=i;ended=true;setTimeout(()=>K.start(-1),0);},'']),['Not now',null,'']]});}}],
+ challenges:[{t:'Solve 5 puzzles',if:(e,m)=>(m.n||0)>=5},{t:'Solve one without a single undo',if:e=>e.win&&e.un===0&&e.lv>=4},{t:`Finish every “${P.ch[2]}” level`,if:(e,m)=>[8,9,10,11].every(i=>m.stars[i])},{t:'Come back 3 days in a row for today’s puzzle',if:(e,m)=>(m.streak||0)>=3},{t:'Three stars on all of the last chapter',if:(e,m)=>[20,21,22,23].every(i=>m.stars[i]===3)}],
+ async init(k){await new Promise((ok,no)=>{if(window.GSPuzzles)return ok();const s=document.createElement('script');s.src='engine/puzzles.js';s.onload=ok;s.onerror=()=>no(new Error('engine'));document.head.append(s);});E=await window.GSPuzzles({H,locateFile:f=>'engine/'+f});call=E.ccall;open(P.lv[0][0]);window.puz={film(t){const m=P.engine==='Mines',gap=m?.3:P.engine==='Flood'?.62:.42;if(t<1.1)return;if(!film.on){film.on=t;if(m){mineBot();const c=[bd.width/2,bd.height/2];mq.sort((a,b)=>Math.hypot(b[0]-c[0],b[1]-c[1])-Math.hypot(a[0]-c[0],a[1]-c[1]));}else g('g_solve','string');film.n=0;}if(t-film.on>film.n*gap){film.n++;if(m){const T=g('g_text','string').split('\n'),z=tz(),o=z*3/2|0;let q;while((q=mq.pop())&&T[(q[1]-o)/z|0]?.[(q[0]-o)/z|0]!=='?');if(q){click(q[0],q[1],L);K.sfx('tap');}}else key(0,0,SEL2);}},shift(v){SH=v;},E,g,P,get B(){return B},get loaded(){return loaded},snap};},
+ start(l){const same=!ended&&loaded&&l<0;if(l>=0)open(P.lv[l/4|0][l%4]);else if(kind==='day')open(P.day[day()%P.day.length]);else if(!same){newId(P.pre[rp]);open(snap());}else E._g_restart(),fresh(),fit();ended=false;},
+ state(){if(over===1||over===3||!loaded)return null;return{v:snap(),k:kind,rp,sit:0,un,time:round(time),id:loaded.startsWith('SAVE')?'0':loaded,m:mark?1:0};},
+ load(s){if(typeof s.v!=='string'||s.v.length<20||typeof s.id!=='string'||!s.id)return false;g('g_open','number',['string'],[P.engine]);E._g_presets();const e=g('g_load','string',['string'],[s.v]);if(e)return false;loaded=s.id;kind=s.k==='rnd'?'rnd':'day';rp=min(5,max(0,s.rp|0));fresh();sit=0;un=max(0,s.un|0);time=max(0,+s.time||0);mark=!!s.m&&!!P.mark;fit();flags();},
+ status:()=>K.level<0?(kind==='day'?'You’re in the middle of today’s puzzle.':'You’re in the middle of one.'):`You’re on ${label()}.`,nice:()=>!hold&&idle>1,demo(){ended=true;}});
+const pz=K.pause;K.pause=()=>{if(window.game?.mode==='play'){sit=0;}pz();};K.boot();return K;}

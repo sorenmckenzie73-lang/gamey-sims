@@ -48,3 +48,8 @@ Source in `tools/factory/coin`; it uses the lit look and models of the farm game
 
 ## Plot Twist (farm game)
 Source in `tools/factory/plot`; it uses the lit look from `tools/factory/bone/view.js`. `sim.js` holds the 37 pieces of land, crops, buildings, 24 goals and prices. `node test.mjs` has robots play whole farms, `thirty.py` is the 30-player test. Models are KayKit, CC0, by Kay Lousberg.
+
+## Brain games and the glossy look
+The puzzle rules are Simon Tatham's Portable Puzzle Collection (MIT, `engine/puzzles-LICENCE.txt`), built into `engine/puzzles.wasm` by `tools/factory/puzzles/engine.sh`. `group.mjs` holds each game's name, words and level sizes and makes its 24 levels and daily puzzles. The page around it is `tools/factory/kit/games/_puzzle` (`puz.js` play, `skins.js` how each piece looks). The house look is `kit/gloss.js` (chrome, brass, glass, shiny balls), `kit/scenes.js` (the painted places behind the board) and `material:'gloss'`. Every new game uses it.
+Words: never say a game raises IQ or treats anxiety, depression or ADHD. Say what the player does: remember, plan, slow down, get started.
+Share pictures: `covers.py`. Test: `t30.sh`.

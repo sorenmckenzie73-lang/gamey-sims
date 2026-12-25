@@ -14,6 +14,24 @@
  },
  "games": [
   {
+   "slug": "fooled-by-a-fox",
+   "title": "Fooled by a Fox",
+   "tagline": "A fox runs a fair where every tent uses a trick that works on nearly everybody. Get fooled, see how he did it, then beat him at it. 36 games, five tricks.",
+   "category": "Brain games",
+   "tags": [
+    "thinking",
+    "decisions",
+    "tricks",
+    "puzzle",
+    "fair"
+   ],
+   "file": "fooled-by-a-fox.html",
+   "thumb": "covers/fooled-by-a-fox.jpg",
+   "free": "First minute free",
+   "date": "2026-12-25",
+   "short": "His tricks work on everybody. Once."
+  },
+  {
    "slug": "old-stone-knees",
    "title": "Old Stone Knees",
    "tagline": "He’s been sitting for 300 years. How long have you? Plan a stone giant’s walk to the sea, then get up and do the moves with him. 36 breaks, about two minutes each.",
@@ -775,6 +793,7 @@
   "who-had-the-soup": "gloss",
   "late-post": "gloss",
   "lolas-island": "gloss",
-  "old-stone-knees": "gloss"
+  "old-stone-knees": "gloss",
+  "fooled-by-a-fox": "gloss"
  }
 }

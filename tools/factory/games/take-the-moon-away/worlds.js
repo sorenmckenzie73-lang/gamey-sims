@@ -10,7 +10,7 @@ export const W=[
 {k:'sun',c:'Big switches',t:'Switch off the Sun',q:'Somebody switches the Sun off. When do you find out?',o:['Straight away','After about eight minutes','The next morning'],a:1,r:1,m:[
  ['Now','g',{},'Nothing’s changed. It’s still a lovely day. The light you’re standing in left the Sun a while ago.'],
  ['8 minutes, 20 seconds','g',{sun:0,sunS:0},'There. That was the last of it. Light takes that long to get here, so that’s when you find out.'],
- ['One week','g',{ice:.55},'It’s below minus 18 everywhere, on average. The ponds are solid.'],
+ ['One week','g',{ice:.55},'The average is below minus 18 now. All the ponds are solid.'],
  ['One year','s',{ice:1,lights:.5},'About minus 73. The sea’s got a lid of ice on it. Under the lid it stays liquid for a very, very long time.']],
  h:H('Other planets find out later. Go out to where the news takes 43 minutes.',1,12,1,v=>`${n0(8.32*v)} minutes`,v=>({sun:1/v,sunS:1/sqrt(v),ice:min(1,.2*(v-1))}),v=>abs(8.32*v-43)<3.6,'That’s Jupiter. It’d be carrying on as normal for another half an hour after we’d gone dark.','Further out.','Too far out.'),src:['popsun','caltech','livesun']},
 {k:'moon',c:'Big switches',t:'Take the Moon away',q:'The Moon’s gone. What happens to the tides?',o:['They stop','They shrink to about a third','They get bigger'],a:1,r:1,m:[

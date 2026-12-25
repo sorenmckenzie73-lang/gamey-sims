@@ -14,6 +14,24 @@
  },
  "games": [
   {
+   "slug": "dont-open-it",
+   "title": "Don’t Open It",
+   "tagline": "A lost property office full of mystery parcels. Tilt them, shake them, weigh them, ask the dog. You can only open one when you know what’s inside. 43 things to find, and one box on the top shelf.",
+   "category": "Brain games",
+   "tags": [
+    "3d",
+    "mystery",
+    "puzzle",
+    "deduction",
+    "curiosity"
+   ],
+   "file": "dont-open-it.html",
+   "thumb": "covers/dont-open-it.jpg",
+   "free": "First minute free",
+   "date": "2026-12-25",
+   "short": "There’s something in the box. Don’t open it."
+  },
+  {
    "slug": "burnt-toast",
    "title": "Burnt Toast",
    "tagline": "The bakery clock has stopped, so you’re the clock. Put things in the oven, stack cakes while you wait, and take them out when it feels right. 36 mornings of finding out how long things really take.",
@@ -832,6 +850,7 @@
   "old-stone-knees": "gloss",
   "fooled-by-a-fox": "gloss",
   "shadow-museum": "gloss",
-  "burnt-toast": "gloss"
+  "burnt-toast": "gloss",
+  "dont-open-it": "gloss"
  }
 }

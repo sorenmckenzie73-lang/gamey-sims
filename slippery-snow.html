@@ -21,5 +21,5 @@
 </main><noscript><p style="color:#fff;padding:20px">Slippery Snow needs JavaScript.</p></noscript>
 <script type="module">
 const get=(u,k)=>fetch(u).then(r=>{if(!r.ok)throw Error(u);return r[k]();});
-if(!GSPass.blocked)try{const[m,d,b]=await Promise.all([import('./engine/engine.js?v=578f99ec'),get('g/slippery-snow.json?v=04f1344d','json'),get('engine/models.bin?v=c2a2282a','arrayBuffer')]);await m.boot(d,b,'engine/snd/');}catch(e){console.error(e);document.querySelector('#load p').textContent='Slippery Snow didn’t load. Check your connection and refresh, or try another browser.';}
+if(!GSPass.blocked)try{const[m,d,b]=await Promise.all([import('./engine/engine.js?v=a272c2de'),get('g/slippery-snow.json?v=04f1344d','json'),get('engine/models.bin?v=c2a2282a','arrayBuffer')]);await m.boot(d,b,'engine/snd/');}catch(e){console.error(e);document.querySelector('#load p').textContent='Slippery Snow didn’t load. Check your connection and refresh, or try another browser.';}
 </script></body></html>

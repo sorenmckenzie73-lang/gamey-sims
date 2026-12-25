@@ -52,7 +52,7 @@ export class World{
     out[0]=x;out[1]=y;out[2]=z;out[3]=yaw;out[4]=rk;return out;}
   gone(o,t,trig){return o.o.fall&&trig>=0&&t-trig>3.2&&t-trig<4.6;}
 }
-const A=[0,0,0,0,0],B=[0,0,0,0,0],N=[0,0,0,0];
+const HP=[0,0,0,0,0],A=[0,0,0,0,0],B=[0,0,0,0,0],N=[0,0,0,0];
 export const newBall=(x,y,z)=>({x,y,z,vx:0,vy:0,vz:0,on:null,air:0,nx:0,ny:1,nz:0,ix:0,iz:0,jump:0,hold:0,best:0,trig:{},ev:[],svx:0,svy:0,svz:0,coy:0,lk:0});
 
 export function step(w,b,t,h=H){
@@ -63,6 +63,10 @@ export function step(w,b,t,h=H){
     if(b.dsh>0)b.dsh-=h;const G=b.brk?2.6:b.dsh>0?.12:U.grip??1,k=il>.1?1.2*G:6.5*G,q=1-k*h;b.vx=b.svx+rx*q;b.vz=b.svz+rz*q;const sp=rx*ix+rz*iz,A=il>.1&&!b.brk&&sp<U.speed*il?34*(.35+.65*G):0;b.vx+=ix*A*h;b.vz+=iz*A*h;}
   else{const sp=b.vx*ix+b.vz*iz;if(sp<U.speed*.95){b.vx+=ix*(U.air??15)*h;b.vz+=iz*(U.air??15)*h;}if(b.brk){const q=1-3.2*h;b.vx*=q;b.vz*=q;}}
   if(CFG.wind){const W=windAt(t)*(b.on?.45:1)*(b.brk?.12:1),a=w.ang(b);b.vx+=cos(a)*W*h;b.vz+=sin(a)*W*h;}
+  // a helping hand: a jump that would only just miss gets nudged on to the edge. It never carries you, and a jump that is well off still falls
+  if(!b.on&&!w.nohelp&&!b.brk&&b.coy<=0&&b.vy<2&&w.route.length){let B0=null,bm=1.1,br=1;for(let k=max(0,(b.lk||0));k<=min(w.route.length-1,(b.lk||0)+2);k++){const o=w.route[k],tr=b.trig[o.id]??-1;if(w.gone(o,t,tr))continue;const dy=b.y-BR-o.top,d=b.vy*b.vy+2*g*dy;if(dy<-.15||d<0)continue;const T=(b.vy+sqrt(d))/g;if(T<.03||T>.85)continue;w.pose(o,t+T,tr,HP);
+    const X=HP[0]-(b.x+b.vx*T),Z=HP[2]-(b.z+b.vz*T),al=-X*sin(o.a)+Z*cos(o.a),ac=X*cos(o.a)+Z*sin(o.a),el=max(.2,o.L*.42),ew=max(.2,o.W*.42),q=hypot(al/el,ac/ew);if(q<=1){B0=null;break;}if(k===(b.lk||0)&&b.ix*X+b.iz*Z<-.02)continue;const m=hypot(X,Z)*(1-1/q);if(m<bm){bm=m;br=T;B0=[X,Z];}}
+    if(B0){const l=hypot(B0[0],B0[1])||1,A1=min(13,2.2*bm/(br*br)+1);b.vx+=B0[0]/l*A1*h;b.vz+=B0[1]/l*A1*h;}}
   if(CFG.auto&&b.on)b.jump=.1;
   if(b.jump>0&&b.coy>0){b.vy=jumpV(g,b)+max(0,b.svy)*.5;b.jump=0;b.coy=0;b.on=null;b.air=.12;b.ev.push(['jump']);b.cut=1;}
   if(b.cut&&!b.hold&&g>=12&&b.vy>4.5*sqrt(g/20)){b.vy-=26*h;}
@@ -84,7 +88,7 @@ export function step(w,b,t,h=H){
     const pr=w.tower?hypot(b.x,b.z):20;if(pr<4.2+BR&&b.y<w.top+3){const nx=b.x/(pr||1),nz=b.z/(pr||1),p=4.2+BR-pr,vn=b.vx*nx+b.vz*nz;b.x+=nx*p;b.z+=nz*p;if(vn<0){b.vx-=1.3*vn*nx;b.vz-=1.3*vn*nz;}}
     if(w.tower&&b.y<BR){b.lk=0;b.y=BR;if(b.vy<0){if(b.vy<-3.5)b.ev.push(['hit',-b.vy,-1]);b.vy=b.vy<-3.5?-b.vy*.35:0;}ground=w.floor;b.svx=b.svy=b.svz=0;b.ny=1;}
     if(pr>30){b.x*=30/pr;b.z*=30/pr;}if(!any)break;}
-  if(ground&&b.air<=0){if(!b.on)b.ev.push(['land',0,ground.id??-1]);b.on=ground;b.coy=.11;}else if(!ground)b.on=null;
+  if(ground&&b.air<=0){if(!b.on)b.ev.push(['land',0,ground.id??-1]);b.on=ground;b.coy=w.nohelp?.11:.16;}else if(!ground)b.on=null;
   b.best=max(b.best,b.on?b.y-BR:0);return b;}
 World.prototype.floor={id:-1,o:{},k:-1};
 

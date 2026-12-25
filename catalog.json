@@ -14,6 +14,24 @@
  },
  "games": [
   {
+   "slug": "keep-digging",
+   "title": "Keep Digging",
+   "tagline": "Dig from your own back garden to the middle of the Earth. Crocodile dens, a train station, worms living in solid rock, and a sea of liquid iron. 29 real things at their real depths. Have a guess, then go and see.",
+   "category": "Science",
+   "tags": [
+    "3d",
+    "digging",
+    "earth",
+    "science",
+    "curiosity"
+   ],
+   "file": "keep-digging.html",
+   "thumb": "covers/keep-digging.jpg",
+   "free": "First minute free",
+   "date": "2026-12-25",
+   "short": "What’s under your feet?"
+  },
+  {
    "slug": "picky-eater",
    "title": "Picky Eater",
    "tagline": "He’s starving, and he won’t say what he likes. Feed him things, watch what he spits out, and work out his secret. Then call five plates before he tastes them. Six monsters, 36 secrets.",
@@ -870,6 +888,7 @@
   "shadow-museum": "gloss",
   "burnt-toast": "gloss",
   "dont-open-it": "gloss",
-  "picky-eater": "gloss"
+  "picky-eater": "gloss",
+  "keep-digging": "gloss"
  }
 }

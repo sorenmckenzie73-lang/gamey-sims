@@ -34,5 +34,5 @@ body:not(.playing) #hints{display:none!important}
 <button class="btn go" data-a="make">Record it</button><p id="fnote" class="sm">Records in real time, 34 seconds. Keep this tab open.</p></div><div id="fprev" hidden><video id="fv" controls playsinline hidden></video><button class="btn" id="fstop" data-a="fstop">Stop and keep it</button><a class="btn gold" id="dl" hidden>Save</a></div></section>
 </main><noscript><p style="color:#fff;padding:20px">Swing Thing needs JavaScript.</p></noscript>
 <script type="module">
-if(!GSPass.blocked)try{const[m,b]=await Promise.all([import('./engine/swing.js?v=0ab55ef1'),fetch('engine/models.bin?v=c2a2282a').then(r=>{if(!r.ok)throw Error('models');return r.arrayBuffer();})]);await m.boot(b,'engine/snd/');}catch(e){console.error(e);document.querySelector('#load p').textContent='Swing Thing didn’t load. Check your connection and refresh, or try another browser.';}
+if(!GSPass.blocked)try{const[m,b]=await Promise.all([import('./engine/swing.js?v=aae8be79'),fetch('engine/models.bin?v=c2a2282a').then(r=>{if(!r.ok)throw Error('models');return r.arrayBuffer();})]);await m.boot(b,'engine/snd/');}catch(e){console.error(e);document.querySelector('#load p').textContent='Swing Thing didn’t load. Check your connection and refresh, or try another browser.';}
 </script></body></html>

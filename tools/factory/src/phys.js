@@ -81,6 +81,7 @@ export function step(w,b,t,h=H){
       // speed of the surface where we touch it
       let sx=0,sy=0,sz=0;if(o.o.spin||o.o.bob||o.o.slide||o.o.rock||tr>=0){w.pose(o,t-h,tr,B);sx=(A[0]-B[0])/h;sy=(A[1]-B[1])/h;sz=(A[2]-B[2])/h;const om=(A[3]-B[3])/h,ox=b.x-A[0],oz=b.z-A[2];sx+=om*oz;sz-=om*ox;if(o.o.rock){const wr=(A[4]-B[4])/h;sy-=wr*(c*ox-s*oz);}}
       const cap=v=>v>12?12:v<-12?-12:v;sx=cap(sx);sy=cap(sy);sz=cap(sz);const rx=b.vx-sx,ry=b.vy-sy,rz=b.vz-sz,vn=rx*wx+ry*ny+rz*wz;if(vn<0){const e=o.sweep?.9:-vn>3.5&&!CFG.run?.2:0;b.vx-=(1+e)*vn*wx;b.vy-=(1+e)*vn*ny;b.vz-=(1+e)*vn*wz;if(vn<-2.2)b.ev.push([o.sweep?'smack':'hit',-vn,o.id]);}
+      if(o.sweep&&ny>.8&&b.vy<1&&!ground){ground=o;b.svx=sx;b.svy=0;b.svz=sz;b.nx=wx;b.ny=ny;b.nz=wz;} // standing on top of a bar: you can still jump off it
       if(ny>.55&&!o.sweep){ground=o;if(o.route){b.lk=o.k;if(CFG.forms){const f=formAt(o.k);if(f!==(b.fm||0)){b.fm=f;b.ev.push(['evolve',f,o.id]);}}}b.svx=sx;b.svy=sy;b.svz=sz;b.nx=wx;b.ny=ny;b.nz=wz;
         if(o.o.fall&&(tr<0||t-tr>4.6)){b.trig[o.id]=t;b.ev.push(['crumble',0,o.id]);}
         if(o.o.spring&&b.y-BR-o.y>o.rest-.35){b.vy=o.o.spring;b.air=.2;ground=null;b.on=null;b.sprung=o.k;b.vx*=.5;b.vz*=.5;b.ev.push(['spring',0,o.id]);}}}
@@ -88,7 +89,7 @@ export function step(w,b,t,h=H){
     const pr=w.tower?hypot(b.x,b.z):20;if(pr<4.2+BR&&b.y<w.top+3){const nx=b.x/(pr||1),nz=b.z/(pr||1),p=4.2+BR-pr,vn=b.vx*nx+b.vz*nz;b.x+=nx*p;b.z+=nz*p;if(vn<0){b.vx-=1.3*vn*nx;b.vz-=1.3*vn*nz;}}
     if(w.tower&&b.y<BR){b.lk=0;b.y=BR;if(b.vy<0){if(b.vy<-3.5)b.ev.push(['hit',-b.vy,-1]);b.vy=b.vy<-3.5?-b.vy*.35:0;}ground=w.floor;b.svx=b.svy=b.svz=0;b.ny=1;}
     if(pr>30){b.x*=30/pr;b.z*=30/pr;}if(!any)break;}
-  if(ground&&b.air<=0){if(!b.on)b.ev.push(['land',0,ground.id??-1]);b.on=ground;b.coy=w.nohelp?.11:.16;}else if(!ground)b.on=null;
+  if(ground&&b.air<=0){if(!b.on)b.ev.push(['land',0,ground.id??-1]);b.on=ground;b.coy=w.nohelp?.11:.16;}else if(!ground){b.on=null;}
   b.best=max(b.best,b.on?b.y-BR:0);return b;}
 World.prototype.floor={id:-1,o:{},k:-1};
 

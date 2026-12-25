@@ -1,5 +1,5 @@
 import{ROUNDS,LEFT,world,step,think,order,H,course}from'./sim.js';
 let S=1;const rng=()=>{S=(S*1664525+1013904223)>>>0;return S/2**32;};
-const skill=(n,i)=>Math.min(1,.3+n*.075+((i*7)%11)/11*.3);
+const skill=(n,i)=>Math.min(1,.28+n*.03+((i*7)%11)/11*.3);
 const N=+process.argv[2]||60;for(let n=0;n<6;n++){let T=[],falls=0,lost=0,out={},stuck=0;const P=[0,0,0,0];for(let g=0;g<N;g++){S=g*7919+n+1;const ids=[...Array(LEFT[n]).keys()],w=world(n,ids,rng);w.run=1e-9;const need=LEFT[n+1];while(w.done<need&&w.run<120){for(const b of w.b){const s=b.id===0?(+process.argv[3]||.8):skill(n,b.id);b.sp=b.id===0?1:.87+s*.12;think(w,b,s);}step(w);if(w.b.some(b=>!isFinite(b.x)))throw'nan';}T.push(w.run);if(w.run>=120)stuck++;falls+=w.b.reduce((a,b)=>a+b.falls,0)/w.b.length;const me=order(w).findIndex(b=>b.id===0);if(me>=need)lost++;}
  T.sort((a,b)=>a-b);console.log(ROUNDS[n].name.padEnd(16),'length',course(n).end,'round ends',T[N>>1|0].toFixed(1)+'s','slowest',T[N-1].toFixed(1),'falls each',(falls/N).toFixed(2),'good player out',(lost/N*100|0)+'%','stuck',stuck);}

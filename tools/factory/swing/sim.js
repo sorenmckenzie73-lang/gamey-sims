@@ -47,7 +47,7 @@ function sprinkle(w,x,z,a){if(w.fl.length<90)w.fl.push({k:0,x,z,vx:cos(a)*11,vz:
 function zone(w,x,z,r,T,d,all=0){if(w.zo.length<40)w.zo.push({x,z,r,t:0,T,d,all});}
 function shot(w,x,z,a,v,d){if(w.sh.length<90)w.sh.push({x,z,vx:cos(a)*v,vz:sin(a)*v,l:4.5,d});}
 function blast(w,x,z,r,d,skip){w.ev.push(['blast',x,z,r]);for(const e of w.e)if(e.i!==skip&&e.hp>0&&hypot(e.x-x,e.z-z)<r+e.r){const a=atan2(e.z-z,e.x-x);hurt(w,e,d,cos(a)*7,sin(a)*7,'b');}}
-function bite(w,d,why){if(w.inv>0||w.done)return;d*=w.st.arm;w.hp-=d;w.inv=w.t<40?1.25:.7;w.took++;w.combo=0;w.ev.push(['ouch',d,why]);if(w.hp<=0){if(w.life>0){w.life--;w.hp=w.st.mx*.6;w.inv=2.5;w.ev.push(['up']);blast(w,w.x,w.z,7,60);return;}w.hp=0;w.done='dead';w.ev.push(['dead']);}}
+function bite(w,d,why){if(w.inv>0||w.done)return;d*=w.st.arm*(w.t<90?.75:.9);w.hp-=d;w.inv=w.t<90?1.4:1;w.took++;w.combo=0;w.ev.push(['ouch',d,why]);if(w.hp<=0){if(w.life>0){w.life--;w.hp=w.st.mx*.6;w.inv=2.5;w.ev.push(['up']);blast(w,w.x,w.z,7,60);return;}w.hp=0;w.done='dead';w.ev.push(['dead']);}}
 export const balls=w=>{const n=w.st.balls,o=[];for(let i=0;i<n;i++){const a=w.ang+i/n*6.28319;o.push([w.x+cos(a)*w.bl,w.z+sin(a)*w.bl]);}return o;};
 export function whip(w){if(w.wcd>0||w.done||w.cards)return false;w.whip=.6;w.wcd=w.st.wcd;w.whips++;w.ev.push(['whip']);if(w.f.includes('ice')){w.ev.push(['freeze',w.x,w.z]);for(const e of w.e)if(e.B==null&&!FOOD[e.k].box&&hypot(e.x-w.x,e.z-w.z)<6.5)e.fz=2;}return true;}
 const grid=new Map();

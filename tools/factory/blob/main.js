@@ -3,7 +3,7 @@ const $=s=>document.querySelector(s),cl=(v,a,b)=>v<a?a:v>b?b:v,PASS=window.GSPas
 const mem={get(k,d){try{return JSON.parse(localStorage.getItem('gs-'+SLUG+'-'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('gs-'+SLUG+'-'+k,JSON.stringify(v))}catch{}}};
 let D,snd,w,mode='menu',n=0,ids=[],me=0,cd=0,last=0,acc=0,own=false,tries=0,firsts=0,ranOut=[],passed=0,wait=0,pushes=0,used=0,camX=0,camZ=-9,camY=5,shake=0,ql=mem.get('q',0),newCh=[],outs=[],bot=false;
 let touch=matchMedia('(pointer: coarse)').matches,pad=false;const ui=document.body,keys={},st={x:0,z:0};let hold=false,gx=0,gz=0,ghold=false;
-const skill=i=>Math.min(1,.3+n*.075+((i*7)%11)/11*.3),mine=()=>w.b.find(b=>b.id===me);
+const skill=i=>Math.min(1,.28+n*.03+((i*7)%11)/11*.3),mine=()=>w.b.find(b=>b.id===me);
 const say=(h,c='',ms=1500)=>{const e=$('#say');e.innerHTML=h;e.className=c;e.hidden=false;clearTimeout(say.t);say.t=setTimeout(()=>e.hidden=true,ms);};
 export async function boot(bin,sounds){if(PASS.blocked)return;me=mem.get('me',0);await document.fonts?.load('900 40px Londrina').catch(()=>{});D=new Draw($('#c'),bin,touch);snd=new Snd(sounds);
   $('#pick').innerHTML=BLOBS.map((b,i)=>`<button data-b="${i}" aria-label="${b[0]}" style="--c:${b[1]}"><i></i></button>`).join('');
@@ -11,7 +11,7 @@ export async function boot(bin,sounds){if(PASS.blocked)return;me=mem.get('me',0)
     status:()=>{const b=mine(),p=order(w).indexOf(b)+1;return{now:`Round ${n+1} of 6. You’re ${ord(p)}, and ${LEFT[n+1]===1?'only one goes through':`only ${LEFT[n+1]} go through`}.`,saved:1};},onHold:keep,onUnlock(){own=true;last=performance.now();if(mode==='play')say('Keep going!','good');sync();}});
   demo();size();new ResizeObserver(size).observe($('#stage'));$('#load').hidden=true;$('#menu').hidden=false;sync();requestAnimationFrame(frame);window.blob={D,snd,get w(){return w},get mode(){return mode},get n(){return n},get me(){return mine()},set bot(v){bot=v},go,start,keep,cont,get q(){return ql},film:makeVideo,THREE,tick,mine,retry,pause};}
 function size(){if(mode==='film')return;const W=$('#stage').clientWidth,h=$('#stage').clientHeight;LOW.value=ql>2?1:0;const sh=ql<2;if(D.r.shadowMap.enabled!==sh){D.r.shadowMap.enabled=sh;D.s.traverse(o=>o.material&&[].concat(o.material).forEach(m=>m.needsUpdate=true));}D.reach=[62,54,48,42,36][ql];D.r.setPixelRatio(Math.min(devicePixelRatio||1,touch?1.5:2)*[1,.8,.8,.62,.48][ql]);D.r.setSize(W,h,false);D.cam.aspect=W/h;D.cam.fov=W<h?68:54;D.cam.updateProjectionMatrix();}
-function load(k){n=k;w=world(n,ids);D.round(n,w.c);D.blobs.forEach((b,i)=>b.root.visible=ids.includes(i));}
+function load(k){n=k;w=world(n,ids);w.me=me;D.round(n,w.c);D.blobs.forEach((b,i)=>b.root.visible=ids.includes(i));}
 function demo(){ids=[...Array(12).keys()];load(0);w.run=.01;for(let i=0;i<500;i++){for(const b of w.b){b.sp=.9;think(w,b,.6);}step(w);}w.ev.length=0;mode='menu';D.me.visible=false;}
 // ---- a whole game ----
 function go(){if(!mem.get('saw',0)&&!window.blobSkip)return how('go');mem.set('spot',null);ids=[...Array(12).keys()];tries=firsts=pushes=used=0;newCh=[];outs=[];start(0);}

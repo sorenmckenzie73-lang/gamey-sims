@@ -8,8 +8,8 @@ export const HEROES = {
 };
 export const LEVELS = {
   easy:   { react:.5,  aim:.5,  dash:.35, brace:0,   power:.3, push:.72 },
-  normal: { react:.26, aim:.22, dash:.7,  brace:.3,  power:.7, push:.9 },
-  hard:   { react:.12, aim:.07, dash:1,   brace:.75, power:1,  push:1 },
+  normal: { react:.34, aim:.3,  dash:.7,  brace:.3,  power:.7, push:.9 },
+  hard:   { react:.16, aim:.1,  dash:1,   brace:.75, power:1,  push:1 },
 };
 export const RADII = [9, 7.2, 5.4];           // the ring gets smaller
 export const SHRINK = [14, 28];               // seconds

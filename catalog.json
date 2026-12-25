@@ -14,6 +14,24 @@
  },
  "games": [
   {
+   "slug": "who-had-the-soup",
+   "title": "Who Had the Soup?",
+   "tagline": "Run a café with thirty regulars. Turn each name into a picture, remember who ordered what, and learn every face. 36 shifts, and room for real people.",
+   "category": "Brain games",
+   "tags": [
+    "memory",
+    "names",
+    "faces",
+    "cafe",
+    "brain"
+   ],
+   "file": "who-had-the-soup.html",
+   "thumb": "covers/who-had-the-soup.jpg",
+   "free": "First minute free",
+   "date": "2026-12-25",
+   "short": "Thirty regulars. Learn every name."
+  },
+  {
    "slug": "forgetful-ghost",
    "title": "The Forgetful Ghost",
    "tagline": "Leave odd things around a haunted house, then walk back and remember them. Learn the memory palace, from 4 things to 20, and use it on your own lists.",
@@ -699,6 +717,7 @@
   "keep-the-fire": "gloss",
   "paper-lanterns": "gloss",
   "dragon-wants-it": "gloss",
-  "forgetful-ghost": "gloss"
+  "forgetful-ghost": "gloss",
+  "who-had-the-soup": "gloss"
  }
 }

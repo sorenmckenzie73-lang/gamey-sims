@@ -53,3 +53,11 @@ Source in `tools/factory/plot`; it uses the lit look from `tools/factory/bone/vi
 The puzzle rules are Simon Tatham's Portable Puzzle Collection (MIT, `engine/puzzles-LICENCE.txt`), built into `engine/puzzles.wasm` by `tools/factory/puzzles/engine.sh`. `group.mjs` holds each game's name, words and level sizes and makes its 24 levels and daily puzzles. The page around it is `tools/factory/kit/games/_puzzle` (`puz.js` play, `skins.js` how each piece looks). The house look is `kit/gloss.js` (chrome, brass, glass, shiny balls), `kit/scenes.js` (the painted places behind the board) and `material:'gloss'`. Every new game uses it.
 Words: never say a game raises IQ or treats anxiety, depression or ADHD. Say what the player does: remember, plan, slow down, get started.
 Share pictures: `covers.py`. Test: `t30.sh`.
+
+## Games that help (do this for every one)
+1. Read real studies first. Write the numbers used and where they came from at the top of the rules file (see `kit/games/low-tide/pace.js`).
+2. The helpful thing must be the thing you do to play.
+3. `extra.py` must measure from the player's own presses that someone who follows the game really does it: right pace, long enough, nothing sudden.
+4. Robots can't show that people feel better. Ask the player before and after (optional, kept on their device) and show it plainly, also when it didn't help.
+5. A "Why it can help" button with the size of the effect, its weak spots, a safety line, and "it isn't treatment".
+6. Nothing typed or answered leaves the device. The Game Pass box waits for a calm moment (`nice`).

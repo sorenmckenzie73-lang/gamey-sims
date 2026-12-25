@@ -14,6 +14,42 @@
  },
  "games": [
   {
+   "slug": "closing-time",
+   "title": "Closing Time",
+   "tagline": "A bedtime game. Write down what’s on your mind for tomorrow, send each one up to bed, and turn the lights out one by one.",
+   "category": "Feel better",
+   "tags": [
+    "sleep",
+    "bedtime",
+    "calm",
+    "to do list",
+    "worry"
+   ],
+   "file": "closing-time.html",
+   "thumb": "covers/closing-time.jpg",
+   "free": "First minute free",
+   "date": "2026-12-24",
+   "short": "Put tomorrow to bed."
+  },
+  {
+   "slug": "low-tide",
+   "title": "Low Tide",
+   "tagline": "A slow breathing game. Hold to breathe in, let go to breathe out, and follow the pearls as the sea slows you down to about 6 breaths a minute.",
+   "category": "Feel better",
+   "tags": [
+    "calm",
+    "breathing",
+    "stress",
+    "relax",
+    "focus"
+   ],
+   "file": "low-tide.html",
+   "thumb": "covers/low-tide.jpg",
+   "free": "First minute free",
+   "date": "2026-12-24",
+   "short": "Breathe with the sea."
+  },
+  {
    "slug": "paint-spill",
    "title": "Paint Spill",
    "tagline": "Your paint starts in one corner. Pick colours to make it spread, and cover the whole floor before the moves run out.",
@@ -566,6 +602,8 @@
   "mind-your-step": "gloss",
   "slippery-business": "gloss",
   "turntable": "gloss",
-  "camp-rules": "gloss"
+  "camp-rules": "gloss",
+  "low-tide": "gloss",
+  "closing-time": "gloss"
  }
 }

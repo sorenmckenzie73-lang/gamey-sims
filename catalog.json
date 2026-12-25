@@ -14,6 +14,24 @@
  },
  "games": [
   {
+   "slug": "dragon-wants-it",
+   "title": "Dragon Wants It",
+   "tagline": "You hold the purse at the fair, and your dragon wants everything. Spot the sellers’ tricks, keep it calm, and save for the den. 36 days, 6 fairs.",
+   "category": "Feel better",
+   "tags": [
+    "money",
+    "shopping",
+    "saving",
+    "dragon",
+    "thinking"
+   ],
+   "file": "dragon-wants-it.html",
+   "thumb": "covers/dragon-wants-it.jpg",
+   "free": "First minute free",
+   "date": "2026-12-24",
+   "short": "You hold the purse. It wants everything."
+  },
+  {
    "slug": "paper-lanterns",
    "title": "Paper Lanterns",
    "tagline": "Write a worry down, make a plan or pick a time for it, then fly it up the valley as a paper lantern. 30 flights, 5 places, no top.",
@@ -661,6 +679,7 @@
   "closing-time": "gloss",
   "two-minute-boss": "gloss",
   "keep-the-fire": "gloss",
-  "paper-lanterns": "gloss"
+  "paper-lanterns": "gloss",
+  "dragon-wants-it": "gloss"
  }
 }

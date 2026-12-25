@@ -14,6 +14,24 @@
  },
  "games": [
   {
+   "slug": "the-numbers-fell-off",
+   "title": "The Numbers Fell Off",
+   "tagline": "A storm’s knocked the numbers off every door on the street, and you’ve got the post. So everybody’s left their curtains open. Watch the evening, wind it back, and work out who lives where.",
+   "category": "Brain games",
+   "tags": [
+    "3d",
+    "detective",
+    "puzzle",
+    "cosy",
+    "curiosity"
+   ],
+   "file": "the-numbers-fell-off.html",
+   "thumb": "covers/the-numbers-fell-off.jpg",
+   "free": "First minute free",
+   "date": "2026-12-25",
+   "short": "The Numbers Fell Off"
+  },
+  {
    "slug": "what-did-it-say",
    "title": "What Did It Say?",
    "tagline": "Something’s turned up in your pond, and it talks in signs nobody’s ever seen. Work out its language from nothing, one sign at a time. Then read the message that’s been in the stars since the first night.",
@@ -965,6 +983,7 @@
   "too-close": "gloss",
   "who-lit-the-lamp": "gloss",
   "take-the-moon-away": "gloss",
-  "what-did-it-say": "gloss"
+  "what-did-it-say": "gloss",
+  "the-numbers-fell-off": "gloss"
  }
 }

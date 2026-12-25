@@ -14,6 +14,24 @@
  },
  "games": [
   {
+   "slug": "old-stone-knees",
+   "title": "Old Stone Knees",
+   "tagline": "He’s been sitting for 300 years. How long have you? Plan a stone giant’s walk to the sea, then get up and do the moves with him. 36 breaks, about two minutes each.",
+   "category": "Calm games",
+   "tags": [
+    "break",
+    "stretch",
+    "movement",
+    "puzzle",
+    "desk"
+   ],
+   "file": "old-stone-knees.html",
+   "thumb": "covers/old-stone-knees.jpg",
+   "free": "First minute free",
+   "date": "2026-12-25",
+   "short": "He’s been sitting for 300 years."
+  },
+  {
    "slug": "lolas-island",
    "title": "Lola’s Island",
    "tagline": "Say it in Spanish and it’s real. Every word you learn becomes something on your island, and fades until you call it back. 36 days, 96 words and phrases.",
@@ -756,6 +774,7 @@
   "forgetful-ghost": "gloss",
   "who-had-the-soup": "gloss",
   "late-post": "gloss",
-  "lolas-island": "gloss"
+  "lolas-island": "gloss",
+  "old-stone-knees": "gloss"
  }
 }

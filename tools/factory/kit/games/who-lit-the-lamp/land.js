@@ -1,0 +1,24 @@
+// The shape of the island, where you can walk, and how to get from here to there
+const{hypot,sin,cos,atan2,PI,max,min,abs,floor,round}=Math,sm=(a,b,x)=>{const t=min(1,max(0,(x-a)/(b-a)));return t*t*(3-2*t);};
+const h2=(x,y)=>{const n=sin(x*127.1+y*311.7)*43758.5453;return n-floor(n);},ns=(x,y)=>{const X=floor(x),Y=floor(y),f=t=>t*t*(3-2*t),u=f(x-X),v=f(y-Y);return(h2(X,Y)*(1-u)+h2(X+1,Y)*u)*(1-v)+(h2(X,Y+1)*(1-u)+h2(X+1,Y+1)*u)*v;};
+export const shore=a=>22+1.5*sin(2*a+.6)+1.2*sin(3*a+2)+.6*sin(5*a);
+const beach=a=>sm(.95,.35,abs(atan2(sin(a+.02),cos(a+.02)))); // the flat sandy side, to the east
+export function height(x,z){const r=hypot(x,z),a=atan2(z,x),t=shore(a)-r,b=beach(a),n=max(0,-z/(r||1)),cl=sm(.45,.85,n);
+ let h=t>0?1.05*sm(0,3.4+4.5*b,t)+.06:.06-3.2*sm(0,5+13*b,-t)*(1-.35*b);h+=cl*1.7*sm(-.2,2.4,t);h+=2.7*sm(10.5,3.2,r);if(t>3)h+=(ns(x*.35,z*.35)-.5)*.45*sm(3,6,t)*sm(2.8,5,r);return h;}
+// things you can't walk through, on the island: [x, z, how big round]
+export const SOLID=[[0,0,2.05],[-13.1,.1,1.95],[-11.2,.1,1.95],[-9.6,-11.4,1.35],[8.4,7.3,1.05],[-4.6,15.5,.4],[-12.2,12.1,.75],[-10.9,12.1,.75],...[[-3.6,-15.6],[-1.2,-12.2],[1.2,-15.6],[-3.4,-13.1],[3.4,-13.6],[-.9,-17],[3,-16]].map(p=>[...p,.62]),[23.4,-4.6,1.9],[25.6,-3.6,1.5],[21.5,-5.6,1.4],[15.8,4.7,.3],[3.4,13.5,.4],[1.9,15.7,.4],[-9,8.6,.9]];
+// the little places inside: where you come in, and the room to walk in
+export const ROOMZ={room:{at:[1.6,1.6],in:(x,z)=>x>-3.1&&x<3.1&&z>-2.6&&z<2.8&&hypot((x-1)/1.05,(z+.5)/.72)>1&&!(x<-1.75&&z<.75&&z>-1.7)&&hypot(x-3,z+.1)>.7,h:()=>0},cave:{at:[0,2.6],in:(x,z)=>hypot(x/4.2,z/3.3)<1&&hypot(x+1.2,z+2.3)>1.35,h:()=>0},top:{at:[0,2.15],in:(x,z)=>{const r=hypot(x,z);return r>1.62&&r<2.42;},h:()=>0}};
+export function walkable(x,z,zone='isle',sea=0,pad=.32){if(zone!=='isle')return ROOMZ[zone].in(x,z);const h=height(x,z);if(h<sea+.09)return x>.05-.7&&x<1.85&&z>17&&z<21.6;const r=hypot(x,z);if(r>27)return false;/* a fence along the cliffs */if(z<0&&-z/r>.42&&shore(atan2(z,x))-r<1.5)return false;for(const s of SOLID)if(hypot(x-s[0],z-s[1])<s[2]+pad)return false;return true;}
+export const floorAt=(x,z,zone)=>zone==='isle'?x>-.65&&x<1.85&&z>17.5&&z<21.6?max(.62,height(x,z)):height(x,z):0;
+// one step, sliding along whatever's in the way
+export function slide(p,dx,dz,zone,sea){const w=(x,z)=>walkable(x,z,zone,sea);if(!w(p.x,p.z)){/* somehow in a wall: come out to the nearest clear spot */for(let r=.15;r<6;r+=.15)for(let i=0;i<16;i++){const x=p.x+cos(i/8*PI)*r,z=p.z+sin(i/8*PI)*r;if(w(x,z)){p.x=x;p.z=z;return true;}}}
+ const l=hypot(dx,dz);if(l<1e-6)return false;for(const k of[0,.35,-.35,.7,-.7,1.05,-1.05,1.35,-1.35]){const c=cos(k),s=sin(k),q=k?cos(k):1,x=p.x+(dx*c-dz*s)*q,z=p.z+(dx*s+dz*c)*q;if(w(x,z)){p.x=x;p.z=z;return true;}}return false;}
+// a way there: A* on a half-metre grid, then straightened
+export function path(from,to,zone='isle',sea=0){const g=zone==='isle'?.5:.2,N=zone==='isle'?112:56,o=-N*g/2,ix=v=>round((v-o)/g),xy=i=>o+i*g,id=(i,j)=>j*N+i,okk=new Map(),W=(i,j)=>{const k=id(i,j);let v=okk.get(k);if(v===undefined)okk.set(k,v=i>0&&j>0&&i<N&&j<N&&walkable(xy(i),xy(j),zone,sea,.36));return v;};
+ const snap=(p,R=zone==='isle'?14:20)=>{const i=ix(p[0]),j=ix(p[1]);if(W(i,j))return[i,j];let B=null;for(let a=-R;a<=R;a++)for(let b=-R;b<=R;b++)if(W(i+a,j+b)){const d=hypot(xy(i+a)-p[0],xy(j+b)-p[1]);if(!B||d<B[0])B=[d,i+a,j+b];}return B&&[B[1],B[2]];};
+ const A=snap(from),Z=snap(to);if(!A||!Z)return null;const G=new Map([[id(...A),0]]),C=new Map(),H=[[0,...A]],push=e=>{H.push(e);let i=H.length-1;while(i){const p=(i-1)>>1;if(H[p][0]<=H[i][0])break;[H[p],H[i]]=[H[i],H[p]];i=p;}},pop=()=>{const t=H[0],e=H.pop();if(H.length){H[0]=e;let i=0;for(;;){let m=i;for(const c of[2*i+1,2*i+2])if(c<H.length&&H[c][0]<H[m][0])m=c;if(m===i)break;[H[m],H[i]]=[H[i],H[m]];i=m;}}return t;};
+ const est=(i,j)=>hypot(i-Z[0],j-Z[1]);let best=[est(...A),...A],n=0,done=new Set();while(H.length&&n++<9000){const[,i,j]=pop(),k=id(i,j);if(done.has(k))continue;done.add(k);const e=est(i,j);if(e<best[0])best=[e,i,j];if(e<.5)break;for(let a=-1;a<2;a++)for(let b=-1;b<2;b++){if(!a&&!b||!W(i+a,j+b)||a&&b&&(!W(i+a,j)||!W(i,j+b)))continue;const q=id(i+a,j+b),c=G.get(k)+hypot(a,b);if(c<(G.get(q)??1e9)){G.set(q,c);C.set(q,k);push([c+est(i+a,j+b),i+a,j+b]);}}}
+ let k=id(best[1],best[2]),P=[];while(k!==undefined){P.push([xy(k%N),xy(floor(k/N))]);k=C.get(k);}P.reverse();const clear=(a,b)=>{const d=hypot(b[0]-a[0],b[1]-a[1]),m=max(1,Math.ceil(d/.18));for(let i=1;i<=m;i++)if(!walkable(a[0]+(b[0]-a[0])*i/m,a[1]+(b[1]-a[1])*i/m,zone,sea,.33))return false;return true;};
+ const O=[P[0]];let i=0;while(i<P.length-1){let j=P.length-1;while(j>i+1&&!clear(P[i],P[j]))j--;O.push(P[j]);i=j;}const e=O[O.length-1];if(walkable(to[0],to[1],zone,sea)&&clear(e,to))O.push(to.slice());return O;}
+export const ok=walkable;

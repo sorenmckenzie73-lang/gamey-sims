@@ -14,6 +14,24 @@
  },
  "games": [
   {
+   "slug": "who-lit-the-lamp",
+   "title": "Who Lit the Lamp?",
+   "tagline": "A lighthouse was switched off forty years ago. Last night it came on. Walk round the island and find out who’s doing it: seven days, a locked cottage, a cave you can only get into when the sea’s out, and somebody’s letters.",
+   "category": "Adventure",
+   "tags": [
+    "3d",
+    "mystery",
+    "exploring",
+    "story",
+    "curiosity"
+   ],
+   "file": "who-lit-the-lamp.html",
+   "thumb": "covers/who-lit-the-lamp.jpg",
+   "free": "First minute free",
+   "date": "2026-12-25",
+   "short": "Who lit it?"
+  },
+  {
    "slug": "too-close",
    "title": "Too Close",
    "tagline": "You’re looking at something from much too near. Step back as little as you can and say what it is. 42 things to work out, from your own kitchen to the far side of the solar system, and every one has a reason for looking like that.",
@@ -908,6 +926,7 @@
   "dont-open-it": "gloss",
   "picky-eater": "gloss",
   "keep-digging": "gloss",
-  "too-close": "gloss"
+  "too-close": "gloss",
+  "who-lit-the-lamp": "gloss"
  }
 }

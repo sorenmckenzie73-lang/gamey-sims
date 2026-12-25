@@ -54,12 +54,12 @@ const stick={x:0,y:0};if(cfg.touch){const P=$('#pads');if(cfg.touch.stick){const
 let q3=mem.get('q',0);K.w=1;K.h=1;const ctx=cfg.three?null:cv.getContext('2d');K.canvas=cv;K.ctx=ctx;
 K.size=()=>{const s=$('#stage'),W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;const d=Math.min(devicePixelRatio||1,2)*[1,.8,.62][cl(q3|0,0,2)];K.w=W;K.h=H;K.dpr=d;if(ctx){cv.width=Math.round(W*d);cv.height=Math.round(H*d);}cfg.resize?.(W,H,d);};
 // ---- the clock: fixed steps, so every device plays the same game ----
-const DT=cfg.dt||1/60;let mode='menu',last=0,acc=0,sh=0,errs=0,errAt=0,slow=0,slowN=0,lastSave=0,robot=null;
-function frame(t){requestAnimationFrame(frame);const real=Math.min(.1,(t-last)/1000||0);last=t;try{pads();if(mode==='play'&&$('#card').hidden){acc=Math.min(acc+real*(K.speed??1),.12);let n=0;while(acc>=DT&&n++<8&&mode==='play'){acc-=DT;one();}music(performance.now());if(performance.now()-lastSave>5000)K.keep();}
+const DT=window.kitDT||cfg.dt||1/60;let mode='menu',last=0,acc=0,sh=0,errs=0,errAt=0,slow=0,slowN=0,lastSave=0,robot=null;
+function frame(t){requestAnimationFrame(frame);const real=Math.min(.1,(t-last)/1000||0);last=t;try{pads();if(mode==='play'&&$('#card').hidden){let q=real;/* a screen faster than 60 gets one step per frame of just the right size; a 60 one gets exactly one, never none and then two */const fast=!cfg.dt&&(window.GSFrame?.()||17)<15.6&&!(K.speed>1);if(fast){acc=0;const d=Math.min(.034,q*(K.speed??1));if(d>.002)one(d);}else{for(const k of[1,2])if(Math.abs(q-DT*k)<.0021)q=DT*k;acc=Math.min(acc+q*(K.speed??1),.12);let n=0;while(acc>=DT-1e-6&&n++<8&&mode==='play'){acc-=DT;one();}}music(performance.now());if(performance.now()-lastSave>5000)K.keep();}
     sh=Math.max(0,sh-real*2.4);const s=M.shake&&!matchMedia('(prefers-reduced-motion:reduce)').matches?sh*sh*14:0;if(ctx){ctx.setTransform(K.dpr,0,0,K.dpr,Math.sin(t*.083)*s*K.dpr,Math.sin(t*.097)*s*K.dpr);}if(!window.kitSlow||!cfg.three||t-(K._d||0)>700){K._d=t;cfg.draw(ctx,real,{mode,shake:s,u:acc/DT});}
     if(mode==='play'&&!document.hidden){slow+=(real*1000-slow)*.03;if(slow>34&&++slowN>150&&q3<2){q3++;slowN=0;slow=16;mem.set('q',q3);K.size();}}
   }catch(e){console.error(e);if(t-errAt>6000){errs=0;errAt=t;}if(++errs>40){K.keep();letGo();mode='broke';$('#broke').hidden=false;}}}
-function one(){if(robot)cfg.robot(robot);cfg.step(DT);for(const a in I.hits)if(I.hits[a]>3)I.hits[a]=0;}
+function one(d=DT){if(robot)cfg.robot(robot);cfg.step(d);for(const a in I.hits)if(I.hits[a]>3)I.hits[a]=0;}
 K.shake=(v=.6)=>sh=Math.min(1,Math.max(sh,v));
 // ---- words on the screen ----
 let st;K.say=(h,t=1800,c='')=>{const e=$('#say');e.innerHTML=h;e.className=c;e.hidden=false;clearTimeout(st);st=setTimeout(()=>e.hidden=true,t);};K.coach=t=>{const e=$('#coach');e.hidden=!t||mode!=='play';if(t&&e.textContent!==t)e.textContent=t;};K.hud=h=>{const e=$('#hl');if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h;}};
@@ -91,5 +91,5 @@ K.boot=async()=>{if(PASS?.blocked)return;try{await Promise.race([Promise.all([do
   if(PASS)PASS.game({slug:SLUG,name:cfg.name,pillTop:cfg.pillTop||66,live:()=>mode==='play'&&!K.cardOpen(),wait:cfg.wait,nice:()=>cfg.nice?cfg.nice():true,safe:()=>true,status:()=>({now:cfg.status?.()||'',saved:1}),onHold:K.keep,onUnlock(){last=performance.now();sync();}});
   $('#load')?.remove();K.menu();requestAnimationFrame(frame);
   // handles for the robot tests (test30.py) and for filming
-  window.game={K,cfg,get mode(){return mode},set robot(r){robot=r},get robot(){return robot},tick(n=1){for(let i=0;i<n&&mode==='play'&&$('#card').hidden;i++)one();return mode;},get spot(){return spot()}};};
+  window.game={K,cfg,get mode(){return mode},set robot(r){robot=r},get robot(){return robot},tick(n=1){if(window.kitDT)n*=Math.round(1/60/DT);for(let i=0;i<n&&mode==='play'&&$('#card').hidden;i++)one();return mode;},get spot(){return spot()}};};
 return K;}

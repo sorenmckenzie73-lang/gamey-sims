@@ -12,7 +12,9 @@ const L=window.GSLicense=ArcadeLicense,mem={get(k,d){try{return JSON.parse(local
 const raf=window.requestAnimationFrame.bind(window),caf=window.cancelAnimationFrame.bind(window),q=new Map(),ctxs=[];let held=false,n=0;
 // ---- crash guard: one bad frame never ends a game, and a picture that has died never costs a save ----
 let asked=0,bad1=0,badAt=0,down=false,ranAt=performance.now();
-const run=f=>raf(t=>{ranAt=performance.now();const b=asked;try{f(t);R?.draw?.();}catch(e){console.error(e);oops(e);if(asked===b&&!down)run(f);}});
+// ---- a steady clock: browsers hand out frame times that wobble by a millisecond or three, and movement shows it. Every game gets even steps instead, kept true to real time ----
+let P=1000/60,rt=0,vt=0,ds=[];const even=t=>{if(t===rt)return vt;const d=t-rt;rt=t;if(!vt||d>120||d<=0){vt=t;return t;}ds.push(d);if(ds.length>=30){const m=ds.sort((a,b)=>a-b)[15];if(m>3)P=m;ds=[];}vt+=Math.max(1,Math.round(d/P))*P;const e=t-vt;vt=Math.abs(e)>P*1.6?t:vt+e*.05;return vt;};window.GSFrame=()=>P;
+const run=f=>raf(t0=>{ranAt=performance.now();const t=even(t0),b=asked;try{f(t);R?.draw?.();}catch(e){console.error(e);oops(e);if(asked===b&&!down)run(f);}});
 function oops(){const t=performance.now();if(t-badAt>6000){bad1=0;badAt=t;}if(++bad1===1)hit('error',location.pathname.split('/').pop().replace('.html','')||'index');if(bad1>40)stuck('Something went wrong');}
 const saveNow=()=>{try{g?.onHold?.();}catch{}};
 function stuck(why){if(down||!g)return;down=true;saveNow();hold();const f=panel(`<h2>${why}</h2><p>${g.status?'Your spot is saved. One tap and you’re back.':'One tap and you’re back.'}</p><button type="button" class="go2">Start it again</button><a class="lk" href="games.html">Try another game</a>`);f('.go2').onclick=()=>location.reload();f('.go2').focus({preventScroll:true});}

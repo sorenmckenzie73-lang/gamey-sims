@@ -35,7 +35,7 @@ function tray(){const t=$('#tray');t.className='pz bs gh fx mu kdg '+(s?.ph||'')
 const live=()=>s&&V&&window.game?.mode==='play'&&!K.cardOpen()&&!window.GSPass?.held;
 document.addEventListener('click',e=>{const b=e.target.closest?.('#tray.kdg button');if(!b||b.disabled||!live())return;const d=b.dataset;b.blur();if(d.g!==undefined)guess(+d.g);else if(d.u)buy(d.u);else if(d.c==='lift')lift();else if(d.c==='dig')dig();else if(d.f){s.from=max(0,min(M0().lift,s.from+ +d.f));K.sfx('tap');look();}else return;e.preventDefault();tray();K.keep();});
 const v3=new T.Vector3();function wx(p){const k=(p.x/K.w*2-1),hf=Math.tan(V.cam.fov*PI/360);return V.cam.position.x+k*hf*(V.cam.aspect)*(V.cam.position.z);}
-function pointer(ev,p){if(s?.ph!=='dig')return;if(ev==='up'){if(K.input.touch)ptr=null;return;}ptr={x:p.x,y:p.y};}
+function pointer(ev,p){if(s?.ph!=='dig')return;if(ev==='up'||ev==='cancel'){if(K.input.touch)ptr=null;return;}ptr={x:p.x,y:p.y};}
 // ---- cards ----
 const pic=i=>`data:image/webp;base64,${PICS[i]}`;
 function log(){const m=M0();K.card({title:'What’s down there',html:`<p>${m.fd.length} of ${FINDS.length}.</p><div class="klg">${FINDS.map((f,i)=>m.fd.includes(i)?`<button type="button" data-w="${i}"><img src="${pic(i)}" alt=""><span>${esc(f.n)}<small>${say(f.d)}</small></span></button>`:`<button type="button" disabled><i>?</i><span>${i&&!m.fd.includes(i-1)&&i!==next()?'&nbsp;':say(f.d)}</span></button>`).join('')}</div>`,buttons:[['Close',null,'go']]});}

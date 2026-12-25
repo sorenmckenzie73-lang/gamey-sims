@@ -14,6 +14,42 @@
  },
  "games": [
   {
+   "slug": "keep-the-fire",
+   "title": "Keep the Fire",
+   "tagline": "Leave your phone alone and the fire keeps burning. Friends turn up, the camp grows, and you get your time back.",
+   "category": "Feel better",
+   "tags": [
+    "focus",
+    "phone",
+    "digital detox",
+    "study",
+    "calm"
+   ],
+   "file": "keep-the-fire.html",
+   "thumb": "covers/keep-the-fire.jpg",
+   "free": "First minute free",
+   "date": "2026-12-24",
+   "short": "Put the phone down. Watch the camp grow."
+  },
+  {
+   "slug": "two-minute-boss",
+   "title": "Two Minute Boss",
+   "tagline": "Turn the thing you’ve been putting off into a boss. Do two minutes of it in real life while your knight fights.",
+   "category": "Feel better",
+   "tags": [
+    "focus",
+    "procrastination",
+    "getting started",
+    "study",
+    "to do"
+   ],
+   "file": "two-minute-boss.html",
+   "thumb": "covers/two-minute-boss.jpg",
+   "free": "First minute free",
+   "date": "2026-12-24",
+   "short": "Start the thing. Beat the king."
+  },
+  {
    "slug": "closing-time",
    "title": "Closing Time",
    "tagline": "A bedtime game. Write down what’s on your mind for tomorrow, send each one up to bed, and turn the lights out one by one.",
@@ -604,6 +640,8 @@
   "turntable": "gloss",
   "camp-rules": "gloss",
   "low-tide": "gloss",
-  "closing-time": "gloss"
+  "closing-time": "gloss",
+  "two-minute-boss": "gloss",
+  "keep-the-fire": "gloss"
  }
 }

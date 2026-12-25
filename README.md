@@ -60,4 +60,8 @@ Share pictures: `covers.py`. Test: `t30.sh`.
 3. `extra.py` must measure from the player's own presses that someone who follows the game really does it: right pace, long enough, nothing sudden.
 4. Robots can't show that people feel better. Ask the player before and after (optional, kept on their device) and show it plainly, also when it didn't help.
 5. A "Why it can help" button with the size of the effect, its weak spots, a safety line, and "it isn't treatment".
+7. End screens of helping games pass `help:'Did this help you ...?'` to `K.end`. Answers are counted under kind `unlock` as `<slug>-helped-yes|some|no` (the server only accepts five kinds, and this one is not listed anywhere else) and shown on the stats page. Under 60% yes or a bit after 30 answers: change the game or take it down.
 6. Nothing typed or answered leaves the device. The Game Pass box waits for a calm moment (`nice`).
+
+## Full games only
+Every game must be a whole game that leaves the player satisfied: a goal that takes many sittings (30 or more levels, nights or fights), new things to learn as it goes on, something to collect or earn, a real ending, and something to do after the ending. A helping game keeps its play behind the real thing it helps with, so playing never replaces doing.

@@ -22,6 +22,7 @@ with sync_playwright() as pw:
         t0=time.time();er=[];note=[];fail=[];c=b.new_context(viewport={'width':vp[0],'height':vp[1]},has_touch=bool(to),is_mobile=bool(to),reduced_motion='reduce' if q=='calm' else 'no-preference')
         def page():
             g=c.new_page();g.on('pageerror',lambda e:er.append(str(e)[:220]));g.on('console',lambda m:m.type=='error' and 'workers.dev' not in m.text and 'ERR_' not in m.text and 'favicon' not in m.text and er.append(m.text[:220]));return g
+        c.add_init_script('window.kitSlow=1')
         if q!='new':c.add_init_script("window.kitSkip=1;window.kitNoAsk=1")
         if q=='nostore':c.add_init_script("for(const k of['getItem','setItem','removeItem'])Storage.prototype[k]=()=>{throw new DOMException('no','SecurityError')}")
         if q=='full':c.add_init_script("const o=Storage.prototype.setItem;Storage.prototype.setItem=function(k,v){if(window.__full)throw new DOMException('full','QuotaExceededError');return o.call(this,k,v)}")

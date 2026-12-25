@@ -17,6 +17,6 @@ def extra(g,J,fail,note):
     for a in A:g.click(f'#tray [data-i="{a}"]')
     g.click('#tray [data-c=say]');J("box.s.ph")=='open' or fail.append('right pair refused');J("game.tick(240)");g.wait_for_timeout(500);note.append('two in a box')
     J("game.K.menu()");g.wait_for_timeout(50);g.click('text=What do you remember');g.wait_for_timeout(80)
-    for i in range(5):g.click('#card [data-q="0"]');g.wait_for_timeout(40);g.click('#card >> text=Next');g.wait_for_timeout(60)
+    for i in range(5):g.click('#card [data-q="0"]');g.wait_for_timeout(40);g.click('#cardb .col .btn');g.wait_for_timeout(60)
     '5 out of 5' in g.inner_text('#card') or fail.append('quiz: '+g.inner_text('#card')[:60]);J("document.querySelector('#card').hidden=true");g.click('text=What you’ve found');g.wait_for_timeout(200);g.locator('#card [data-f]').first.click();g.wait_for_timeout(80);g.locator('#card .dbg').count()==1 or fail.append('no fact card');J("document.querySelector('#card').hidden=true");note.append('quiz and shelf')
     J("game.K.start(0)");J("box.s.l")==36 or fail.append('nothing after the ending')

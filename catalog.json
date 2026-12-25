@@ -14,6 +14,24 @@
  },
  "games": [
   {
+   "slug": "take-the-moon-away",
+   "title": "Take the Moon Away",
+   "tagline": "Switch off the Sun. Pull the plug out of the sea. Get eight billion people to jump. Guess what goes wrong first, then watch it happen, then set it with your own hands. 26 ways to break the world, and what scientists say would really happen.",
+   "category": "Science",
+   "tags": [
+    "3d",
+    "space",
+    "science",
+    "guess",
+    "curiosity"
+   ],
+   "file": "take-the-moon-away.html",
+   "thumb": "covers/take-the-moon-away.jpg",
+   "free": "First minute free",
+   "date": "2026-12-25",
+   "short": "What goes wrong first?"
+  },
+  {
    "slug": "who-lit-the-lamp",
    "title": "Who Lit the Lamp?",
    "tagline": "A lighthouse was switched off forty years ago. Last night it came on. Walk round the island and find out who’s doing it: seven days, a locked cottage, a cave you can only get into when the sea’s out, and somebody’s letters.",
@@ -927,6 +945,7 @@
   "picky-eater": "gloss",
   "keep-digging": "gloss",
   "too-close": "gloss",
-  "who-lit-the-lamp": "gloss"
+  "who-lit-the-lamp": "gloss",
+  "take-the-moon-away": "gloss"
  }
 }

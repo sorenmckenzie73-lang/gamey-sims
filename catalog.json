@@ -14,6 +14,24 @@
  },
  "games": [
   {
+   "slug": "paper-lanterns",
+   "title": "Paper Lanterns",
+   "tagline": "Write a worry down, make a plan or pick a time for it, then fly it up the valley as a paper lantern. 30 flights, 5 places, no top.",
+   "category": "Feel better",
+   "tags": [
+    "worry",
+    "calm",
+    "flying",
+    "letting go",
+    "relax"
+   ],
+   "file": "paper-lanterns.html",
+   "thumb": "covers/paper-lanterns.jpg",
+   "free": "First minute free",
+   "date": "2026-12-24",
+   "short": "Write it down. Let it go up."
+  },
+  {
    "slug": "keep-the-fire",
    "title": "Keep the Fire",
    "tagline": "Leave your phone alone and the fire keeps burning. Friends turn up, the camp grows, and you get your time back.",
@@ -642,6 +660,7 @@
   "low-tide": "gloss",
   "closing-time": "gloss",
   "two-minute-boss": "gloss",
-  "keep-the-fire": "gloss"
+  "keep-the-fire": "gloss",
+  "paper-lanterns": "gloss"
  }
 }

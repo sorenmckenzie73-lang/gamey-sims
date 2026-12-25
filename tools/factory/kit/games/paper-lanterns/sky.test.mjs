@@ -1,0 +1,5 @@
+import{Flight,pilot,FLIGHTS,PLACES,place}from'./sky.js';const S=n=>()=>(n=(n*16807)%2147483647)/2147483647;let bad=0;
+const run=(l,sk,seed,max=600)=>{const f=new Flight(l),r=S(seed*13+5),m={};while(!f.over&&f.t<max){const[a,b]=sk<0?[0,0]:pilot(f,sk,m,r);f.step(1/60,a,b);f.ev.length=0;}return f;},av=(L,g)=>L.reduce((a,f)=>a+g(f),0)/L.length;
+for(let l=0;l<FLIGHTS+6;l++){const p=[1,2,3].map(s=>run(l,1,s+l)),a=[1,2,3].map(s=>run(l,.7,s*7+l)),w=[1,2].map(s=>run(l,.3,s*11+l)),o=[];if(!p.some(f=>f.over&&!f.bumps))o.push('no clean flight in 3 tries');if([...p,...a,...w].some(f=>!f.over))o.push('someone is stuck');if(o.length)bad++;
+ if(l%3===2||o.length)console.log(String(l+1).padStart(2),PLACES[place(l)].n.padEnd(16),`best ${av(p,f=>f.t).toFixed(0)}s bumps ${av(p,f=>f.bumps).toFixed(1)} flies ${(av(p,f=>f.got/f.fl.length)*100).toFixed(0)}%`,`fair ${av(a,f=>f.t).toFixed(0)}s bumps ${av(a,f=>f.bumps).toFixed(1)} falls ${av(a,f=>f.falls).toFixed(1)}`,`weak ${av(w,f=>f.t).toFixed(0)}s falls ${av(w,f=>f.falls).toFixed(1)}`,o.join('; '));}
+console.log(bad?'BAD '+bad:'all good');

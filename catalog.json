@@ -14,6 +14,24 @@
  },
  "games": [
   {
+   "slug": "the-loudest-thought",
+   "title": "The Loudest Thought",
+   "tagline": "There’s a little theatre in your head, and you’ve got the only light. Thoughts walk on and shout, and whatever you shine it on gets louder. The useful ones hardly ever shout.",
+   "category": "Feel better",
+   "tags": [
+    "mind",
+    "focus",
+    "mindfulness",
+    "funny",
+    "quick"
+   ],
+   "file": "the-loudest-thought.html",
+   "thumb": "covers/the-loudest-thought.jpg",
+   "free": "First minute free",
+   "date": "2026-12-26",
+   "short": "You’ve got the only light."
+  },
+  {
    "slug": "harbour-at-midnight",
    "title": "Harbour at Midnight",
    "tagline": "It’s quiet. You’ve got one hut open and a lamp on. Then the whole fishing fleet comes home at once. A game about queues, fuses and thunder, and about how the cloud keeps the lights on.",
@@ -1104,7 +1122,8 @@
   "teach-the-dog": "gloss",
   "did-what-i-said": "gloss",
   "find-the-button": "gloss",
-  "harbour-at-midnight": "gloss"
+  "harbour-at-midnight": "gloss",
+  "the-loudest-thought": "gloss"
  },
  "shelves": [
   {
@@ -1231,6 +1250,7 @@
    "name": "Memory and focus",
    "line": "Good practice at paying attention.",
    "games": [
+    "the-loudest-thought",
     "forgetful-ghost",
     "who-had-the-soup",
     "know-it-all",
@@ -1246,6 +1266,7 @@
    "name": "Slow down",
    "line": "For a long day, a busy head, or bedtime.",
    "games": [
+    "the-loudest-thought",
     "low-tide",
     "closing-time",
     "paper-lanterns",
@@ -1257,6 +1278,7 @@
   }
  ],
  "star": [
+  "the-loudest-thought",
   "harbour-at-midnight",
   "find-the-button",
   "did-what-i-said",
@@ -1272,6 +1294,7 @@
   "near-miss"
  ],
  "flat": [
+  "the-loudest-thought",
   "take-the-moon-away",
   "too-close",
   "harbour-at-midnight",

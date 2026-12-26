@@ -1,0 +1,10 @@
+import{LV,size,rnd}from'./levels.js';import{world,run,act,clone}from'./sim.js';let bad=0;const B=m=>{bad++;console.log('BAD',m);};
+const cases=l=>l.two?l.two.map(([o,f])=>[world({...l.w,...o}),f]):[[world(l.w),l.want]];
+LV.forEach((l,i)=>{for(const[w,f]of cases(l)){const r=run(w,l.sol,{A:l.trick||[]});if(!f(r.end))B(i+' '+l.name+' solution does not do it '+JSON.stringify(r.end));if(r.end.mess.length)B(i+' '+l.name+' messy '+r.end.mess);if(r.out.some(e=>e[0].k==='huh'))B(i+' '+l.name+' wasted card '+JSON.stringify(r.out.find(e=>e[0].k==='huh')[0]));}if(cases(l).every(([w,f])=>f(w)))B(i+' already done');
+ if(l.from){const[[w,f]]=cases(l),r=run(w,l.from);if(f(r.end)&&!r.end.mess.length)B(i+' was never broken');}
+ const has=new Set(l.cards.map(c=>JSON.stringify(c.slice(0,2))));const chk=P=>P.forEach(c=>{const k=JSON.stringify(Array.isArray(c.at(-1))&&c.length>2?c.slice(0,2):c);if(!has.has(k))B(i+' '+l.name+' no card '+k);if(Array.isArray(c.at(-1))&&c.length>2)chk(c.at(-1));});chk(l.sol);
+ // the shortest way with plain cards, by trying everything
+ if(!l.two){const[[w,f]]=cases(l),C=l.cards.filter(c=>!['rep','if','until','do'].includes(c[0]));let Q=[w],seen=new Set([JSON.stringify(w)]),d=0,found=null;while(Q.length&&d<18&&seen.size<150000&&!found){d++;const N=[];for(const s of Q)for(const c of C){const t=clone(s),e=act(t,c);if(t.mess.length||e.k==='huh')continue;const k=JSON.stringify(t);if(seen.has(k))continue;seen.add(k);if(f(t)){found=d;break;}N.push(t);}Q=N;}
+  l.flat=found;const sz=size(l.sol);console.log(i,l.name,'mine',sz,'plain',found,l.slots?'slots '+l.slots:'');if(found&&found<sz)B(i+' there is a shorter way');}else console.log(i,l.name,'mine',size(l.sol));});
+{const M=n=>{let a=n*7919+3;return()=>{a=(a+0x6D2B79F5)>>>0;let t=a;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296;};};for(let i=1;i<=600;i++){const l=rnd(M(i)),w=world(l.w),r=run(w,l.sol);if(!l.want(r.end)||r.end.mess.length||r.out.some(e=>e[0].k==='huh')||l.want(w)||/undefined/.test(l.ask))B('made up '+i+' '+l.ask+' '+JSON.stringify(l.sol)+r.end.mess);if(i<6)console.log(l.ask,size(l.sol));}}
+console.log(LV.length,'jobs, bad',bad);

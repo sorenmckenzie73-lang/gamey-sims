@@ -1,0 +1,11 @@
+import{world,run,inn,act,clone,ST}from'./sim.js';let bad=0;const ok=(c,m)=>{if(!c){bad++;console.log('BAD',m);}};
+const w=world({on:{milk:'fridge',cup:'table'}});
+let r=run(w,[['go','fridge'],['open'],['take','milk'],['lid'],['go','table'],['pour']]);ok(inn(r.end,'cup',['milk'])&&!r.end.mess.length,'milk');
+r=run(w,[['go','fridge'],['take','milk'],['go','table'],['pour']]);ok(r.end.mess.join()==='door'&&r.out.at(-1)[0].k==='stuck','door off, lid on');
+r=run(w,[['go','fridge'],['open'],['take','milk'],['lid'],['pour']]);ok(r.end.mess.join()==='spill','spill');
+r=run(w,[['go','fridge'],['open'],['take','milk'],['lid'],['go','table'],['until','full',[['pour']]]]);ok(inn(r.end,'cup',['milk','milk','milk']),'until');
+r=run(w,[['go','table'],['until','full',[['pour']]]]);ok(r.end.mess.includes('ever'),'for ever');
+r=run(w,[['go','fridge'],['open'],['take','milk'],['lid'],['go','table'],['rep',4,[['pour']]]]);ok(r.end.mess.join()==='over','over');
+const t=world({on:{can:'table'}});r=run(t,[['go','table'],['take','can'],['go','sink'],['fill'],['go','kettle'],['pour'],['press']]);ok(inn(r.end,'kettle',['hot']),'kettle');
+const b=world({on:{bread:'table'}});r=run(b,[['go','table'],['take','bread'],['go','toaster'],['in'],['press'],['take','bread']]);ok(r.end.hand==='bread'&&r.end.in.toaster.includes('toast'),'toast '+JSON.stringify(r.end));
+console.log('bad',bad);

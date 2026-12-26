@@ -14,6 +14,24 @@
  },
  "games": [
   {
+   "slug": "did-what-i-said",
+   "title": "The Robot Did What I Said",
+   "tagline": "Lay out the cards and press Go. Tin does exactly that, in that order. Forget to say “open the fridge” and he’ll take the door off. It’s how programming works, with more milk on the floor.",
+   "category": "Brain games",
+   "tags": [
+    "programming",
+    "coding",
+    "robots",
+    "logic",
+    "funny"
+   ],
+   "file": "did-what-i-said.html",
+   "thumb": "covers/did-what-i-said.jpg",
+   "free": "First minute free",
+   "date": "2026-12-26",
+   "short": "He did exactly that. That’s the trouble."
+  },
+  {
    "slug": "teach-the-dog",
    "title": "Teach the Dog Wrong",
    "tagline": "You can’t tell Biscuit what you want. You can only show him things, and say yes or no. He goes with the easiest idea that fits, which is how computers learn, and how they get it wrong.",
@@ -967,6 +985,7 @@
  },
  "note": "Factory games come from g/*.json and get their page, card and place on the home page by themselves. \"games\" here lists only the hand-made ones. \"front\" orders the first cards.",
  "front": [
+  "did-what-i-said",
   "teach-the-dog",
   "whos-at-the-door",
   "know-it-all",
@@ -1044,7 +1063,8 @@
   "the-numbers-fell-off": "gloss",
   "know-it-all": "gloss",
   "whos-at-the-door": "gloss",
-  "teach-the-dog": "gloss"
+  "teach-the-dog": "gloss",
+  "did-what-i-said": "gloss"
  },
  "shelves": [
   {
@@ -1069,6 +1089,7 @@
    "name": "Puzzles",
    "line": "Simple rules, and a new one every day.",
    "games": [
+    "did-what-i-said",
     "teach-the-dog",
     "paint-spill",
     "knot-again",
@@ -1145,8 +1166,9 @@
   {
    "id": "learn",
    "name": "Learn something",
-   "line": "Scams, chatbots, space, Spanish, typing, money, light. All true.",
+   "line": "Programming, scams, chatbots, space, Spanish, money, light. All true.",
    "games": [
+    "did-what-i-said",
     "teach-the-dog",
     "whos-at-the-door",
     "know-it-all",
@@ -1191,6 +1213,7 @@
   }
  ],
  "star": [
+  "did-what-i-said",
   "teach-the-dog",
   "whos-at-the-door",
   "know-it-all",

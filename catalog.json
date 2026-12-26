@@ -1389,5 +1389,37 @@
    "h": "1836bc9438ee2d9cda6b7c69a2296c0509cc5dbc69ba142d9a3b392c8ed9354d",
    "until": "2027-01-10T05:00:00Z"
   }
+ ],
+ "shows": [
+  [
+   "knows-everything",
+   "The Goose Says He Knows Everything",
+   "Six questions. He doesn’t."
+  ],
+  [
+   "can-you-beat-the-goose",
+   "Can You Beat the Goose?",
+   "Three questions. One goose."
+  ],
+  [
+   "true-or-goose",
+   "True or Goose?",
+   "Some of these sound made up. Some are."
+  ],
+  [
+   "space-night",
+   "Space Night",
+   "He’s brought a helmet. It’s a bowl."
+  ],
+  [
+   "fur-feathers-and-lies",
+   "Fur, Feathers and Fibs",
+   "All about animals. The Goose says he’s an expert."
+  ],
+  [
+   "look-twice",
+   "Look Twice",
+   "There’s nothing to know. It’s all in front of you."
+  ]
  ]
 }

@@ -299,3 +299,5 @@ body:has(.lw) #coach{top:210px!important}@media(max-width:760px){body:has(.lw) #
 @media(max-height:480px) and (orientation:landscape){#stage #tray.vq0{left:auto;right:max(8px,env(safe-area-inset-right));top:6px;bottom:6px;width:42%;padding:0;align-items:center}.vqx{width:100%;gap:5px;padding:7px 9px;max-height:100%;overflow:auto}.vqs span{min-height:30px;gap:4px}.vqs b{font-size:15px}.vqs svg{width:18px;height:18px}.vqb{height:36px;padding:4px 8px}.vqt{font-size:14px;min-height:36px}.vqg img{width:28px;height:28px}.vqd .btn{min-height:42px;font-size:14px;padding:3px 4px!important}.vqw{display:none}}
 @media(prefers-reduced-motion:reduce){.vqp.br span,.vqg.cm{animation:none}}
 .vqp.tn span{font-size:11.500px;padding:3px 5px 4px}
+@media(min-aspect-ratio:23/20) and (max-width:1200px){.gm[data-mat=gloss] #tray .vqd .btn{font-size:clamp(13px,1.45vw,16px)!important}}
+@media(min-aspect-ratio:23/20) and (max-width:1200px){.gm[data-mat=gloss] #tray .dqd .btn{font-size:clamp(13px,1.45vw,16px)!important;padding-left:4px!important;padding-right:4px!important}}

@@ -46,3 +46,7 @@ The About page says the games are made with AI tools. Keep it: it is true, and p
 
 ## Record button and video makers
 Every game page gets a Record button from `js/pass.js` (source in the shared pass file): whole tab, just the game wide, or tall; optional voice and face; saved on the player's device only. Players may post and earn from videos (`make-videos.html`, and Terms). New games need nothing extra as long as they call `GSPass.game` and draw on a canvas. Test with `tools/factory/recd.py`.
+
+
+## Shelves (categories)
+`catalog.json` has `shelves`: nine of them, each with an id, a name, a line and a list of game slugs. A game can sit on more than one. Put a new game's slug on every shelf it suits, best games first (the first four show on the games page). If you forget, the build puts it on the nearest shelf by its `category`. `star` is the row on the front page.

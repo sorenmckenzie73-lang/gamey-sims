@@ -27,7 +27,8 @@ puzzle({slug:'branch-line',...{
   "Main line"
  ],
  "how": [
-  "Drag across the squares to lay track from A to B.",
+  "Start at A and drag. The track follows your finger all the way to B.",
+  "Drag back over it to take it up, or tap a rail to lift it.",
   "The numbers count the squares with track in that row or column.",
   "It’s one line all the way: no crossings, no branches, no loose bits."
  ],

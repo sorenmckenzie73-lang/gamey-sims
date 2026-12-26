@@ -1,0 +1,4 @@
+import{SH,sim,won,HEAD,KNO,ask,NAMES,WHO}from'./show.js';let bad=0;const X=m=>{bad++;console.log('BAD',m);};
+for(let i=0;i<SH.length;i++){const w={};for(const s of[1,.7,.4,0,-1]){let n=0,t=0,r=0;for(let k=0;k<150;k++){const S=sim(SH[i],i*1000+k,s);if(S.ph!=='over')X('never ended '+i);n+=won(S);t+=S.steps*.05;r+=S.got/S.tot;}w[s]=[n/150,Math.round(t/150),+(r/150).toFixed(2)];}if(w[1][0]<.9)X('too hard for a perfect player '+i);if(w[-1][0]>0)X('wins itself');console.log(i,SH[i].name,'perfect',w[1],'good',w[.7],'so-so',w[.4],'guess',w[0][0]);}
+for(const k of[...HEAD,...KNO]){if(!NAMES[k])X('no name '+k);for(let s=0;s<200;s++){const q=ask(k,s,1+s%3);if(!q||!q.q||!q.why||!(q.sec>3))X('ask '+k);if(q.m==='pick'&&!q.opts[q.a])X('no right answer '+k);}}
+for(const S of[sim(SH[3],5,1),sim(SH[3],5,1)])globalThis.a=globalThis.a?globalThis.a===JSON.stringify(S.P)||X('not the same twice'):JSON.stringify(S.P);console.log('bad',bad);

@@ -10,7 +10,7 @@ Google sign-in, automatic pass enforcement and visitor numbers. Switched on in D
 
 ## Move to a real domain
 1. Buy the domain. In GitHub: Settings, Pages, Custom domain. GitHub forwards the old address by itself.
-2. `catalog.json`: change `url`, and add the old address to `old_urls`. Run the build and publish.
+2. Run `node tools/address.mjs thenewaddress.com`, look it over, and publish. It changes every page and writes CNAME.
 3. `server/wrangler.toml`: add the new address to `SITES`, deploy. Add it as a JavaScript origin on the Google client.
 Members sign in again and keep their pass. Scores saved in a browser belong to the old address and don't move.
 

@@ -14,6 +14,26 @@
  },
  "games": [
   {
+   "slug": "beat-the-goose",
+   "title": "Beat the Goose",
+   "tagline": "It’s a game show, and it’s you against the Goose. There are puzzles to see through and things worth knowing. He’s quick and he’s loud, and he’s wrong about half the time.",
+   "category": "Brain",
+   "tags": [
+    "quiz",
+    "puzzle",
+    "iq",
+    "knowledge",
+    "memory",
+    "game show",
+    "funny"
+   ],
+   "file": "beat-the-goose.html",
+   "thumb": "covers/beat-the-goose.jpg",
+   "free": "First minute free",
+   "date": "2026-12-26",
+   "short": "It’s you against the Goose."
+  },
+  {
    "slug": "the-loudest-thought",
    "title": "The Loudest Thought",
    "tagline": "There’s a little theatre in your head, and you’ve got the only light. Thoughts walk on and shout, and whatever you shine it on gets louder. The useful ones hardly ever shout.",
@@ -1123,7 +1143,8 @@
   "did-what-i-said": "gloss",
   "find-the-button": "gloss",
   "harbour-at-midnight": "gloss",
-  "the-loudest-thought": "gloss"
+  "the-loudest-thought": "gloss",
+  "beat-the-goose": "gloss"
  },
  "shelves": [
   {
@@ -1148,6 +1169,7 @@
    "name": "Puzzles",
    "line": "Simple rules, and a new one every day.",
    "games": [
+    "beat-the-goose",
     "find-the-button",
     "did-what-i-said",
     "teach-the-dog",
@@ -1229,6 +1251,7 @@
    "name": "Learn something",
    "line": "Programming, design, the cloud, scams, chatbots, space, Spanish, money. All true.",
    "games": [
+    "beat-the-goose",
     "harbour-at-midnight",
     "find-the-button",
     "did-what-i-said",
@@ -1278,6 +1301,7 @@
   }
  ],
  "star": [
+  "beat-the-goose",
   "the-loudest-thought",
   "harbour-at-midnight",
   "find-the-button",
@@ -1294,6 +1318,7 @@
   "near-miss"
  ],
  "flat": [
+  "beat-the-goose",
   "the-loudest-thought",
   "take-the-moon-away",
   "too-close",

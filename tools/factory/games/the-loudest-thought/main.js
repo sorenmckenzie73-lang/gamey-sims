@@ -9,7 +9,7 @@ import{Kit,esc}from'../../core/kit.js';import{Stage,T}from'../../core/three/glos
 const{PI,sin,cos,min,max,abs,floor,round,atan,hypot}=Math,$=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],CALM=matchMedia('(prefers-reduced-motion:reduce)').matches,cl=(v,a=0,b=1)=>min(b,max(a,v)),NW=['None','One','Two','Three','Four','Five','Six'];
 let K,V,W,s={ph:'menu'},S=null,MD=null,TT=0,rob=null,ptr=null;const M0=()=>{const m=K.meta;m.met??={};return m;},today=()=>floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
 const CUR=()=>s.md?rnd(s.md.seed,s.n,s.md.end):SH[s.i];
-function begin(i,md,n=0){s={ph:'on',i,md:md||null,n,acc:0,say:'',sy:0,t:0};S=fresh(CUR());W?.clear();W?.look(0);W?.prop(S.l.prop,0,S.l,1);s.say='Put the light on the bear.';s.sy=5;ptr=null;panel();}
+function begin(i,md,n=0){s={ph:'on',i,md:md||null,n,acc:0,say:'',sy:0,t:0};S=fresh(CUR());W?.clear();$('#loh')?.replaceChildren();W?.look(0);W?.prop(S.l.prop,0,S.l,1);s.say='Put the light on the bear.';s.sy=5;ptr=null;panel();}
 const say=(t,n=3.4)=>{s.say=t;s.sy=n;const e=$('#tray .vqt');if(e&&e.textContent!==t)e.textContent=t;};
 const near=(on)=>{let b=null,d=on?R*1.05:9;for(const o of S.T){if(o.st==='off')continue;const q=hypot(o.x-S.L[0],o.y-S.L[1]);if(q<d){d=q;b=o;}}return b;};
 function shove(o){if(s.ph!=='on'||!o)return;act(S,'shove',o.id);flush();}

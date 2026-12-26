@@ -3,7 +3,7 @@
 import*as T from'three';import{GLTFLoader}from'three/examples/jsm/loaders/GLTFLoader.js';import{RoomEnvironment}from'three/examples/jsm/environments/RoomEnvironment.js';import{clone}from'three/examples/jsm/utils/SkeletonUtils.js';import{SoftRenderer}from'./soft/soft.js';import*as soft from'./soft/looks.js';export{soft};export{T};
 const{PI,sin,min,max}=Math;
 export class Stage{
- constructor(canvas,low,o={}){this.low=low;const FL=window.GSCFG?.flat,may=!FL||FL.some(g=>g[0]===location.pathname.split('/').pop());let r;if(!window.gsSoft&&!(may&&window.GS3D&&!GS3D.ok()))try{r=new T.WebGLRenderer({canvas,antialias:true,powerPreference:'high-performance',preserveDrawingBuffer:true});}catch(e){if(!may)throw e;}
+ constructor(canvas,low,o={}){this.low=low;const FL=window.GSCFG?.flat,may=!FL||FL.some(g=>g[0]===location.pathname.split('/').pop());let r;if(!window.gsSoft&&!(may&&window.GS3D&&GS3D.soft()))try{r=new T.WebGLRenderer({canvas,antialias:true,powerPreference:'high-performance',preserveDrawingBuffer:true});}catch(e){if(!may)throw e;}
   // no graphics chip: the processor draws it instead. plainer, but it plays
   if(!r){r=new SoftRenderer({canvas});this.soft=low=this.low=true;r.studio=r.rich=1;}this.r=r;
   // built-in graphics (most laptops and phones) get the lighter shine: same look, about a third of the work

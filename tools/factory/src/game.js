@@ -91,7 +91,7 @@ function draw(dt){V.world(t,b.trig);if(CFG.wind)V.streaks(b.x,b.y,b.z,dt,windAt(
   V.bestRing.visible=tw&&best>2&&mode==='play';V.bestRing.position.y=best;const m=mode==='menu';if(m)V.reach=ql>1?40:60;V.draw(m?my:b.y,m?mx:b.x,m?mz:b.z,dt,m?(tw?20:0):mt());}
 // slower computers: step the picture quality down until it is smooth
 let ql=0,qs=0,qn=0;function quality(ms){qs+=ms;if(++qn<45)return;const a=qs/qn;qs=qn=0;if(a>25&&ql<4&&!document.hidden){ql++;mem.set('q',ql);size();}}
-function frame(n){if(halt)return;requestAnimationFrame(frame);gamepad(Math.min(.05,(n-last)/1000||.016));if(mode==='play'&&n-last<400)quality(n-last);const dt=Math.min(.05,(n-last)/1000||.016);last=n;if(mode==='film')return filmFrame(dt);if(mode==='pause')return;if(stopT>0)stopT-=dt;else if(mode==='play'||mode==='menu')tick(dt);
+function frame(n){if(halt)return;requestAnimationFrame(frame);gamepad(Math.min(.05,(n-last)/1000||.016));if(mode==='play'&&n-last<400)quality(n-last);const dt=Math.min(.1,(n-last)/1000||.016);last=n;if(mode==='film')return filmFrame(dt);if(mode==='pause')return;if(stopT>0)stopT-=dt;else if(mode==='play'||mode==='menu')tick(dt);
   draw(dt);if(mode==='play'){hud();snd.music(tune(mt()));if(rec?.play)rec.draw();}}
 // ---- making videos ----
 let fo={},chunks=[],mr=null;

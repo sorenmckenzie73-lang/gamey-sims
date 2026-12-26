@@ -134,7 +134,7 @@ export function start({mount,hero,level,onExit}){
       hud();if(mode==='over'){endT+=dt;if(endT>1.9){if(Math.max(...sim.wins)>=3){say('');finish();}else{sim.newRound();mk();newCount();}}}}
     else btn.dash=btn.power=0;}
   let auto=false;
-  function frame(now){if(dead)return;raf=requestAnimationFrame(frame);const dt=Math.min(.05,(now-last)/1000);last=now;if(mode!=='pause'){tick(dt);snd.music(sim.stage===2);draw(dt);}else snd.next=(snd.ctx?.currentTime||0)+.05;}
+  function frame(now){if(dead)return;raf=requestAnimationFrame(frame);const dt=Math.min(.1,(now-last)/1000);last=now;if(mode!=='pause'){tick(dt);snd.music(sim.stage===2);draw(dt);}else snd.next=(snd.ctx?.currentTime||0)+.05;}
   function exit(){if(dead)return;dead=true;cancelAnimationFrame(raf);ro.disconnect();removeEventListener('keydown',kd);removeEventListener('keyup',ku);removeEventListener('blur',blur);removeEventListener('pointerup',mu);removeEventListener('pointerdown',ft,true);document.removeEventListener('visibilitychange',vis);snd.ctx?.close();scene.traverse(o=>{o.geometry?.dispose();[].concat(o.material||[]).forEach(m=>{m.map?.dispose();m.dispose();});});ren.dispose();ui.remove();onExit?.();}
   newCount();hud();raf=requestAnimationFrame(frame);
   return{exit,_test:{sim,tick,draw,info:()=>ren.info.render,auto:v=>auto=v,stop:()=>cancelAnimationFrame(raf),mode:()=>mode},live:()=>mode==='play',nice:()=>mode==='play'&&sim.t>4&&(Math.hypot(sim.balls[0].x,sim.balls[0].z)>sim.R*.62||Math.hypot(sim.balls[1].x,sim.balls[1].z)>sim.R*.62),safe:()=>!sim.balls.some(b=>b.out),status:()=>({now:`Round ${sim.round}. You ${sim.wins[0]}, Grudge ${sim.wins[1]}.`})};

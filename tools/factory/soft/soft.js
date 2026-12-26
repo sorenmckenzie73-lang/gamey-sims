@@ -16,7 +16,7 @@ export class SoftRenderer{
   p.h=p.h.map((h,j)=>{const q=F.out[j];return Math.max(.02,h*.6+.4*((q.b-q.a)/Math.max(.5,q.t))/F.out.reduce((s,q)=>s+(q.b-q.a)/Math.max(.5,q.t),0));});this.last=Math.max(...F.out.map(q=>q.t));p.t=F.t;this.pace();}
  show(px){const cx=this.cx,W=this.W,H=this.Hh,cw=this.domElement.width,ch=this.domElement.height;cx.imageSmoothingEnabled=true;cx.imageSmoothingQuality='low';if(this.clr)cx.clearRect(px[0]/W*cw,px[1]/H*ch,px[2]/W*cw,px[3]/H*ch);cx.drawImage(this.off,px[0],px[1],px[2],px[3],px[0]/W*cw,px[1]/H*ch,px[2]/W*cw,px[3]/H*ch);}
  // spare time goes on sharpness: it aims for about 30 pictures a second and spends the rest on dots
- pace(){if(this.vp||window.kitSlow)return;this.ms.push(this.last);if(this.ms.length>=16){const a=this.ms.sort((x,y)=>x-y)[8];this.ms=[];const was=this.q;if(a>34&&this.q>.3)this.q=Math.max(.3,this.q*Math.max(.6,30/a));else if(a<22&&this.q<2.2)this.q=Math.min(2.2,this.q*1.3);if(was!==this.q)this.res();}}
+ pace(){if(this.vp||window.kitSlow)return;this.ms.push(this.last);if(this.ms.length>=16){const a=this.ms.sort((x,y)=>x-y)[8];this.ms=[];const was=this.q;const fl=a>58?.17:.3;if(a>34&&this.q>fl)this.q=Math.max(fl,this.q*Math.max(.6,30/a));else if(a<22&&this.q<2.2)this.q=Math.min(2.2,this.q*1.3);if(was!==this.q)this.res();}}
  getContext(){return{getExtension(){return null},getParameter(){return''}};}
  setPixelRatio(r){this.ratio=Math.min(1,r);}getPixelRatio(){return this.ratio;}
  setSize(w,h){this.w=w;this.h=h;const c=this.domElement;const W=Math.max(1,Math.floor(w*this.ratio)),H=Math.max(1,Math.floor(h*this.ratio));if(c.width!==W||c.height!==H){c.width=W;c.height=H;}this.res();}

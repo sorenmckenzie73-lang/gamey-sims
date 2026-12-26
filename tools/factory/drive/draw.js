@@ -1,4 +1,5 @@
 // Draws Near Miss. The world is rebuilt around your car every frame by walking the road's bends and hills, so nothing ever drifts far from zero.
+import{anyRenderer,soft}from'../soft/any.js';
 import {View,THREE,C} from '../src/view.js';import {toon,part} from '../src/models.js';import {boil,wobble,paperSky,LOW} from '../src/ink.js';import index from '../src/models-index.json';
 import {TRAF,CAR,PLACE,EDGE,LW,lane,bend,hill,GOAL} from './sim.js';
 export {THREE,LOW};const col=c=>new THREE.Color(c),WH=col('#fff'),D3=new THREE.Object3D(),TMP=new THREE.Color(),{sin,cos,abs,min,max,floor,PI}=Math;
@@ -10,7 +11,7 @@ class Inst{constructor(s,g,m,n,o,ink){this.m=new THREE.InstancedMesh(g,m,n);this
   end(){this.m.count=this.n;if(this.o)this.o.count=this.near;this.m.instanceMatrix.needsUpdate=true;if(this.m.instanceColor)this.m.instanceColor.needsUpdate=true;this.n=this.near=0;}}
 const N=96,ST=4.2,BACK=7;// road slices: how many, how long, how many behind you
 export class Draw{
-  constructor(canvas,bin,low){this.low=low;const r=this.r=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true,powerPreference:'high-performance',preserveDrawingBuffer:true});const s=this.s=new THREE.Scene();s.fog=new THREE.Fog(0xffffff,90,340);this.cam=new THREE.PerspectiveCamera(60,1,.25,700);
+  constructor(canvas,bin,low){this.low=low;const r=this.r=anyRenderer({canvas,antialias:true,alpha:true,powerPreference:'high-performance',preserveDrawingBuffer:true});const s=this.s=new THREE.Scene();s.fog=new THREE.Fog(0xffffff,90,340);this.cam=new THREE.PerspectiveCamera(60,1,.25,700);
     const K=this.K=Object.create(View.prototype);Object.assign(K,{index,bin,geo:{},s,mat:toon(0xffffff,{vertexColors:true,side:2},true),ink:wobble(new THREE.MeshBasicMaterial({color:C.ink,side:1}),.004)});
     this.hemi=new THREE.HemisphereLight(0xffffff,0x9a86d8,1.9);s.add(this.hemi);const d=this.sun=new THREE.DirectionalLight(0xfff0d0,2.1);d.position.set(-12,22,-6);s.add(d);this.paper=paperSky();this.sky=new THREE.Group();this.sky.add(this.paper);s.add(this.sky);this.paper.scale.setScalar(3);
     this.px=new Float32Array(N+1);this.py=new Float32Array(N+1);this.pz=new Float32Array(N+1);this.ph=new Float32Array(N+1);

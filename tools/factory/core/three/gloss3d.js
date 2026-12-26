@@ -5,7 +5,7 @@ const{PI,sin,min,max}=Math;
 export class Stage{
  constructor(canvas,low,o={}){this.low=low;const FL=window.GSCFG?.flat,may=!FL||FL.some(g=>g[0]===location.pathname.split('/').pop());let r;if(!window.gsSoft&&!(may&&window.GS3D&&!GS3D.ok()))try{r=new T.WebGLRenderer({canvas,antialias:true,powerPreference:'high-performance',preserveDrawingBuffer:true});}catch(e){if(!may)throw e;}
   // no graphics chip: the processor draws it instead. plainer, but it plays
-  if(!r){r=new SoftRenderer({canvas});this.soft=low=this.low=true;r.studio=1;}this.r=r;
+  if(!r){r=new SoftRenderer({canvas});this.soft=low=this.low=true;r.studio=r.rich=1;}this.r=r;
   // built-in graphics (most laptops and phones) get the lighter shine: same look, about a third of the work
   try{const g=r.getContext(),e=g.getExtension('WEBGL_debug_renderer_info'),n=e?String(g.getParameter(e.UNMASKED_RENDERER_WEBGL)):'';if(/Intel|UHD|Iris|HD Graphics|Mali|Adreno|PowerVR|Radeon\(TM\) Graphics|Vega \d|SwiftShader|llvmpipe/i.test(n))low=this.low=true;}catch{}this.ez=0;this.ms=[];this.fr=0;window.stage3=this;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFShadowMap;r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=o.exposure??.95;const s=this.s=new T.Scene();this.cam=new T.PerspectiveCamera(33,1,.1,300);if(!this.soft){const pm=new T.PMREMGenerator(r);s.environment=pm.fromScene(new RoomEnvironment(),.03).texture;pm.dispose();}s.environmentIntensity=o.env??.38;this.m={};this.mx=[];this.t=0;
   // richer colour than plain ACES gives, done in the shader so recordings have it too

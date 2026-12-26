@@ -1,5 +1,5 @@
 // The hand-made look, shared by everything that is drawn: pencil hatching in the shade, uneven paint, and ink lines that are "redrawn" 7 times a second.
-import * as THREE from 'three';
+import * as THREE from 'three';import*as soft from'../factory/soft/looks.js';
 export const T={value:0},LOW={value:0};let calm=false;try{calm=matchMedia('(prefers-reduced-motion: reduce)').matches}catch{}
 export const boil=t=>{T.value=calm?0:Math.floor(t*7)%64;};
 const NOISE=`float hs(vec3 p){p=fract(p*.3183+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
@@ -28,4 +28,6 @@ export function paperSky(){const u={uT:T,a:{value:new THREE.Color()},b:{value:ne
  void main(){vec3 v=normalize(d);float up=clamp(v.y*1.5+.12,0.,1.);float an=atan(v.x,v.z);float st=ns(vec3(an*7.+v.y*9.,v.y*46.-an*10.,2.))*.65+ns(vec3(an*20.+v.y*20.,v.y*120.-an*26.,5.))*.35;
  float k=smoothstep(.5,.62,st)*smoothstep(.03,.4,up)*.55;vec3 c=mix(a,b,k*(1.-dark));c*=.955+.09*hs(vec3(floor(gl_FragCoord.xy*.5),1.));gl_FragColor=vec4(c,1.);
  #include <colorspace_fragment>
- }`}));m.renderOrder=-10;m.frustumCulled=false;m.u=u;return m;}
+ }`}));m.renderOrder=-10;m.frustumCulled=false;m.u=u;m.material.userData.soft=paperPaint(u);return m;}
+// the same paper, painted once instead of worked out for every dot
+function paperPaint(u){let k='',t=null;return()=>{const q=[u.a.value,u.b.value].map(c=>c.getHexString()).join()+u.dark.value.toFixed(1);if(q!==k){k=q;t?.dispose();t=soft.paint(1024,512,(x,w,h)=>{const A='#'+u.a.value.getHexString(),B='#'+u.b.value.getHexString();x.fillStyle=A;x.fillRect(0,0,w,h);let s=9;const r=()=>(s=s*16807%2147483647)/2147483647;x.strokeStyle=B;x.lineCap='round';x.globalAlpha=.16*(1-u.dark.value);for(let i=0;i<520;i++){const X=r()*w,Y=r()*h*.5,l=30+r()*90;x.lineWidth=2+r()*5;for(const o of[-w,0,w]){x.beginPath();x.moveTo(X+o,Y);x.quadraticCurveTo(X+o+l/2,Y-6-r()*4,X+o+l,Y-l*.2);x.stroke();}}});t.wrapS=THREE.RepeatWrapping;}return{map:t,color:0xffffff};};}

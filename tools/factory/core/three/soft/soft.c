@@ -12,7 +12,7 @@ int W=0,H=0,vx=0,vy=0,vw=0,vh=0;       // picture size, and the part of it being
 float VP[16],SVP[16],cam[3];float fogc[3],fogn=0,fogf=0,fogd=0;int fogk=0,hasS=0;int by0=0,by1=100000; // the strip of the picture this one looks after
 float amb[3],hsky[3],hgr[3],sunc[3],sund[3],envi=0,expo=1;int npl=0;float pl[16*8];
 // the material
-float mc[3],me[3],mrough=.4,mmetal=0,mcoat=0,mop=1;int mkind=0,mside=0,mtone=1,mblend=0,mzw=1,mzt=1,mrec=1,mcol=0,mfog=1,malpha=0;float mcut=0;u8*tex=0;int tw=0,th=0,trep=0;float tm[6]={1,0,0,0,1,0};
+float mc[3],me[3],mrough=.4,mmetal=0,mcoat=0,mop=1;int mkind=0,mside=0,mtone=1,mblend=0,mzw=1,mzt=1,mrec=1,mcol=0,mfog=1,malpha=0;float mcut=0,mhatch=0;u8*tex=0;int tw=0,th=0,trep=0;float tm[6]={1,0,0,0,1,0};
 float M[16];static u8 lut[4097];
 EX(p_col) u32*p_col(){return col;} EX(p_VP) float*p_VP(){return VP;} EX(p_SVP) float*p_SVP(){return SVP;} EX(p_M) float*p_M(){return M;} EX(p_pl) float*p_pl(){return pl;} EX(p_tm) float*p_tm(){return tm;}
 static float pw(float x,float y){ // fast pow, good to about 1%
@@ -26,8 +26,9 @@ EX(lights) void lights(float ar,float ag,float ab,float sr,float sg,float sb,flo
 EX(eye) void eye(float x,float y,float z){cam[0]=x;cam[1]=y;cam[2]=z;}
 EX(fog) void fog(int k,float r,float g,float b,float n,float f,float d){fogk=k;fogc[0]=r;fogc[1]=g;fogc[2]=b;fogn=n;fogf=f;fogd=d;}
 EX(mat) void mat(int kind,float r,float g,float b,float er,float eg,float eb,float ro,float me_,float co,float op,int side,int tone,int blend,int zw,int zt,int rec,int fg){mkind=kind;mc[0]=r;mc[1]=g;mc[2]=b;me[0]=er;me[1]=eg;me[2]=eb;mrough=ro;mmetal=me_;mcoat=co;mop=op;mside=side;mtone=tone;mblend=blend;mzw=zw;mzt=zt;mrec=rec;mfog=fg;}
+EX(hatch) void hatch(float h){mhatch=h;}
 EX(texture) void texture(u8*t,int w,int h,int rep,int alpha,float cut){tex=t;tw=w;th=h;trep=rep;malpha=alpha;mcut=cut;}
-static void tone(const float*c,float*o){float r=c[0],g=c[1],b=c[2];if(mtone){float l=r*.2126f+g*.7152f+b*.0722f;r=mx(0,l+(r-l)*1.22f);g=mx(0,l+(g-l)*1.22f);b=mx(0,l+(b-l)*1.22f);float e=expo/.6f;r*=e;g*=e;b*=e;
+static void tone(const float*c,float*o){float r=c[0],g=c[1],b=c[2];if(mtone){float l=r*.2126f+g*.7152f+b*.0722f;if(mtone==2){r=mx(0,l+(r-l)*1.22f);g=mx(0,l+(g-l)*1.22f);b=mx(0,l+(b-l)*1.22f);}float e=expo/.6f;r*=e;g*=e;b*=e;
  float R=.59719f*r+.35458f*g+.04823f*b,G=.07600f*r+.90834f*g+.01566f*b,B=.02840f*r+.13383f*g+.83777f*b;
 #define RR(v) ((v*(v+.0245786f)-.000090537f)/(v*(.983729f*v+.4329510f)+.238081f))
  R=RR(R);G=RR(G);B=RR(B);r=1.60475f*R-.53108f*G-.07367f*B;g=-.10208f*R+1.10813f*G-.00605f*B;b=-.00327f*R-.07276f*G+1.07602f*B;}
@@ -52,8 +53,8 @@ static void shade(V*v,const float*p,const float*n,const float*c,const float*ic,c
    if(mcoat>0){float cs=studio(rx,ry,rz,.12f)*envi*(.04f+.96f*fr*.85f)*mcoat;for(int i=0;i<3;i++)A[i]+=cs;}}
   float nl=nx*sund[0]+ny*sund[1]+nz*sund[2];
 #define SPEC(lx,ly,lz,NL,out,kk) {float hx=lx+vX,hy=ly+vY,hz=lz+vZ,hl=1/sq(mx(hx*hx+hy*hy+hz*hz,1e-6f));float nh=cl((nx*hx+ny*hy+nz*hz)*hl);float al2=mx(mrough*mrough,.02f);al2*=al2;float d=nh*nh*(al2-1)+1;float D=al2/(3.14159f*d*d)*.25f;D=mn(D,14);for(int q=0;q<3;q++)out[q]+=kk[q]*NL*D*sp[q];if(mcoat>0){float a3=.0016f;float d3=nh*nh*(a3-1)+1;float D3=mn(a3/(3.14159f*d3*d3)*.25f,40)*.04f*mcoat;for(int q=0;q<3;q++)out[q]+=kk[q]*NL*D3;}}
-  if(nl>0){for(int i=0;i<3;i++){float al=(i==0?ar:i==1?ag:ab);S[i]=al*dm*sunc[i]*nl*ir;}if(mkind==1)SPEC(sund[0],sund[1],sund[2],nl,S,sunc)}
-  for(int k=0;k<npl;k++){float*q=pl+k*8;float lx=q[0]-px,ly=q[1]-py,lz=q[2]-pz,d2=lx*lx+ly*ly+lz*lz,R=q[6];if(R>0&&d2>R*R)continue;float d=sq(d2),id=1/mx(d,1e-5f);lx*=id;ly*=id;lz*=id;float n2=nx*lx+ny*ly+nz*lz;if(n2<=0)continue;float at=1/mx(pw(d,q[7]),.01f);if(R>0){float t=d/R;t=t*t*t*t;t=cl(1-t);at*=t*t;}float K[3]={q[3]*at,q[4]*at,q[5]*at};for(int i=0;i<3;i++)A[i]+=(i==0?ar:i==1?ag:ab)*dm*K[i]*n2*ir;if(mkind==1)SPEC(lx,ly,lz,n2,A,K)}
+  v->al=nl;if(mkind==3){for(int i=0;i<3;i++)S[i]=(i==0?ar:i==1?ag:ab)*sunc[i]*ir;}else if(nl>0){for(int i=0;i<3;i++){float al=(i==0?ar:i==1?ag:ab);S[i]=al*dm*sunc[i]*nl*ir;}if(mkind==1)SPEC(sund[0],sund[1],sund[2],nl,S,sunc)}
+  for(int k=0;k<npl;k++){float*q=pl+k*8;float lx=q[0]-px,ly=q[1]-py,lz=q[2]-pz,d2=lx*lx+ly*ly+lz*lz,R=q[6];if(R>0&&d2>R*R)continue;float d=sq(d2),id=1/mx(d,1e-5f);lx*=id;ly*=id;lz*=id;float n2=nx*lx+ny*ly+nz*lz;if(mkind==3)n2=n2<-.33f?.5f:n2<.33f?.77f:1;if(n2<=0)continue;float at=1/mx(pw(d,q[7]),.01f);if(R>0){float t=d/R;t=t*t*t*t;t=cl(1-t);at*=t*t;}float K[3]={q[3]*at,q[4]*at,q[5]*at};for(int i=0;i<3;i++)A[i]+=(i==0?ar:i==1?ag:ab)*dm*K[i]*n2*ir;if(mkind==1)SPEC(lx,ly,lz,n2,A,K)}
   for(int i=0;i<3;i++)A[i]+=me[i];
   if(hasS&&mrec){v->su=(SVP[0]*px+SVP[4]*py+SVP[8]*pz+SVP[12])*.5f+.5f;v->sv=(SVP[1]*px+SVP[5]*py+SVP[9]*pz+SVP[13])*.5f+.5f;v->sd=(SVP[2]*(px+nx*.04f)+SVP[6]*(py+ny*.04f)+SVP[10]*(pz+nz*.04f)+SVP[14])*.5f+.5f;v->su*=SMN;v->sv*=SMN;}
   else{for(int i=0;i<3;i++){A[i]+=S[i];S[i]=0;}}}
@@ -68,16 +69,17 @@ static void rast(const V*p,const V*q,const V*r){ // corners already on the scree
  int tx=tex!=0,sh=hasS&&mrec&&mkind&&!(p->a[0]==p->b[0]&&q->a[0]==q->b[0]&&r->a[0]==r->b[0]&&p->a[1]==p->b[1]&&q->a[1]==q->b[1]&&r->a[1]==r->b[1]&&p->a[2]==p->b[2]&&q->a[2]==q->b[2]&&r->a[2]==r->b[2]);
  float dx[NF],dy[NF],b0[NF];
 #define G(i) {float d1=Q[i]-P[i],d2=R[i]-P[i];dx[i]=(d1*by-d2*ay)*ia;dy[i]=(d2*ax-d1*bx)*ia;b0[i]=P[i]-dx[i]*p->x-dy[i]*p->y;}
- for(int i=2;i<7;i++)G(i)if(sh)for(int i=7;i<13;i++)G(i)if(tx){G(13)G(14)}
+ for(int i=2;i<7;i++)G(i)if(sh){for(int i=7;i<13;i++)G(i)G(15)}if(tx){G(13)G(14)}
  for(int y=Y0;y<=Y1;y++){float cy=y+.5f,l=1e9f,rr=-1e9f;
 #define E(a,b) {float u0=a->y,u1=b->y;if((u0<=cy)!=(u1<=cy)){float x=a->x+(cy-u0)*(b->x-a->x)/(u1-u0);if(x<l)l=x;if(x>rr)rr=x;}}
   E(p,q)E(q,r)E(r,p)int xa=(int)__builtin_ceilf(mx(l,CX0)-.5f),xb=(int)__builtin_ceilf(mn(rr,CX1+1)-.5f)-1;if(xa<CX0)xa=CX0;if(xb>CX1)xb=CX1;if(xa>xb)continue;
   float cx=xa+.5f;
 #define AT(i) (b0[i]+dx[i]*cx+dy[i]*cy)
   u32*o=col+y*W;float*zz=zb+y*W;float z=AT(2),dz=dx[2];
-  v128_t A=wasm_f32x4_make(AT(4),AT(5),AT(6),0),dA=wasm_f32x4_make(dx[4],dx[5],dx[6],0),B=A,dB=dA,Sx=A,dS=A;if(sh){B=wasm_f32x4_make(AT(7),AT(8),AT(9),0);dB=wasm_f32x4_make(dx[7],dx[8],dx[9],0);Sx=wasm_f32x4_make(AT(10)-.5f,AT(11)-.5f,AT(12)-.0011f,0);dS=wasm_f32x4_make(dx[10],dx[11],dx[12],0);}
+  v128_t A=wasm_f32x4_make(AT(4),AT(5),AT(6),0),dA=wasm_f32x4_make(dx[4],dx[5],dx[6],0),B=A,dB=dA,Sx=A,dS=A;if(sh){B=wasm_f32x4_make(AT(7),AT(8),AT(9),0);dB=wasm_f32x4_make(dx[7],dx[8],dx[9],0);Sx=wasm_f32x4_make(AT(10)-.5f,AT(11)-.5f,AT(12)-.0011f,AT(15));dS=wasm_f32x4_make(dx[10],dx[11],dx[12],dx[15]);}
+  int toon=mkind==3;float hq=0,hw=1;if(toon&&sh){hw=dx[10]*.19f+dx[11]*.13f;if(hw<0)hw=-hw;float h2=dy[10]*.19f+dy[11]*.13f;if(h2<0)h2=-h2;hw+=h2;hq=mhatch&&hw<.42f?mhatch*(1-hw/.42f):0;}
 #define PUT(C) {v128_t q=wasm_i32x4_trunc_sat_f32x4(C);q=wasm_i16x8_narrow_i32x4(q,q);q=wasm_u8x16_narrow_i16x8(q,q);o[x]=0xff000000u|(u32)wasm_i32x4_extract_lane(q,0);}
-#define SUN(C) if(sh){float sd=wasm_f32x4_extract_lane(Sx,2);v128_t fl=wasm_f32x4_floor(Sx),I=wasm_i32x4_trunc_sat_f32x4(fl);int si=wasm_i32x4_extract_lane(I,0),sj=wasm_i32x4_extract_lane(I,1);float k=1;if((u32)si<SMN-1&&(u32)sj<SMN-1&&sd<=1){const float*s=sm+sj*SMN+si;int a=s[0]>=sd,b=s[1]>=sd,c=s[SMN]>=sd,d=s[SMN+1]>=sd,m=a+b+c+d;if(m==0)k=0;else if(m<4){v128_t fr=wasm_f32x4_sub(Sx,fl);float fx=wasm_f32x4_extract_lane(fr,0),fy=wasm_f32x4_extract_lane(fr,1);k=(a+(b-a)*fx)*(1-fy)+(c+(d-c)*fx)*fy;}}C=wasm_f32x4_add(C,wasm_f32x4_mul(wasm_f32x4_sub(B,C),wasm_f32x4_splat(k)));}
+#define SUN(C) if(sh){float sd=wasm_f32x4_extract_lane(Sx,2);v128_t fl=wasm_f32x4_floor(Sx),I=wasm_i32x4_trunc_sat_f32x4(fl);int si=wasm_i32x4_extract_lane(I,0),sj=wasm_i32x4_extract_lane(I,1);float k=1;if((u32)si<SMN-1&&(u32)sj<SMN-1&&sd<=1){const float*s=sm+sj*SMN+si;int a=s[0]>=sd,b=s[1]>=sd,c=s[SMN]>=sd,d=s[SMN+1]>=sd,m=a+b+c+d;if(m==0)k=0;else if(m<4){v128_t fr=wasm_f32x4_sub(Sx,fl);float fx=wasm_f32x4_extract_lane(fr,0),fy=wasm_f32x4_extract_lane(fr,1);k=(a+(b-a)*fx)*(1-fy)+(c+(d-c)*fx)*fy;}}if(toon){float n=wasm_f32x4_extract_lane(Sx,3);k*=n<-.33f?.42f:n<.33f?.74f:1;}C=wasm_f32x4_add(C,wasm_f32x4_mul(wasm_f32x4_sub(B,C),wasm_f32x4_splat(k)));if(hq>0&&k<.6f){float x_=wasm_f32x4_extract_lane(Sx,0),y_=wasm_f32x4_extract_lane(Sx,1);float q=x_*.19f+y_*.13f;float id=flr(q),br=y_*.07f-x_*.05f+id*.618f;br-=flr(br);float ln=q-id-.5f;if(ln<0)ln=-ln;float h=ln<.10f+.13f*br&&br>.16f?hq*(k<.5f?1:(.6f-k)*10):0;if(h>0)C=wasm_f32x4_mul(C,wasm_f32x4_make(1-h*.42f,1-h*.47f,1-h*.34f,1));}}
 #define NEXT z+=dz;A=wasm_f32x4_add(A,dA);if(sh){B=wasm_f32x4_add(B,dB);Sx=wasm_f32x4_add(Sx,dS);}
   if(!tx&&!mblend){for(int x=xa;x<=xb;x++){if(z<=zz[x]||!mzt){v128_t C=A;SUN(C)PUT(C)if(mzw)zz[x]=z;}NEXT}continue;}
   float iw=0,U=0,Vv=0,diw=0,dU=0,dV=0;if(tx){iw=AT(3);U=AT(13);Vv=AT(14);diw=dx[3];dU=dx[13];dV=dx[14];}

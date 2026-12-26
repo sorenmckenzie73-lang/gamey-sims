@@ -8,7 +8,7 @@ if(page!=='stats'){let f=(new URLSearchParams(location.search).get('from')||'').
 addEventListener('click',e=>{if(e.target.closest?.('a[href*="arcade-pass"]'))GSHit('buy',page==='index'?'home':page);});
 // --- start the free game ---
 const startBtn=$('#start');
-if(startBtn){const stage=$('#stage');let loaded;const load=()=>loaded??=import('./ring-out.js?v=c449d2f5').catch(e=>{loaded=null;throw e;});
+if(startBtn){const stage=$('#stage');let loaded;const load=()=>loaded??=import('./ring-out.js?v=0da10455').catch(e=>{loaded=null;throw e;});
 const last=JSON.parse(store.get('gs-pick')||'null');if(last)for(const[n,v]of Object.entries(last)){const i=document.querySelector(`input[name="${n}"][value="${v}"]`);if(i)i.checked=true;}
 {const as=new URLSearchParams(location.search).get('as'),i=as&&['zip','tonk','pogo'].includes(as)&&$(`input[name=hero][value=${as}]`);if(i)i.checked=true;}
 ['pointerenter','focus','touchstart'].forEach(e=>startBtn.addEventListener(e,()=>load().catch(()=>{}),{once:true,passive:true}));
@@ -30,10 +30,10 @@ roch();
 // --- a browser with 3D switched off: say so before anybody plays or pays, and put the games that work first ---
 (async()=>{let ok=true;try{const c=document.createElement('canvas'),g=c.getContext('webgl2');ok=!!g;g?.getExtension('WEBGL_lose_context')?.loseContext();}catch{ok=false;}if(ok||!['index','games','game-pass'].includes(page))return;
  if(!window.GS3D)await new Promise(r=>{const e=document.createElement('script');e.src='js/pass.js?v=18f4278d';e.onload=e.onerror=r;document.head.append(e);});if(!window.GS3D)return;
- const F=(CFG.flat||[]),n=F.length,d=document.createElement('section');d.className='sec no3';d.innerHTML='<div class="in"></div>';d.firstChild.innerHTML=GS3D.html(page==='game-pass'?{title:'Before you pay: 3D is switched off in this browser',text:`${n} of the games will play here, and they’ll look a bit softer. The rest need it on, so turn it on and try one first.`}:{text:`${n} of the games will play here anyway. They’ll look sharper, and you’ll get the rest, once it’s on.`,all:page==='games'});GS3D.wire(d);
+ const F=(CFG.flat||[]),n=F.length+1,d=document.createElement('section');d.className='sec no3';d.innerHTML='<div class="in"></div>';d.firstChild.innerHTML=GS3D.html(page==='game-pass'?{title:'Before you pay: 3D is switched off in this browser',text:`${n} of the games will play here, and they’ll look a bit softer. The rest need it on, so turn it on and try one first.`}:{text:`${n} of the games will play here anyway. They’ll look sharper, and you’ll get the rest, once it’s on.`,all:page==='games'});GS3D.wire(d);
  $('#main').prepend(d);document.documentElement.classList.add('flat');
- const mark=()=>$$('.card').forEach(e=>{if(!e.dataset.f3){e.dataset.f3=1;const f=e.getAttribute('href');if(!F.some(g=>g[0]===f)){e.querySelector('i')?.remove();e.insertAdjacentHTML('beforeend','<i>Needs 3D</i>');}}});mark();if(cards)new MutationObserver(mark).observe(cards,{childList:true});
- startBtn?.addEventListener('click',e=>{e.stopImmediatePropagation();d.scrollIntoView();},true);})();
+ const mark=()=>$$('.card').forEach(e=>{if(!e.dataset.f3){e.dataset.f3=1;const f=e.getAttribute('href');if(f!=='./#play'&&!F.some(g=>g[0]===f)){e.querySelector('i')?.remove();e.insertAdjacentHTML('beforeend','<i>Needs 3D</i>');}}});mark();if(cards)new MutationObserver(mark).observe(cards,{childList:true});
+})();
 badge();if(find)loadRest().then(shelf);
 // --- live labs: each card runs the physics it sells ---
 const TAU=Math.PI*2,col=(h,l=62)=>`hsl(${h} 95% ${l}%)`;

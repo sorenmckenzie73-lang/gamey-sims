@@ -1,4 +1,5 @@
 // Draws the gauntlet. Every blob and every trap is made in code in the site's pencil-and-ink look; the sweets are Kenney CC0 models.
+import{anyRenderer,soft}from'../soft/any.js';
 import {View,THREE,C} from '../src/view.js';import {toon,part} from '../src/models.js';import {boil,wobble,paperSky,LOW} from '../src/ink.js';import index from '../src/models-index.json';
 import {ROUNDS,fx,wx,hamA,HL,HY,HR,rollZ,press,PH,R} from './sim.js';
 export {THREE,LOW};
@@ -23,7 +24,7 @@ export function blobMesh(i,r=R){const[,c,top]=BLOBS[i],root=new THREE.Group(),sq
   if(top===5)T.add(part(geo('cap',()=>new THREE.SphereGeometry(1,24,10,0,Math.PI*2,0,Math.PI/2)),toon(0x4f7bff),{p:[0,-.14,0],s:[.62,.42,.62]}),part(cyl(),toon(0x4f7bff),{p:[0,-.12,.55],s:[.42,.06,.32]}));
   return{root,sq,face,eyes,mo,oh,i,yaw:0,blink:Math.random()*4};}
 export class Draw{
-  constructor(canvas,bin,low){this.low=low;const r=this.r=new THREE.WebGLRenderer({canvas,antialias:true,powerPreference:'high-performance',preserveDrawingBuffer:true});r.shadowMap.enabled=true;r.shadowMap.type=THREE.PCFShadowMap;
+  constructor(canvas,bin,low){this.low=low;const r=this.r=anyRenderer({canvas,antialias:true,powerPreference:'high-performance',preserveDrawingBuffer:true});r.shadowMap.enabled=true;r.shadowMap.type=THREE.PCFShadowMap;
     const s=this.s=new THREE.Scene();s.fog=new THREE.Fog(0xffffff,38,125);this.cam=new THREE.PerspectiveCamera(55,1,.1,300);const K=this.K=Object.create(View.prototype);Object.assign(K,{index,bin,geo:{},s,mat:toon(0xffffff,{vertexColors:true,side:THREE.DoubleSide},false),ink:wobble(new THREE.MeshBasicMaterial({color:C.ink,side:THREE.BackSide}))});
     this.hemi=new THREE.HemisphereLight(0xffffff,0x9a86d8,1.75);s.add(this.hemi);const d=this.sun=new THREE.DirectionalLight(0xfff0d0,2.2);d.castShadow=true;d.shadow.mapSize.set(low?1024:2048,low?1024:2048);Object.assign(d.shadow.camera,{left:-16,right:16,top:22,bottom:-16,near:1,far:60});d.shadow.normalBias=.07;d.shadow.bias=-.001;s.add(d,d.target);
     this.paper=paperSky();s.add(this.paper);this.blobs=BLOBS.map((_,i)=>{const b=blobMesh(i);s.add(b.root);b.root.visible=false;return b;});

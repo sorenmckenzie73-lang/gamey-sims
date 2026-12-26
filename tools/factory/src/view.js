@@ -1,11 +1,12 @@
 // Draws the tower. Used by the game and by the video maker.
+import{anyRenderer,soft}from'../soft/any.js';
 import {THREE,marble,stickman,toon,C} from './models.js';
 import {World,BR,gravityAt} from './phys.js';
 import {CFG} from './course.js';import {boil,wobble,paint,paperSky} from './ink.js';
 const lerp=(a,b,t)=>a+(b-a)*t,cl=(v,a,b)=>v<a?a:v>b?b:v,col=h=>new THREE.Color(h);
 const ZIPSKY=[[0,0x6fcbff,0xffffff],[13,0x8fd6ff,0xffffff],[18,0xffdcc4,0xfff3e2],[23,0xffb27a,0xffe3bf],[42,0xf58aa8,0xffd0c4],[62,0x5d5bc4,0xe08bb0],[80,0x1c1450,0x4a2f94],[100,0x0b0826,0x1f1450]];
 export class View{
-  constructor(canvas,index,bin,low){this.w=new World(index,bin);this.low=low;const r=this.r=new THREE.WebGLRenderer({canvas,antialias:true,powerPreference:'high-performance',preserveDrawingBuffer:true});r.shadowMap.enabled=true;r.shadowMap.type=THREE.PCFShadowMap;
+  constructor(canvas,index,bin,low){this.w=new World(index,bin);this.low=low;const r=this.r=anyRenderer({canvas,antialias:true,powerPreference:'high-performance',preserveDrawingBuffer:true});r.shadowMap.enabled=true;r.shadowMap.type=THREE.PCFShadowMap;
     this.s=new THREE.Scene();this.s.fog=new THREE.Fog(0xffffff,34,120);this.cam=new THREE.PerspectiveCamera(55,1,.1,400);this.index=index;this.bin=bin;this.geo={};this.T=0;
     this.hemi=new THREE.HemisphereLight(0xffffff,0x8f7bd0,1.7);this.s.add(this.hemi);const d=this.sun=new THREE.DirectionalLight(0xfff0d0,2.3);d.castShadow=true;d.shadow.mapSize.set(low?1024:2048,low?1024:2048);Object.assign(d.shadow.camera,{left:-15,right:15,top:17,bottom:-17,near:1,far:60});d.shadow.normalBias=.09;d.shadow.bias=-.0014;this.s.add(d,d.target);
     this.mat=toon(0xffffff,{vertexColors:true,side:THREE.DoubleSide},false);this.ink=wobble(new THREE.MeshBasicMaterial({color:C.ink,side:THREE.BackSide}));if(CFG.dark){this.s.fog.near=7;this.s.fog.far=30;this.glow=new THREE.PointLight(0xffe9a8,26,20,1.5);this.s.add(this.glow);}this.build();}

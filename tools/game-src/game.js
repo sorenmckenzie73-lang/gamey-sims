@@ -1,3 +1,4 @@
+import{anyRenderer}from'../factory/soft/any.js';
 import{THREE,marble,lights,toon,part,C}from'./models.js';import {boil} from './ink.js';
 import{Sim,HEROES,RADII,PEGS}from'./sim.js';
 import{Sound}from'./audio.js';
@@ -44,7 +45,7 @@ export function start({mount,hero,level,onExit}){
   <div class="ro-stick" hidden><i></i></div><div class="ro-btns" hidden><button data-k="brace">Brace</button><button data-k="power">${POWER[hero]}</button><button data-k="dash">Dash</button></div>
   <div class="ro-hint"></div><div class="ro-end" hidden></div>`;
   const q=s=>ui.querySelector(s),cv=q('canvas');let touch=matchMedia('(pointer: coarse)').matches;
-  let ren;try{ren=new THREE.WebGLRenderer({canvas:cv,antialias:true,powerPreference:'high-performance'});}catch(e){ui.innerHTML='<div class="ro-end"><h2>This browser can’t show 3D</h2><p>Turn on hardware acceleration in your browser’s settings, or try another browser.</p><button class="btn go" data-a="exit">Back to the site</button></div>';ui.querySelector('button').onclick=()=>{ui.remove();onExit();};return{exit(){ui.remove()}};}
+  let ren;try{ren=anyRenderer({canvas:cv,antialias:true,powerPreference:'high-performance'});}catch(e){ui.innerHTML='<div class="ro-end"><h2>This browser can’t show 3D</h2><p>Turn on hardware acceleration in your browser’s settings, or try another browser.</p><button class="btn go" data-a="exit">Back to the site</button></div>';ui.querySelector('button').onclick=()=>{ui.remove();onExit();};return{exit(){ui.remove()}};}
   ren.shadowMap.enabled=true;ren.shadowMap.type=THREE.PCFShadowMap;
   const scene=new THREE.Scene();scene.background=new THREE.Color(0x1b0f3f);scene.fog=new THREE.Fog(0x1b0f3f,30,75);lights(scene);
   const cam=new THREE.PerspectiveCamera(40,1,.1,140),A=arena(scene);

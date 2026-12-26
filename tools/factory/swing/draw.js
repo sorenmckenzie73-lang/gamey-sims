@@ -1,4 +1,5 @@
 // Draws Swing Thing. The crowd is instanced (two draw calls per kind), so 150 pieces of food cost about as much as three.
+import{anyRenderer,soft}from'../soft/any.js';
 import {View,THREE,C} from '../src/view.js';import {toon,part,marble} from '../src/models.js';import {boil,wobble,paperSky,LOW} from '../src/ink.js';import index from '../src/models-index.json';
 import {FOOD,BOSS,ARENA,AR,HR,balls} from './sim.js';
 export {THREE,LOW};const col=c=>new THREE.Color(c),V=new THREE.Vector3(),shade=(c,k)=>'#'+col(c).lerp(col(k<0?'#1a0f38':'#ffffff'),Math.abs(k)).getHexString();
@@ -24,7 +25,7 @@ class Inst{constructor(s,g,m,n,o,ink){this.m=new THREE.InstancedMesh(g,m,n);this
   end(){this.m.count=this.n;if(this.o)this.o.count=this.n;this.m.instanceMatrix.needsUpdate=true;if(this.m.instanceColor)this.m.instanceColor.needsUpdate=true;this.n=0;}}
 const D3=new THREE.Object3D(),WH=col('#fff'),HOT=col(2.6),FRZ=new THREE.Color(.55,.95,1.7),BRN=new THREE.Color(1.7,.8,.45),TMP=new THREE.Color();HOT.setRGB(2.6,2.4,2.2);
 export class Draw{
-  constructor(canvas,bin,low){this.low=low;const r=this.r=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true,powerPreference:'high-performance',preserveDrawingBuffer:true});const s=this.s=new THREE.Scene();s.fog=new THREE.Fog(0xffffff,48,120);this.cam=new THREE.PerspectiveCamera(46,1,.5,260);
+  constructor(canvas,bin,low){this.low=low;const r=this.r=anyRenderer({canvas,antialias:true,alpha:true,powerPreference:'high-performance',preserveDrawingBuffer:true});const s=this.s=new THREE.Scene();s.fog=new THREE.Fog(0xffffff,48,120);this.cam=new THREE.PerspectiveCamera(46,1,.5,260);
     const K=this.K=Object.create(View.prototype);Object.assign(K,{index,bin,geo:{},s,mat:toon(0xffffff,{vertexColors:true,side:THREE.DoubleSide},false),ink:wobble(new THREE.MeshBasicMaterial({color:C.ink,side:THREE.BackSide}))});this.own=toon(0xffffff,{vertexColors:true,side:THREE.DoubleSide},true);
     this.hemi=new THREE.HemisphereLight(0xffffff,0x9a86d8,1.8);s.add(this.hemi);const d=this.sun=new THREE.DirectionalLight(0xfff0d0,2.1);d.position.set(-9,20,8);s.add(d);this.paper=paperSky();s.add(this.paper);
     this.food=FOOD.map(q=>{if(q.n==='crate'){const g=K.g('crate');return new Inst(s,g.g,this.own,8,g.o,K.ink);}const c=critter(K,q.n,UP[q.n],q.n==='bomb'?{ey:.42}:q.n==='donut'?{ey:.72,es:.8}:q.n==='cheese-cut'?{ey:.5,es:.7}:{});const I=new Inst(s,c.g,this.own,150,c.o,K.ink);I.h=c.h;return I;});

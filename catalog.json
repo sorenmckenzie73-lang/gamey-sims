@@ -14,6 +14,24 @@
  },
  "games": [
   {
+   "slug": "find-the-button",
+   "title": "Nobody Can Find the Button",
+   "tagline": "You built a machine on the seafront. It works. Nobody can work it, and you can’t tell them how. Watch five people press the wrong thing, change the front of it, and watch five more.",
+   "category": "Brain games",
+   "tags": [
+    "UX",
+    "design",
+    "puzzle",
+    "people",
+    "funny"
+   ],
+   "file": "find-the-button.html",
+   "thumb": "covers/find-the-button.jpg",
+   "free": "First minute free",
+   "date": "2026-12-26",
+   "short": "It works. They just can’t work it."
+  },
+  {
    "slug": "did-what-i-said",
    "title": "The Robot Did What I Said",
    "tagline": "Lay out the cards and press Go. Tin does exactly that, in that order. Forget to say “open the fridge” and he’ll take the door off. It’s how programming works, with more milk on the floor.",
@@ -985,6 +1003,7 @@
  },
  "note": "Factory games come from g/*.json and get their page, card and place on the home page by themselves. \"games\" here lists only the hand-made ones. \"front\" orders the first cards.",
  "front": [
+  "find-the-button",
   "did-what-i-said",
   "teach-the-dog",
   "whos-at-the-door",
@@ -1064,7 +1083,8 @@
   "know-it-all": "gloss",
   "whos-at-the-door": "gloss",
   "teach-the-dog": "gloss",
-  "did-what-i-said": "gloss"
+  "did-what-i-said": "gloss",
+  "find-the-button": "gloss"
  },
  "shelves": [
   {
@@ -1089,6 +1109,7 @@
    "name": "Puzzles",
    "line": "Simple rules, and a new one every day.",
    "games": [
+    "find-the-button",
     "did-what-i-said",
     "teach-the-dog",
     "paint-spill",
@@ -1166,8 +1187,9 @@
   {
    "id": "learn",
    "name": "Learn something",
-   "line": "Programming, scams, chatbots, space, Spanish, money, light. All true.",
+   "line": "Programming, design, scams, chatbots, space, Spanish, money. All true.",
    "games": [
+    "find-the-button",
     "did-what-i-said",
     "teach-the-dog",
     "whos-at-the-door",
@@ -1213,6 +1235,7 @@
   }
  ],
  "star": [
+  "find-the-button",
   "did-what-i-said",
   "teach-the-dog",
   "whos-at-the-door",

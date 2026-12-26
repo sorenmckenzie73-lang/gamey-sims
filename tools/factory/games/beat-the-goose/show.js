@@ -34,7 +34,7 @@ export function begin(S){const r=R(S,1);for(const p of S.P){p.on=0;p.ans=null;p.
 export function pickDoor(S,i){if(S.ph!=='pick')return;S.kind=S.doors[i];S.door=i;go(S,'said');}
 const gauss=r=>sqrt(-2*log(max(1e-6,r())))*cos(2*PI*r());
 function plan(S){const q=S.cur,r=R(S,3);for(const p of S.P){if(p.id==='you')continue;const w={...(WHO[p.sp||p.id]||WHO.goose),...(p.skill!==undefined?{k:p.skill,h:p.skill}:{})},s=min(.95,max(.08,(isK(q.kind)?w.k:w.h)+(S.def.up||0)-(q.lv-1)*.06)),a=r(),b=r(),c=r();
-  p.on=0;p.at=q.sec*min(.96,max(.12,.82-.62*w.f+.3*(b-.5)));const f=S.def.ep?.[S.r]?.answers?.[p.id];
+  p.on=0;p.at=q.sec*min(.96,max(.12,.82-.62*w.f+.3*(b-.5)));let f=S.def.ep?.[S.r]?.answers?.[p.id];if(typeof f==='string'){const W0=q.opts?.map((_,i)=>i).filter(i=>i!==q.a)||[],i=q.opts?.findIndex(o=>o.t===f);f=f==='right'?q.a:f==='wrong'?q.m==='num'?snap(q,q.a+(q.hi-q.lo)*(a<.5?-.2:.2)):W0[floor(a*W0.length)]:i>=0?i:undefined;}
   if(q.m==='num')p.v=f!==undefined?f:snap(q,q.a+gauss(r)*(q.hi-q.lo)*(.3-.24*s));else{const right=a<s+(1-s)/q.opts.length*.4,W=q.opts.map((_,i)=>i).filter(i=>i!==q.a);p.v=f!==undefined?f:right?q.a:W[floor(c*W.length)];}
   p.talk=null;if(p.id==='goose'&&q.m==='pick'&&q.opts[0].t&&(S.def.blf||p.blf)){const u=r()<(S.def.blf||p.blf),O=q.opts.map((_,i)=>i).filter(i=>i!==p.v);p.talk={fib:u&&O.length?1:0,v:u&&O.length?O[floor(r()*O.length)]:p.v,at:q.sec*.16};}}}
 export function deal(S){const e=S.def.ep?.[S.r];S.cur=e?e.cur||ask(e.kind,e.seed??S.seed+S.r*17,e.lv||(S.def.ramp?min(3,1+floor(S.r/6)):S.def.lv)||1,{used:S.used}):ask(S.kind,S.seed*101+S.r*17+(S.o.k||0),S.def.ramp?min(3,1+floor(S.r/6)):S.def.lv,{...S.o,used:S.used});if(S.cur.id)S.used.push(S.cur.id);if(e?.sec)S.cur.sec=e.sec;plan(S);go(S,'read');}

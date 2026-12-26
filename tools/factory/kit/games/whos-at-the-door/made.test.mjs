@@ -1,0 +1,4 @@
+import{make,day,NB,CON}from'./made.js';let b=0;const no=(c,m)=>{if(!c){b++;if(b<9)console.log('BAD',m);}},cnt={};for(let ch=0;ch<7;ch++)for(let s=1;s<4000;s++){const c=make(s,ch);no(c.say.length<76&&c.tell&&c.ph&&c.ring&&!/undefined|\{[nx]\}/.test(JSON.stringify(c)),s+' '+JSON.stringify(c));if(c.t){for(const f of c.fl)cnt[f]=(cnt[f]||0)+1;}else no(c.b===c.bw&&(!c.van||c.van===c.bw)&&!c.back,'real one looks wrong '+s);if(c.t&&c.fl.includes('badge'))no(c.b!==c.bw,'badge fine '+s);if(c.t&&c.fl.includes('van'))no(c.van&&c.van!==c.bw,'van fine');}
+for(let i=0;i<50;i++){const d=day(i+1,3,5);no(d.some(c=>c.t)&&d.some(c=>!c.t),'all the same');}
+for(const n of NB)for(const[k,j]of[['who',0],['story',1],['ask',2]])n[k].forEach(([t,r],i)=>no(n.a?(i===n.a[j])===(r===''):r,n.n+' '+t));no(CON.flat().length===NB.length,'con');
+console.log(cnt,make(5,6),b?'FAILED '+b:'ok');

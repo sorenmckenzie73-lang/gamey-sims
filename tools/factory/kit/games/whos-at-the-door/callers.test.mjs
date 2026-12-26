@@ -1,0 +1,2 @@
+import{L,FRIDGE}from'./callers.js';let bad=0;const no=(c,m)=>{if(!c){bad++;console.log('BAD',m);}};const need=['say','who','why','want','ring','in','out','ph','tell'];for(const c of L){for(const k of need)no(c[k],c.id+' '+k);no(FRIDGE[c.k],c.id+' fridge');no(c.say.length<76,c.id+' long '+c.say.length);if(!c.t&&c.b)no(c.b===c.bw,c.id+' real one with a bad badge');for(const k of need)if(/['"—–]/.test(c[k]))no(0,c.id+' quote in '+k);}
+console.log(L.length,'callers',L.filter(c=>c.t).length,'tricksters',bad?'FAILED '+bad:'ok');

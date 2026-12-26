@@ -65,3 +65,6 @@ Share pictures: `covers.py`. Test: `t30.sh`.
 
 ## Full games only
 Every game must be a whole game that leaves the player satisfied: a goal that takes many sittings (30 or more levels, nights or fights), new things to learn as it goes on, something to collect or earn, a real ending, and something to do after the ending. A helping game keeps its play behind the real thing it helps with, so playing never replaces doing.
+
+## Blog
+Finished posts waiting for their day are in `tools/blog-queue/DATE-name/out`. `.github/workflows/blog.yml` runs `tools/publish_due.py` every morning (Jamaica time), which adds the due ones with `tools/add_to_site.py` and rebuilds. To cancel a post, delete its folder; to move it, rename the date (and the date in its two files). To take a live post down: `python3 -I tools/add_to_site.py . --remove SLUG`, then build. Posts are made with the owner's blog-writer plugin.

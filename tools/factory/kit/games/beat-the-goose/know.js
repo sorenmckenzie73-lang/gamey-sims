@@ -75,7 +75,7 @@ export const KNOW=[
 {p:'guess',lv:2,n:1,q:'How many days does Venus take to spin round once?',r:243,lo:1,hi:500,st:1,y:'243 of our days. You’d have a very long lie-in.',s:NV},
 {p:'guess',lv:2,n:1,q:'How deep is the deepest lake, in metres?',r:1642,lo:100,hi:4000,st:1,y:'Lake Baikal goes down 1,642 metres. That’s about five Eiffel Towers.',s:'guinnessworldrecords.com, Deepest lake'},
 {p:'guess',lv:1,n:1,q:'How far can an owl turn its head, in degrees?',r:270,lo:90,hi:360,st:5,y:'About 270. All the way round would be 360.',s:MA},
-{p:'guess',lv:1,n:1,q:'How many teeth has a grown-up got, with wisdom teeth?',r:32,lo:10,hi:60,st:1,y:'32, if they all come through. Eight of them are for biting, right at the front.',s:'nhs.uk, teeth facts'},
+{p:'guess',lv:1,n:1,q:'How many teeth has a grown-up got, with wisdom teeth?',r:32,lo:10,hi:60,st:1,y:'32, if they all come through. Eight of them are for biting, right at the front.',s:'healthline.com, How many teeth do adults have'},
 {p:'guess',lv:2,n:1,q:'How many kilometres long is the Nile?',r:6650,lo:1000,hi:12000,st:50,y:'About 6,650. That’s further than London to New York.',s:CIA},
 {p:'guess',lv:2,n:1,q:'How many days does the Moon take to go round us?',r:27,lo:1,hi:60,st:1,y:'A bit over 27. That’s very nearly where months come from.',s:MS},
 {p:'guess',lv:3,n:1,q:'What year did they start teaching at Oxford, or near enough?',r:1096,lo:800,hi:1900,st:1,y:'By 1096, anyway. Nobody wrote down the first day.',s:OX},

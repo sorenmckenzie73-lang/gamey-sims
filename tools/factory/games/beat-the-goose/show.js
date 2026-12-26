@@ -28,16 +28,17 @@ const go=(S,ph)=>{S.ph=ph;S.t=0;S.ev.push({k:ph});};
 const me=S=>S.def.solo?null:S.P[0],R=(S,k)=>rng(S.seed*7919+S.r*131+k);
 export const last=S=>S.r===S.n;// the golden egg, after the ordinary rounds
 export function begin(S){const r=R(S,1);for(const p of S.P){p.on=0;p.ans=null;p.at=0;p.pts=0;p.ok=null;p.cut=null;p.st=0;p.say=null;}S.cur=null;const E=S.def.ep;if(E){const q=E[S.r];S.kind=q.kind;go(S,'said');return;}
+ if(S.def.tv&&!last(S)){S.kind=S.def.tv[S.r].kind;S.doors=null;S.door=undefined;S.picker=-1;go(S,'said');return;}
  if(last(S)){const L=S.def.kinds.filter(k=>k!==S.kind&&k!=='guess');S.kind=L[floor(r()*L.length)];S.doors=null;const top=max(...S.P.map(p=>p.score));for(const p of S.P)if(p.id!=='you')p.st=p.score===top&&S.P.filter(q=>q.score===top).length===1?floor(p.score/20)*10:p.score;go(S,'stake');return;}
  const L=S.def.kinds.filter((k,i,a)=>k!==S.kind&&a.indexOf(k)===i),a=L[floor(r()*L.length)],M=L.filter(k=>k!==a&&isK(k)!==isK(a)),N=M.length?M:L.filter(k=>k!==a);S.doors=[a,N[floor(r()*N.length)]];
  const lo=min(...S.P.map(p=>p.score)),B=S.P.map((p,i)=>i).filter(i=>S.P[i].score===lo);S.picker=S.r===0?0:B.includes(S.picker)&&B.length>1?B.find(i=>i!==S.picker):B[0];go(S,'pick');}
 export function pickDoor(S,i){if(S.ph!=='pick')return;S.kind=S.doors[i];S.door=i;go(S,'said');}
 const gauss=r=>sqrt(-2*log(max(1e-6,r())))*cos(2*PI*r());
 function plan(S){const q=S.cur,r=R(S,3);for(const p of S.P){if(p.id==='you')continue;const w={...(WHO[p.sp||p.id]||WHO.goose),...(p.skill!==undefined?{k:p.skill,h:p.skill}:{})},s=min(.95,max(.08,(isK(q.kind)?w.k:w.h)+(S.def.up||0)-(q.lv-1)*.06)),a=r(),b=r(),c=r();
-  p.on=0;p.at=q.sec*min(.96,max(.12,.82-.62*w.f+.3*(b-.5)));let f=S.def.ep?.[S.r]?.answers?.[p.id];if(typeof f==='string'){const W0=q.opts?.map((_,i)=>i).filter(i=>i!==q.a)||[],i=q.opts?.findIndex(o=>o.t===f);f=f==='right'?q.a:f==='wrong'?q.m==='num'?snap(q,q.a+(q.hi-q.lo)*(a<.5?-.2:.2)):W0[floor(a*W0.length)]:i>=0?i:undefined;}
+  p.on=0;p.at=q.sec*min(.96,max(.12,.82-.62*w.f+.3*(b-.5)));let f=(S.def.ep||S.def.tv)?.[S.r]?.answers?.[p.id];if(typeof f==='string'){const W0=q.opts?.map((_,i)=>i).filter(i=>i!==q.a)||[],i=q.opts?.findIndex(o=>o.t===f);f=f==='right'?q.a:f==='wrong'?q.m==='num'?snap(q,q.a+(q.hi-q.lo)*(a<.5?-.2:.2)):W0[floor(a*W0.length)]:i>=0?i:undefined;}
   if(q.m==='num')p.v=f!==undefined?f:snap(q,q.a+gauss(r)*(q.hi-q.lo)*(.3-.24*s));else{const right=a<s+(1-s)/q.opts.length*.4,W=q.opts.map((_,i)=>i).filter(i=>i!==q.a);p.v=f!==undefined?f:right?q.a:W[floor(c*W.length)];}
   p.talk=null;if(p.id==='goose'&&q.m==='pick'&&q.opts[0].t&&(S.def.blf||p.blf)){const u=r()<(S.def.blf||p.blf),O=q.opts.map((_,i)=>i).filter(i=>i!==p.v);p.talk={fib:u&&O.length?1:0,v:u&&O.length?O[floor(r()*O.length)]:p.v,at:q.sec*.16};}}}
-export function deal(S){const e=S.def.ep?.[S.r];S.cur=e?e.cur||ask(e.kind,e.seed??S.seed+S.r*17,e.lv||(S.def.ramp?min(3,1+floor(S.r/6)):S.def.lv)||1,{used:S.used}):ask(S.kind,S.seed*101+S.r*17+(S.o.k||0),S.def.ramp?min(3,1+floor(S.r/6)):S.def.lv,{...S.o,used:S.used});if(S.cur.id)S.used.push(S.cur.id);if(e?.sec)S.cur.sec=e.sec;plan(S);go(S,'read');}
+export function deal(S){const e=(S.def.ep||S.def.tv)?.[S.r];S.cur=e?e.cur||ask(e.kind,e.seed??S.seed+S.r*17,e.lv||(S.def.ramp?min(3,1+floor(S.r/6)):S.def.lv)||1,{used:S.used}):ask(S.kind,S.seed*101+S.r*17+(S.o.k||0),S.def.ramp?min(3,1+floor(S.r/6)):S.def.lv,{...S.o,used:S.used});if(S.cur.id)S.used.push(S.cur.id);if(e?.sec)S.cur.sec=e.sec;plan(S);go(S,'read');}
 const L0=(S,k,x)=>S.D[k]??x;
 export function answer(S,v){const p=me(S);if(!p||S.ph!=='ask'||p.on)return;if(S.cur.m==='pick'&&(!(v>=0&&v<S.cur.opts.length)||p.cut?.includes(v)))return;p.v=S.cur.m==='num'?snap(S.cur,v):v;p.on=1;p.ans=p.v;p.at=S.t;S.ev.push({k:'in',p:0});}
 export function twice(S){const p=me(S);if(!p||!['pick','said'].includes(S.ph)||last(S))return;if(p.x2){p.x2=0;p.dbl=1;}else if(p.dbl){p.x2=1;p.dbl=0;}S.ev.push({k:'x2'});}

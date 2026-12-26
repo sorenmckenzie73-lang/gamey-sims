@@ -4,8 +4,14 @@ on:
     - cron: '7 12 * * *'   # 7:07 every morning in Jamaica
     - cron: '37 14 * * *'  # a second try at 9:37, in case the first was skipped
   workflow_dispatch:
+    inputs:
+      rebuild:
+        description: Ask GitHub to rebuild the site even if nothing is due
+        type: boolean
+        default: false
 permissions:
   contents: write
+  pages: write
 concurrency: blog
 jobs:
   publish:
@@ -17,11 +23,16 @@ jobs:
           node-version: 22
       - run: python3 -I tools/publish_due.py
       - name: Save and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REBUILD: ${{ inputs.rebuild }}
         run: |
-          if [ -z "$(git status --porcelain)" ]; then echo "Nothing due today"; exit 0; fi
+          ask() { gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"; }  # a change made by a workflow doesn't rebuild the site by itself
+          if [ -z "$(git status --porcelain)" ]; then echo "Nothing due today"; [ "$REBUILD" = true ] && ask; exit 0; fi
           git config user.name "Gamey Sims blog"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git commit -m "Publish the blog post that was due today"
           git pull --rebase
           git push
+          ask

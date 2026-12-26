@@ -1383,5 +1383,11 @@
   "camp-rules",
   "mind-your-step",
   "slippery-business"
+ ],
+ "testers": [
+  {
+   "h": "1836bc9438ee2d9cda6b7c69a2296c0509cc5dbc69ba142d9a3b392c8ed9354d",
+   "until": "2027-01-10T05:00:00Z"
+  }
  ]
 }

@@ -54,7 +54,15 @@ const ArcadeLicense = (() => {
     store[hit] = { k: key.trim(), e: mask((j.purchase || {}).email), c: Date.now() }; save(); return '';
   }
   // Returns true if this game is unlocked (pass or own purchase). Re-verifies daily, with three days' grace offline.
+  // people trying the games out for us: a link with a code in it (test.html) opens everything until a date. catalog.json "testers" holds the codes' fingerprints, never the codes
+  let trying = false;
+  async function tester() {
+    trying = false; let k = ''; try { k = localStorage.getItem('gs-try') || ''; } catch {} const T = (window.GSCFG || {}).testers || []; if (!k || !T.length) return false;
+    try { const h = [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(k)))].map(b => b.toString(16).padStart(2, '0')).join(''); trying = T.some(t => t.h === h && Date.now() < Date.parse(t.until)); } catch {}
+    return trying;
+  }
   async function check() {
+    if (await tester()) return true;
     if (API) return checkAccount();
     load(); let ok = false;
     for (const pid of pids()) {
@@ -69,6 +77,6 @@ const ArcadeLicense = (() => {
   }
   function holder() { if (API) { const a = acct(); return has(a) ? { email: mask(a.email), pass: a.owns.includes(PASS_PID) } : null; } for (const pid of pids()) if (store[pid]) return { email: store[pid].e, pass: pid === PASS_PID }; return null; }
   function configure(c) { cfg = Object.assign(cfg, c); load(); }
-  return { configure, activate, check, holder, judge, mask, API, acct, setAcct, call, keep, has, PASS_PID, PASS_URL, MAXDEV };
+  return { tester: () => trying, trying: tester, configure, activate, check, holder, judge, mask, API, acct, setAcct, call, keep, has, PASS_PID, PASS_URL, MAXDEV };
 })();
 export default ArcadeLicense;

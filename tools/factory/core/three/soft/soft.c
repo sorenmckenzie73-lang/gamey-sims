@@ -26,6 +26,8 @@ EX(lights) void lights(float ar,float ag,float ab,float sr,float sg,float sb,flo
 EX(eye) void eye(float x,float y,float z){cam[0]=x;cam[1]=y;cam[2]=z;}
 EX(fog) void fog(int k,float r,float g,float b,float n,float f,float d){fogk=k;fogc[0]=r;fogc[1]=g;fogc[2]=b;fogn=n;fogf=f;fogd=d;}
 EX(mat) void mat(int kind,float r,float g,float b,float er,float eg,float eb,float ro,float me_,float co,float op,int side,int tone,int blend,int zw,int zt,int rec,int fg){mkind=kind;mc[0]=r;mc[1]=g;mc[2]=b;me[0]=er;me[1]=eg;me[2]=eb;mrough=ro;mmetal=me_;mcoat=co;mop=op;mside=side;mtone=tone;mblend=blend;mzw=zw;mzt=zt;mrec=rec;mfog=fg;}
+int mpass=0; // 1: only how far away things are. 2: the colours, for whatever won
+EX(pass) void pass(int p){mpass=p;}
 EX(hatch) void hatch(float h){mhatch=h;}
 EX(texture) void texture(u8*t,int w,int h,int rep,int alpha,float cut){tex=t;tw=w;th=h;trep=rep;malpha=alpha;mcut=cut;}
 static void tone(const float*c,float*o){float r=c[0],g=c[1],b=c[2];if(mtone){float l=r*.2126f+g*.7152f+b*.0722f;if(mtone==2){r=mx(0,l+(r-l)*1.22f);g=mx(0,l+(g-l)*1.22f);b=mx(0,l+(b-l)*1.22f);}float e=expo/.6f;r*=e;g*=e;b*=e;
@@ -40,6 +42,7 @@ typedef struct{float x,y,z,w,a[3],b[3],su,sv,sd,u,v,al;}V;
 static void shade(V*v,const float*p,const float*n,const float*c,const float*ic,const float*uv,const float*nm,float nsg){
  float px=M[0]*p[0]+M[4]*p[1]+M[8]*p[2]+M[12],py=M[1]*p[0]+M[5]*p[1]+M[9]*p[2]+M[13],pz=M[2]*p[0]+M[6]*p[1]+M[10]*p[2]+M[14];
  v->x=VP[0]*px+VP[4]*py+VP[8]*pz+VP[12];v->y=VP[1]*px+VP[5]*py+VP[9]*pz+VP[13];v->z=VP[2]*px+VP[6]*py+VP[10]*pz+VP[14];v->w=VP[3]*px+VP[7]*py+VP[11]*pz+VP[15];
+ if(mpass==1)return;
  float ar=mc[0],ag=mc[1],ab=mc[2];if(c){ar*=c[0];ag*=c[1];ab*=c[2];}if(ic){ar*=ic[0];ag*=ic[1];ab*=ic[2];}
  v->al=mop;if(uv&&tex){v->u=tm[0]*uv[0]+tm[1]*uv[1]+tm[2];v->v=tm[3]*uv[0]+tm[4]*uv[1]+tm[5];}
  float A[3]={0,0,0},S[3]={0,0,0};float ex=cam[0]-px,ey=cam[1]-py,ez=cam[2]-pz,ed=sq(ex*ex+ey*ey+ez*ez);
@@ -66,6 +69,9 @@ static void rast(const V*p,const V*q,const V*r){ // corners already on the scree
  float y0=mn(p->y,mn(q->y,r->y)),y1=mx(p->y,mx(q->y,r->y)),x0=mn(p->x,mn(q->x,r->x)),x1=mx(p->x,mx(q->x,r->x));
  int Y0=(int)mx(vy,__builtin_ceilf(y0-.5f)),Y1=(int)mn(vy+vh-1,flr(y1-.5f));if(Y0<0)Y0=0;if(Y1>=H)Y1=H-1;if(Y0<by0)Y0=by0;if(Y1>=by1)Y1=by1-1;int CX0=vx<0?0:vx,CX1=(vx+vw>W?W:vx+vw)-1;if(x1<CX0||x0>CX1||Y0>Y1)return;
  float ia=1/ar;const float*P=(const float*)p,*Q=(const float*)q,*R=(const float*)r;
+ if(mpass==1){float d1=q->z-p->z,d2=r->z-p->z,dx=(d1*by-d2*ay)*ia,dy=(d2*ax-d1*bx)*ia,z0=p->z-dx*p->x-dy*p->y;for(int y=Y0;y<=Y1;y++){float cy=y+.5f,l=1e9f,rr=-1e9f;
+#define E1(a,b) {float u0=a->y,u1=b->y;if((u0<=cy)!=(u1<=cy)){float x=a->x+(cy-u0)*(b->x-a->x)/(u1-u0);if(x<l)l=x;if(x>rr)rr=x;}}
+  E1(p,q)E1(q,r)E1(r,p)int xa=(int)__builtin_ceilf(mx(l,CX0)-.5f),xb=(int)__builtin_ceilf(mn(rr,CX1+1)-.5f)-1;if(xa<CX0)xa=CX0;if(xb>CX1)xb=CX1;if(xa>xb)continue;float cx=xa+.5f,z=z0+dx*cx+dy*cy;float*zz=zb+y*W;for(int x=xa;x<=xb;x++){if(z<zz[x])zz[x]=z;z+=dx;}}return;}
  int tx=tex!=0,sh=hasS&&mrec&&mkind&&!(p->a[0]==p->b[0]&&q->a[0]==q->b[0]&&r->a[0]==r->b[0]&&p->a[1]==p->b[1]&&q->a[1]==q->b[1]&&r->a[1]==r->b[1]&&p->a[2]==p->b[2]&&q->a[2]==q->b[2]&&r->a[2]==r->b[2]);
  float dx[NF],dy[NF],b0[NF];
 #define G(i) {float d1=Q[i]-P[i],d2=R[i]-P[i];dx[i]=(d1*by-d2*ay)*ia;dy[i]=(d2*ax-d1*bx)*ia;b0[i]=P[i]-dx[i]*p->x-dy[i]*p->y;}
@@ -118,6 +124,11 @@ EX(draw) void draw(const float*p,const float*n,const float*c,const float*uv,cons
    float X0=x->x/x->w,X1=y->x/y->w,X2=z->x/z->w,Y0=x->y/x->w,Y1=y->y/y->w,Y2=z->y/z->w;float a0=(mn(X0,mn(X1,X2))*.5f+.5f)*vw-.5f,a1=(mx(X0,mx(X1,X2))*.5f+.5f)*vw-.5f;if(__builtin_ceilf(a0)>flr(a1))continue;a0=(mn(Y0,mn(Y1,Y2))*.5f+.5f)*vh-.5f;a1=(mx(Y0,mx(Y1,Y2))*.5f+.5f)*vh-.5f;if(__builtin_ceilf(a0)>flr(a1))continue;{float lo=vy+vh-1-a1,hi=vy+vh-1-a0;if(hi<by0-1||lo>by1)continue;}}
   // light and mist are worked out at corners, so a very big side needs more corners: cut its longest edge until it's small enough for how near it is
   if(mkind||fogk&&mfog){R0 r[3];for(int j=0;j<3;j++){u32 q=w[j];r[j].p[0]=p[q*3];r[j].p[1]=p[q*3+1];r[j].p[2]=p[q*3+2];}if(cut(r)>=0){for(int j=0;j<3;j++){u32 q=w[j];for(int k2=0;k2<3;k2++){r[j].n[k2]=n?n[q*3+k2]:up[k2];r[j].c[k2]=c?c[q*3+k2]:1;}r[j].u[0]=uv?uv[q*2]:0;r[j].u[1]=uv?uv[q*2+1]:0;}split(r,ic,uv!=0,nm,sg,9);continue;}}
+  // a flat side of a flat-looking thing: one light sum does for all three corners
+  if((mkind==3||mkind==2||mkind==0)&&n&&dn[w[0]]!=stamp&&dn[w[1]]!=stamp&&dn[w[2]]!=stamp){const float*a=n+w[0]*3,*b=n+w[1]*3,*d=n+w[2]*3;int eq=a[0]==b[0]&&a[1]==b[1]&&a[2]==b[2]&&a[0]==d[0]&&a[1]==d[1]&&a[2]==d[2];if(eq&&c){const float*A1=c+w[0]*3,*B1=c+w[1]*3,*D1=c+w[2]*3;eq=A1[0]==B1[0]&&A1[1]==B1[1]&&A1[2]==B1[2]&&A1[0]==D1[0]&&A1[1]==D1[1]&&A1[2]==D1[2];}
+   if(eq){V v[3];v[0]=*t[0];shade(v,p+w[0]*3,a,c?c+w[0]*3:0,ic,uv?uv+w[0]*2:0,nm,sg);for(int j=1;j<3;j++){V*o=v+j;*o=v[0];o->x=t[j]->x;o->y=t[j]->y;o->z=t[j]->z;o->w=t[j]->w;const float*q=p+w[j]*3;if(uv&&tex){const float*U=uv+w[j]*2;o->u=tm[0]*U[0]+tm[1]*U[1]+tm[2];o->v=tm[3]*U[0]+tm[4]*U[1]+tm[5];}
+     if(hasS&&mrec&&mkind){float dx=q[0]-p[w[0]*3],dy=q[1]-p[w[0]*3+1],dz=q[2]-p[w[0]*3+2],X=M[0]*dx+M[4]*dy+M[8]*dz,Y=M[1]*dx+M[5]*dy+M[9]*dz,Z=M[2]*dx+M[6]*dy+M[10]*dz;o->su+=(SVP[0]*X+SVP[4]*Y+SVP[8]*Z)*.5f*SMN;o->sv+=(SVP[1]*X+SVP[5]*Y+SVP[9]*Z)*.5f*SMN;o->sd+=(SVP[2]*X+SVP[6]*Y+SVP[10]*Z)*.5f;}}
+    tri(v,v+1,v+2);continue;}}
   for(int j=0;j<3;j++){u32 q=w[j];if(dn[q]!=stamp){dn[q]=stamp;shade(vb+q,p+q*3,n?n+q*3:up,c?c+q*3:0,ic,uv?uv+q*2:0,nm,sg);}}
   tri(x,y,z);}
  mside=ms;}

@@ -14,6 +14,24 @@
  },
  "games": [
   {
+   "slug": "harbour-at-midnight",
+   "title": "Harbour at Midnight",
+   "tagline": "It’s quiet. You’ve got one hut open and a lamp on. Then the whole fishing fleet comes home at once. A game about queues, fuses and thunder, and about how the cloud keeps the lights on.",
+   "category": "Brain games",
+   "tags": [
+    "cloud",
+    "strategy",
+    "management",
+    "queues",
+    "night"
+   ],
+   "file": "harbour-at-midnight.html",
+   "thumb": "covers/harbour-at-midnight.jpg",
+   "free": "First minute free",
+   "date": "2026-12-26",
+   "short": "It was fine yesterday."
+  },
+  {
    "slug": "find-the-button",
    "title": "Nobody Can Find the Button",
    "tagline": "You built a machine on the seafront. It works. Nobody can work it, and you can’t tell them how. Watch five people press the wrong thing, change the front of it, and watch five more.",
@@ -1003,6 +1021,7 @@
  },
  "note": "Factory games come from g/*.json and get their page, card and place on the home page by themselves. \"games\" here lists only the hand-made ones. \"front\" orders the first cards.",
  "front": [
+  "harbour-at-midnight",
   "find-the-button",
   "did-what-i-said",
   "teach-the-dog",
@@ -1084,7 +1103,8 @@
   "whos-at-the-door": "gloss",
   "teach-the-dog": "gloss",
   "did-what-i-said": "gloss",
-  "find-the-button": "gloss"
+  "find-the-button": "gloss",
+  "harbour-at-midnight": "gloss"
  },
  "shelves": [
   {
@@ -1178,6 +1198,7 @@
    "name": "Boards and battles",
    "line": "Think first, then do it.",
    "games": [
+    "harbour-at-midnight",
     "bone-to-pick",
     "pocket-money",
     "ballista-bastion",
@@ -1187,8 +1208,9 @@
   {
    "id": "learn",
    "name": "Learn something",
-   "line": "Programming, design, scams, chatbots, space, Spanish, money. All true.",
+   "line": "Programming, design, the cloud, scams, chatbots, space, Spanish, money. All true.",
    "games": [
+    "harbour-at-midnight",
     "find-the-button",
     "did-what-i-said",
     "teach-the-dog",
@@ -1235,6 +1257,7 @@
   }
  ],
  "star": [
+  "harbour-at-midnight",
   "find-the-button",
   "did-what-i-said",
   "teach-the-dog",
@@ -1247,5 +1270,23 @@
   "tiny-town",
   "who-lit-the-lamp",
   "near-miss"
+ ],
+ "flat": [
+  "tiny-town",
+  "ballista-bastion",
+  "sky-courier",
+  "marble-run",
+  "gravity-slingshot",
+  "dino-valley",
+  "deep-reef",
+  "knot-again",
+  "light-work",
+  "turntable",
+  "paint-spill",
+  "island-hopper",
+  "branch-line",
+  "camp-rules",
+  "mind-your-step",
+  "slippery-business"
  ]
 }

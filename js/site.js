@@ -27,6 +27,13 @@ const redo=async()=>{shown=24;await loadRest();shelf();};if(find){find.addEventL
 function badge(){let s={};try{s=JSON.parse(store.get('cbp-arcade-lic-v1')||'{}')||{};}catch{}try{const a=CFG.api&&JSON.parse(store.get('gs-acct')||'null');if(CFG.api){s={};for(const p of a?.owns||[])s[p]=1;}}catch{}const pass=s['QWjiHzyuknJlSXA7fL9JjQ=='];for(const e of $$('.card')){if(e.querySelector('i'))continue;const k=e.dataset.slug,spot=store.get(`gs-${k}-spot`),best=+store.get(`gs-${k}-best`)||0,st=+store.get(`gs-${k}-stars`)||0,n=(st&1)+(st>>1&1)+(st>>2&1),t=spot&&spot!=='null'?'Carry on':n?'★'.repeat(n)+'☆'.repeat(3-n):best>=1?`Best ${best.toFixed(0)} m`:pass||s[e.dataset.pid]?'Unlocked':'';if(t)e.insertAdjacentHTML('beforeend',`<i>${t}</i>`);}}
 function roch(){if(!$('#roch'))return;try{const d=JSON.parse(store.get('gs-ringout')||'{}').ch||[];[...$('#roch').children].forEach((e,i)=>e.classList.toggle('on',d.includes(i)));}catch{}}
 roch();
+// --- a browser with 3D switched off: say so before anybody plays or pays, and put the games that work first ---
+(async()=>{let ok=true;try{const c=document.createElement('canvas'),g=c.getContext('webgl2');ok=!!g;g?.getExtension('WEBGL_lose_context')?.loseContext();}catch{ok=false;}if(ok||!['index','games','game-pass'].includes(page))return;
+ if(!window.GS3D)await new Promise(r=>{const e=document.createElement('script');e.src='js/pass.js?v=704843d2';e.onload=e.onerror=r;document.head.append(e);});if(!window.GS3D)return;
+ const F=(CFG.flat||[]),n=F.length,d=document.createElement('section');d.className='sec no3';d.innerHTML='<div class="in"></div>';d.firstChild.innerHTML=GS3D.html(page==='game-pass'?{title:'Before you pay: 3D is switched off in this browser',text:`Only ${n} of the games will play here until it’s on. Turn it on first, and check that a game starts.`}:{text:`Most of the games here are in 3D. ${n} of them play without it, and they’re underneath.`});GS3D.wire(d);
+ $('#main').prepend(d);document.documentElement.classList.add('flat');
+ const mark=()=>$$('.card').forEach(e=>{if(!e.dataset.f3){e.dataset.f3=1;const f=e.getAttribute('href');if(!F.some(g=>g[0]===f)){e.querySelector('i')?.remove();e.insertAdjacentHTML('beforeend','<i>Needs 3D</i>');}}});mark();if(cards)new MutationObserver(mark).observe(cards,{childList:true});
+ startBtn?.addEventListener('click',e=>{e.stopImmediatePropagation();d.scrollIntoView();},true);})();
 badge();if(find)loadRest().then(shelf);
 // --- live labs: each card runs the physics it sells ---
 const TAU=Math.PI*2,col=(h,l=62)=>`hsl(${h} 95% ${l}%)`;

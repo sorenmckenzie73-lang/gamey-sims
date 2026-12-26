@@ -1,0 +1,4 @@
+import{sim,bot,won,night,step,act,boats}from'./sim.js';import{NT,par,rnd}from'./nights.js';let bad=0;const X=m=>{bad++;console.log('BAD',m);};
+NT.forEach((n,i)=>{const z=sim(n,null),r=[0,.25,.5,.8,1.1,1.5].map(x=>sim(n,bot,x)).map(s=>s.lost+(won(s)?'':'x')+'/'+s.coins);const p=par(n);console.log(i,n.name,boats(n).length+' boats','nothing:',z.lost,'lost','bot:',r.join(' '),'par',p);if(won(z))X(i+' wins by itself');if(p<0)X(i+' nobody can do it');});
+let ok=0,idle=0;for(let k=1;k<=120;k++){const o=rnd(k*17);if(par(o)>0)ok++;else console.log('hard',k,JSON.stringify(Object.keys(o)));if(won(sim(o,null)))idle++;}console.log('made up',ok+'/120 can be done,',idle,'win by themselves');
+const e=rnd(5,1),s=sim(e,bot,.8);console.log('till dawn: bot lasts',Math.round(s.t),'s, idle',Math.round(sim(e,null).t));console.log(NT.length,'nights, bad',bad);

@@ -14,6 +14,24 @@
  },
  "games": [
   {
+   "slug": "teach-the-dog",
+   "title": "Teach the Dog Wrong",
+   "tagline": "You can’t tell Biscuit what you want. You can only show him things, and say yes or no. He goes with the easiest idea that fits, which is how computers learn, and how they get it wrong.",
+   "category": "Brain games",
+   "tags": [
+    "machine learning",
+    "AI",
+    "logic",
+    "dogs",
+    "data science"
+   ],
+   "file": "teach-the-dog.html",
+   "thumb": "covers/teach-the-dog.jpg",
+   "free": "First minute free",
+   "date": "2026-12-26",
+   "short": "He’s very sure. He’s got it wrong."
+  },
+  {
    "slug": "whos-at-the-door",
    "title": "Who’s at the Door?",
    "tagline": "Gran’s asleep, and you’re minding the front door. Look, ask, and ring the number on the fridge. Every trickster’s a real phone scam wearing a hat, and every third day it’s your turn to be one.",
@@ -949,6 +967,7 @@
  },
  "note": "Factory games come from g/*.json and get their page, card and place on the home page by themselves. \"games\" here lists only the hand-made ones. \"front\" orders the first cards.",
  "front": [
+  "teach-the-dog",
   "whos-at-the-door",
   "know-it-all",
   "swing-thing",
@@ -1024,7 +1043,8 @@
   "what-did-it-say": "gloss",
   "the-numbers-fell-off": "gloss",
   "know-it-all": "gloss",
-  "whos-at-the-door": "gloss"
+  "whos-at-the-door": "gloss",
+  "teach-the-dog": "gloss"
  },
  "shelves": [
   {
@@ -1049,6 +1069,7 @@
    "name": "Puzzles",
    "line": "Simple rules, and a new one every day.",
    "games": [
+    "teach-the-dog",
     "paint-spill",
     "knot-again",
     "island-hopper",
@@ -1126,6 +1147,7 @@
    "name": "Learn something",
    "line": "Scams, chatbots, space, Spanish, typing, money, light. All true.",
    "games": [
+    "teach-the-dog",
     "whos-at-the-door",
     "know-it-all",
     "take-the-moon-away",
@@ -1169,6 +1191,7 @@
   }
  ],
  "star": [
+  "teach-the-dog",
   "whos-at-the-door",
   "know-it-all",
   "the-numbers-fell-off",

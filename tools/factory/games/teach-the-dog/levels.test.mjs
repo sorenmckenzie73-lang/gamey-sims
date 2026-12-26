@@ -1,0 +1,1 @@
+import{LV}from'./levels.js';import{lesson}from'./make.js';let bad=0;LV.forEach((o,i)=>{const t=Date.now(),l=lesson(o.seed*97,o);if(!l||Date.now()-t>250){bad++;console.log('BAD',i,o.name,Date.now()-t);}});console.log(LV.length,'lessons, bad',bad);

@@ -29,7 +29,7 @@ function roch(){if(!$('#roch'))return;try{const d=JSON.parse(store.get('gs-ringo
 roch();
 // --- a browser with 3D switched off: say so before anybody plays or pays, and put the games that work first ---
 (async()=>{let ok=true;try{const c=document.createElement('canvas'),g=c.getContext('webgl2');ok=!!g;g?.getExtension('WEBGL_lose_context')?.loseContext();}catch{ok=false;}if(ok||!['index','games','game-pass'].includes(page))return;
- if(!window.GS3D)await new Promise(r=>{const e=document.createElement('script');e.src='js/pass.js?v=f97ffea6';e.onload=e.onerror=r;document.head.append(e);});if(!window.GS3D)return;
+ if(!window.GS3D)await new Promise(r=>{const e=document.createElement('script');e.src='js/pass.js?v=f7217b22';e.onload=e.onerror=r;document.head.append(e);});if(!window.GS3D)return;
  const F=(CFG.flat||[]),n=F.length+1,d=document.createElement('section');d.className='sec no3';d.innerHTML='<div class="in"></div>';d.firstChild.innerHTML=GS3D.html(page==='game-pass'?{title:'Before you pay: 3D is switched off in this browser',text:`${n} of the games will play here, and they’ll look a bit softer. The rest need it on, so turn it on and try one first.`}:{text:`${n} of the games will play here anyway. They’ll look sharper, and you’ll get the rest, once it’s on.`,all:page==='games'});GS3D.wire(d);
  $('#main').prepend(d);document.documentElement.classList.add('flat');
  const mark=()=>$$('.card').forEach(e=>{if(!e.dataset.f3){e.dataset.f3=1;const f=e.getAttribute('href');if(f!=='./#play'&&!F.some(g=>g[0]===f)){e.querySelector('i')?.remove();e.insertAdjacentHTML('beforeend','<i>Needs 3D</i>');}}});mark();if(cards)new MutationObserver(mark).observe(cards,{childList:true});

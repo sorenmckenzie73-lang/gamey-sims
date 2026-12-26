@@ -114,3 +114,6 @@ footer .in{display:grid!important;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px
 
 .mbar{display:block;height:12px;border-radius:9px;background:#0c0622;overflow:hidden;margin-top:12px;text-decoration:none}.head .mbar{max-width:440px;height:16px}.mbar i,.card .mbar i{position:static;display:block;height:100%;padding:0;border:0;border-radius:9px;background:var(--gold);transform:none}.mine h2{margin-bottom:18px}.mine .card>a{display:block}.mbt{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}.mbt .btn{font-size:18px;min-height:46px;padding:8px 15px}.mine .after{margin:28px 0 14px}@media(max-width:560px){.mine .cards{grid-template-columns:1fr}}
 .mine.sec{padding-top:26px;padding-bottom:26px}.head:has(+.mine){padding-bottom:18px}
+
+/* the menu's got seven things in it now, so it folds up sooner */
+@media(max-width:1100px){.top nav{display:none}.top .in{justify-content:flex-start}.get1{margin-left:auto;white-space:nowrap}.menu{display:block}}

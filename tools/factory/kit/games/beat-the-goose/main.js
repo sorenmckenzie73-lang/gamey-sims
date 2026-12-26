@@ -76,7 +76,7 @@ function step(dt){const I=K.input;if(!S)return;if(s.lt>0){s.lt-=dt;if(s.lt<=0){c
 const topR=()=>K.h<480?.25:K.w>K.h*1.15?1.25:60/(K.w/10)+.2;
 function fit(){if(!W?.lay||!K.w)return;s.wideS=W.lay.sw/W.lay.sh>1.32;}
 function draw(c,dt,o={}){if(!V)return;const m=o.mode==='menu'||s.ph==='menu',w=K.w,h=K.h;if(o.mode==='pause')dt=0;TT+=dt;
- if(m){const p=w/h>.86;if(w/h>1.3)W.menu(w,h,w*.55,h*.86,w*.72,h*.52);else if(p)W.menu(w,h,w*.44,h*.8,w*.78,h*.5);else W.menu(w,h,w*1.02,h*.42,w/2,h*.17);}
+ if(m){const p=w/h>.86;W.wall.scale.x=(W.main.w+14)*3;if(w/h>1.3)W.menu(w,h,w*.55,h*.86,w*.72,h*.52);else if(p)W.menu(w,h,w*.44,h*.8,w*.78,h*.5);else W.menu(w,h,w*1.02,h*.42,w/2,h*.17);}
  else{const to=W.shot(s.shot);ct+=dt;if(from&&ct<.7&&!CALM){const k=ct/.7,e=k*k*(3-2*k);cur={x:from.x+(to.x-from.x)*e,y:from.y+(to.y-from.y)*e,h:from.h+(to.h-from.h)*e};}else{from=null;cur=to;}W.look(cur,w,h,0);}
  const ph=S?.ph,q=S?.cur,ask1=ph==='ask'&&q;W.sync(dt,TT,CALM,{chase:m||ph==='open'||ph==='said'||s.ph==='fin'?5:ph==='lock'?14:ph==='show'?8:0,clock:ask1?1-S.t/q.sec:ph==='look'?1-S.t/q.lookSec:undefined,hot:ph==='lock'||ph==='show'||s.ph==='fin'?1:0});V.frame(dt);
  const e=$('#gqs'),b=$('#gqv'),g=$('#gqg');if(!e)return;const on=!m&&s.ph==='on'&&(!from||s.shot==='main'&&ct>.45);const r=W.rect(w,h);e.style.visibility=on?'':'hidden';if(!m){const k=r.map(v=>round(v)).join();if(e._k!==k){e._k=k;e.style.transform=`translate(${round(r[0])}px,${round(r[1])}px)`;e.style.width=round(r[2])+'px';e.style.height=round(r[3])+'px';e.style.fontSize=max(12.5,min(r[2]/(s.wideS?33:23),r[3]/(s.wideS?21:25))).toFixed(1)+'px';}

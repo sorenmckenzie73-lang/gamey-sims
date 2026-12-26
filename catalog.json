@@ -14,6 +14,24 @@
  },
  "games": [
   {
+   "slug": "know-it-all",
+   "title": "The Know-It-All",
+   "tagline": "You’re a fortune machine on a pier, and people ask you things. You only know which word mostly comes next. 28 nights, 130 questions, and in the morning you find out what you told them.",
+   "category": "Brain games",
+   "tags": [
+    "AI",
+    "chatbots",
+    "facts",
+    "curiosity",
+    "quiz"
+   ],
+   "file": "know-it-all.html",
+   "thumb": "covers/know-it-all.jpg",
+   "free": "First minute free",
+   "date": "2026-12-25",
+   "short": "You don’t know anything. Nobody’s told them."
+  },
+  {
    "slug": "the-numbers-fell-off",
    "title": "The Numbers Fell Off",
    "tagline": "A storm’s knocked the numbers off every door on the street, and you’ve got the post. So everybody’s left their curtains open. Watch the evening, wind it back, and work out who lives where.",
@@ -913,6 +931,7 @@
  },
  "note": "Factory games come from g/*.json and get their page, card and place on the home page by themselves. \"games\" here lists only the hand-made ones. \"front\" orders the first cards.",
  "front": [
+  "know-it-all",
   "swing-thing",
   "near-miss",
   "stickman-sprint",
@@ -984,7 +1003,8 @@
   "who-lit-the-lamp": "gloss",
   "take-the-moon-away": "gloss",
   "what-did-it-say": "gloss",
-  "the-numbers-fell-off": "gloss"
+  "the-numbers-fell-off": "gloss",
+  "know-it-all": "gloss"
  },
  "shelves": [
   {
@@ -994,6 +1014,7 @@
    "games": [
     "the-numbers-fell-off",
     "what-did-it-say",
+    "know-it-all",
     "who-lit-the-lamp",
     "dont-open-it",
     "too-close",
@@ -1082,8 +1103,9 @@
   {
    "id": "learn",
    "name": "Learn something",
-   "line": "Space, Spanish, typing, money, light. All true.",
+   "line": "Chatbots, space, Spanish, typing, money, light. All true.",
    "games": [
+    "know-it-all",
     "take-the-moon-away",
     "lolas-island",
     "keep-digging",
@@ -1101,6 +1123,7 @@
    "games": [
     "forgetful-ghost",
     "who-had-the-soup",
+    "know-it-all",
     "burnt-toast",
     "shadow-museum",
     "late-post",
@@ -1124,13 +1147,13 @@
   }
  ],
  "star": [
+  "know-it-all",
   "the-numbers-fell-off",
   "swing-thing",
   "what-did-it-say",
   "keep-digging",
   "tiny-town",
   "who-lit-the-lamp",
-  "near-miss",
-  "picky-eater"
+  "near-miss"
  ]
 }

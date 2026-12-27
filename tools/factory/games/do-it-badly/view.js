@@ -36,7 +36,7 @@ export function build(V){const W={V},S=V.s,mc={},soft=!!V.soft,L=(c,r=.2,o)=>mc[
  const FL=fl.map((f,i)=>{const g=new T.Group();f(g);const h=new T.Group();h.add(M(fold(g),vm,0,0,0,h));S.remove(g);par.add(h);for(const x of[-.8,.8]){const r=cyl(h,L(0xffffff,.5),.03,.03,7,x,-4.4,0,5);r.castShadow=false;}return h;});
  const bun=new T.Group();S.add(bun);{const g=new T.ConeGeometry(.22,.5,3);for(let i=0;i<34;i++){const q=M(g,L(PC[i%6],.4),(i-17)*1.5,6.9-.35*abs(sin(i*.55)),-3.2,bun);q.rotation.z=PI;q.castShadow=false;}}
  // ---- where to look ----
- let l={w:1,h:1};W.lay=()=>l;W.fly=[];W.clr=()=>{if(hb){hook.remove(hb);hb=null;hn='';}};W.layout=(w,h,top,bot,o={})=>{l={w,h,top,bot,r:w/h,o};};
+ let l={w:1,h:1};W.lay=()=>l;W.fly=[];W.clr=()=>{if(hb){S.remove(hb);hb=null;hn='';}};W.layout=(w,h,top,bot,o={})=>{l={w,h,top,bot,r:w/h,o};};
  const v3=new T.Vector3();W.at=(x,y,z=0)=>{v3.set(x,y,z).project(V.cam);return[(v3.x+1)/2*l.w,(1-v3.y)/2*l.h];};let cx=null,cy=3,ch=9;
  W.look=(dt,x,y,H,snap)=>{const k=snap||cx===null?1:1-exp(-dt*3.4);if(cx===null){cx=x;cy=y;ch=H;}cx+=(x-cx)*k;cy+=(y-cy)*k;ch+=(H-ch)*k;const C=V.cam,D=26,fr=(l.h-l.top-l.bot)/l.h,Hh=ch/fr,yc=cy+((l.top-l.bot)/2/l.h)*Hh;C.fov=2*atan(Hh/2/D)*180/PI;C.aspect=l.r;C.clearViewOffset?.();C.position.set(cx+(l.o.sx||0),yc+3.2,D);C.lookAt(cx+(l.o.sx||0),yc,0);C.updateProjectionMatrix();C.updateMatrixWorld();const k2=max(1,Hh/11);sky.scale.set(Hh*l.r*2.6+20,Hh*2.6+8,1);sky.position.x=cx;sky.position.y=yc+1;if(V.d){V.d.position.set(cx-7,16,13);V.d.target.position.set(cx,1,0);V.d.target.updateMatrixWorld();}};
  W.pop=(x,y,n,c,v=4)=>V.burst(x,y,1.2,n,c,v);

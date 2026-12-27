@@ -14,6 +14,27 @@
  },
  "games": [
   {
+   "slug": "both-banks",
+   "title": "Both Banks of the River",
+   "tagline": "Two villages are shouting at each other across a river, and you’re the only one with a boat. Catch what they’re saying before it lands. Take the presents over. Get them to build a bridge, a plank at a time, from both ends.",
+   "category": "Action",
+   "tags": [
+    "action",
+    "arcade",
+    "peace",
+    "rowing",
+    "funny",
+    "reflexes",
+    "history",
+    "bridge building"
+   ],
+   "file": "both-banks.html",
+   "thumb": "covers/both-banks.jpg",
+   "free": "First minute free",
+   "date": "2026-12-27",
+   "short": "Catch it before it lands"
+  },
+  {
    "slug": "island-of-forty",
    "title": "An Island of Forty",
    "tagline": "Forty people on an island, and every one of them has got their own idea of what’s fair. You share it out, they vote on it, and then the light picks one of them. That’s who you are. 28 days, one pile of coconuts, no right answers.",
@@ -1509,7 +1530,8 @@
   "grandads-shed": "gloss",
   "sunday-league": "gloss",
   "nobody-checked": "gloss",
-  "island-of-forty": "gloss"
+  "island-of-forty": "gloss",
+  "both-banks": "gloss"
  },
  "shelves": [
   {
@@ -1588,6 +1610,7 @@
    "name": "Run, jump and bash",
    "line": "Fast, silly, and hard to stop at one go.",
    "games": [
+    "both-banks",
     "swing-thing",
     "sunday-league",
     "stickman-sprint",
@@ -1712,6 +1735,7 @@
   }
  ],
  "star": [
+  "both-banks",
   "island-of-forty",
   "nobody-checked",
   "sunday-league",
@@ -1746,6 +1770,7 @@
   "near-miss"
  ],
  "flat": [
+  "both-banks",
   "island-of-forty",
   "nobody-checked",
   "sunday-league",

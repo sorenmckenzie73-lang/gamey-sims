@@ -1,0 +1,6 @@
+// could the letters go back some other way and still make real words?
+import{ALL,BY}from'./words.js';import fs from'fs';const D=new Set(JSON.parse(fs.readFileSync('/tmp/geo/node_modules/an-array-of-english-words/index.json')).map(w=>w.toUpperCase()));for(const w of ALL)for(const x of w.a.split(' '))D.add(x);
+let n=0;const cnt={};for(const w of ALL){cnt[w.k]=(cnt[w.k]||0)+1;if(Object.keys(BY).length!==ALL.length)throw 'dup';if(!/^[A-Z’' -]+$/.test(w.a))console.log('odd letters',w.a);if(Math.max(...w.a.split(/[ -]/).map(x=>x.length))>12)console.log('long',w.a);
+ const words=w.a.split(' ');const vs=[...w.a].filter(c=>'AEIOU'.includes(c));if(vs.length>9){continue;}
+ const found=new Set();const go=(i,bag,acc)=>{if(found.size>6)return;if(i===words.length){const s=acc.join(' ');if(s!==w.a)found.add(s);return;}const x=words[i],k=[...x].map((c,j)=>'AEIOU'.includes(c)?j:-1).filter(j=>j>=0);const rec=(q,bag,arr)=>{if(q===k.length){const s=arr.join('');if(D.has(s)||s===x)go(i+1,bag,[...acc,s]);return;}for(const v of new Set(bag)){const b=bag.slice();b.splice(b.indexOf(v),1);const a=arr.slice();a[k[q]]=v;rec(q+1,b,a);}};rec(0,bag,[...x]);};go(0,vs,[]);if(found.size)console.log('other way',w.a,'=>',[...found].join(', ')),n++;}
+console.log(cnt,ALL.length,'other ways',n);

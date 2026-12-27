@@ -14,6 +14,26 @@
  },
  "games": [
   {
+   "slug": "cough-it-up",
+   "title": "Cough It Up",
+   "tagline": "The Goose has eaten the letters off the picture house sign. They come back up one at a time. Work out the word, and send each one to the right hole. 28 evenings and over 450 signs.",
+   "category": "Brain games",
+   "tags": [
+    "words",
+    "quiz",
+    "spelling",
+    "vowels",
+    "knowledge",
+    "iq",
+    "funny"
+   ],
+   "file": "cough-it-up.html",
+   "thumb": "covers/cough-it-up.jpg",
+   "free": "First minute free",
+   "date": "2026-12-27",
+   "short": "What did the sign say?"
+  },
+  {
    "slug": "not-there-goose",
    "title": "Not There, Goose",
    "tagline": "Turn a real globe, fly over it with a Goose at the controls, and drop every parcel on the right country. 28 sacks of post, and 186 countries to find.",
@@ -1247,7 +1267,8 @@
   "go-on-then": "gloss",
   "flags-in-the-wash": "gloss",
   "the-floor-is-lying": "gloss",
-  "not-there-goose": "gloss"
+  "not-there-goose": "gloss",
+  "cough-it-up": "gloss"
  },
  "shelves": [
   {
@@ -1272,6 +1293,7 @@
    "name": "Quizzes",
    "line": "Things to know, and lots of ways to be asked.",
    "games": [
+    "cough-it-up",
     "not-there-goose",
     "the-floor-is-lying",
     "flags-in-the-wash",
@@ -1289,6 +1311,7 @@
    "name": "Puzzles",
    "line": "Simple rules, and a new one every day.",
    "games": [
+    "cough-it-up",
     "beat-the-goose",
     "go-on-then",
     "bigger-than-a-bus",
@@ -1427,6 +1450,7 @@
   }
  ],
  "star": [
+  "cough-it-up",
   "not-there-goose",
   "the-floor-is-lying",
   "flags-in-the-wash",
@@ -1449,6 +1473,7 @@
   "near-miss"
  ],
  "flat": [
+  "cough-it-up",
   "not-there-goose",
   "the-floor-is-lying",
   "flags-in-the-wash",

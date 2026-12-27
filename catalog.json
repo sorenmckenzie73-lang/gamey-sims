@@ -14,6 +14,27 @@
  },
  "games": [
   {
+   "slug": "none-of-your-beeswax",
+   "title": "None of Your Beeswax",
+   "tagline": "A quiz on a honeycomb. Get one right and the cell fills with your honey. Join one side of the hive to the other before the bee does, through 28 hives and seven bees who all know different things.",
+   "category": "Brain games",
+   "tags": [
+    "quiz",
+    "strategy",
+    "knowledge",
+    "board",
+    "flags",
+    "animals",
+    "iq",
+    "funny"
+   ],
+   "file": "none-of-your-beeswax.html",
+   "thumb": "covers/none-of-your-beeswax.jpg",
+   "free": "First minute free",
+   "date": "2026-12-26",
+   "short": "Win the hive, one answer at a time."
+  },
+  {
    "slug": "pack-it-in",
    "title": "Pack It In",
    "tagline": "Everybody’s cases have burst open in the baggage hall. Work out which things go together, pack them, and shut the lid. 28 levels, 54 kinds of link, and over 400 flights.",
@@ -1311,7 +1332,8 @@
   "not-there-goose": "gloss",
   "cough-it-up": "gloss",
   "its-not-the-camel": "gloss",
-  "pack-it-in": "gloss"
+  "pack-it-in": "gloss",
+  "none-of-your-beeswax": "gloss"
  },
  "shelves": [
   {
@@ -1336,6 +1358,7 @@
    "name": "Quizzes",
    "line": "Things to know, and lots of ways to be asked.",
    "games": [
+    "none-of-your-beeswax",
     "pack-it-in",
     "its-not-the-camel",
     "cough-it-up",
@@ -1356,6 +1379,7 @@
    "name": "Puzzles",
    "line": "Simple rules, and a new one every day.",
    "games": [
+    "none-of-your-beeswax",
     "pack-it-in",
     "its-not-the-camel",
     "cough-it-up",
@@ -1497,6 +1521,7 @@
   }
  ],
  "star": [
+  "none-of-your-beeswax",
   "pack-it-in",
   "its-not-the-camel",
   "cough-it-up",
@@ -1522,6 +1547,7 @@
   "near-miss"
  ],
  "flat": [
+  "none-of-your-beeswax",
   "pack-it-in",
   "its-not-the-camel",
   "cough-it-up",

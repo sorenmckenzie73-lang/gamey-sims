@@ -14,6 +14,27 @@
  },
  "games": [
   {
+   "slug": "sunday-league",
+   "title": "Sunday League",
+   "tagline": "Five people who should be in bed, a muddy pitch and a borrowed net. Pass, watch everybody run, and work out who’ll be free next. 28 matches, a lot of puddles, and a Goose who thinks it’s his pitch.",
+   "category": "Brain games",
+   "tags": [
+    "football",
+    "sport",
+    "puzzle",
+    "strategy",
+    "funny",
+    "planning",
+    "teamwork",
+    "soccer"
+   ],
+   "file": "sunday-league.html",
+   "thumb": "covers/sunday-league.jpg",
+   "free": "First minute free",
+   "date": "2026-12-27",
+   "short": "The Goose ran on to the pitch"
+  },
+  {
    "slug": "grandads-shed",
    "title": "Grandad’s Shed",
    "tagline": "Everything in Grandad’s shed is broken, and he won’t throw any of it away. Fit the bits back together, wait for the glue to go gold, and he’ll tell you what happened. 28 things to mend, and 28 stories.",
@@ -1443,7 +1464,8 @@
   "do-it-badly": "gloss",
   "what-they-meant": "gloss",
   "one-bag": "gloss",
-  "grandads-shed": "gloss"
+  "grandads-shed": "gloss",
+  "sunday-league": "gloss"
  },
  "shelves": [
   {
@@ -1521,6 +1543,7 @@
    "line": "Fast, silly, and hard to stop at one go.",
    "games": [
     "swing-thing",
+    "sunday-league",
     "stickman-sprint",
     "blob-gauntlet",
     "evolve-island",
@@ -1571,6 +1594,7 @@
    "line": "Think first, then do it.",
    "games": [
     "harbour-at-midnight",
+    "sunday-league",
     "bone-to-pick",
     "pocket-money",
     "ballista-bastion",
@@ -1641,6 +1665,7 @@
   }
  ],
  "star": [
+  "sunday-league",
   "grandads-shed",
   "one-bag",
   "what-they-meant",
@@ -1672,6 +1697,7 @@
   "near-miss"
  ],
  "flat": [
+  "sunday-league",
   "grandads-shed",
   "one-bag",
   "what-they-meant",

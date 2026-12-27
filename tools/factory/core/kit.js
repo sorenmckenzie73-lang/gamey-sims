@@ -126,3 +126,5 @@ K.boot=async()=>{if(PASS?.blocked)return;try{await Promise.race([Promise.all([do
   // handles for the robot tests (test30.py) and for filming
   window.game={K,cfg,get mode(){return mode},set robot(r){robot=r},get robot(){return robot},tick(n=1){if(window.kitDT)n*=Math.round(1/60/DT);for(let i=0;i<n&&mode==='play'&&$('#card').hidden;i++)one();return mode;},get spot(){return spot()},get vs(){return vs}};};
 return K;}
+// the free-minute badge sits small on the bottom corner of Volt's box, so it never covers what he's saying
+setInterval(()=>{const q=document.getElementById('flq');if(!q)return;const r=q.hidden?null:q.getBoundingClientRect(),on=!!r&&r.width>1&&r.top<160,b=document.body;b.classList.toggle('flp',on);if(on){b.style.setProperty('--gpr',Math.round(innerWidth-r.right+8)+'px');b.style.setProperty('--gpt',Math.round(r.bottom-13)+'px');}},300);

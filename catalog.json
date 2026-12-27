@@ -14,6 +14,27 @@
  },
  "games": [
   {
+   "slug": "not-there-goose",
+   "title": "Not There, Goose",
+   "tagline": "Turn a real globe, fly over it with a Goose at the controls, and drop every parcel on the right country. 28 sacks of post, and 186 countries to find.",
+   "category": "Brain games",
+   "tags": [
+    "geography",
+    "quiz",
+    "countries",
+    "flags",
+    "capitals",
+    "knowledge",
+    "iq",
+    "funny"
+   ],
+   "file": "not-there-goose.html",
+   "thumb": "covers/not-there-goose.jpg",
+   "free": "First minute free",
+   "date": "2026-12-27",
+   "short": "Where in the world is that?"
+  },
+  {
    "slug": "the-floor-is-lying",
    "title": "The Floor Is Lying",
    "tagline": "A quiz you answer with your feet. Run to the side you believe, watch the wrong floor open, and be the last one standing through 28 shows.",
@@ -1225,7 +1246,8 @@
   "bigger-than-a-bus": "gloss",
   "go-on-then": "gloss",
   "flags-in-the-wash": "gloss",
-  "the-floor-is-lying": "gloss"
+  "the-floor-is-lying": "gloss",
+  "not-there-goose": "gloss"
  },
  "shelves": [
   {
@@ -1250,6 +1272,7 @@
    "name": "Quizzes",
    "line": "Things to know, and lots of ways to be asked.",
    "games": [
+    "not-there-goose",
     "the-floor-is-lying",
     "flags-in-the-wash",
     "go-on-then",
@@ -1314,6 +1337,7 @@
    "name": "Drive, fly and dig",
    "line": "Get in. Hold on.",
    "games": [
+    "not-there-goose",
     "near-miss",
     "sky-courier",
     "keep-digging",
@@ -1403,6 +1427,7 @@
   }
  ],
  "star": [
+  "not-there-goose",
   "the-floor-is-lying",
   "flags-in-the-wash",
   "beat-the-goose",
@@ -1424,6 +1449,7 @@
   "near-miss"
  ],
  "flat": [
+  "not-there-goose",
   "the-floor-is-lying",
   "flags-in-the-wash",
   "beat-the-goose",

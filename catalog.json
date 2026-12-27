@@ -14,6 +14,25 @@
  },
  "games": [
   {
+   "slug": "go-on-then",
+   "title": "Go On Then",
+   "tagline": "A memory game show. Prizes go past on a belt, and everybody says how many they can remember. Keep saying more, or say “Go on then” and make them prove it.",
+   "category": "Brain games",
+   "tags": [
+    "memory",
+    "game show",
+    "focus",
+    "bluffing",
+    "iq",
+    "quiz"
+   ],
+   "file": "go-on-then.html",
+   "thumb": "covers/go-on-then.jpg",
+   "free": "First minute free",
+   "date": "2026-12-26",
+   "short": "How many can you remember?"
+  },
+  {
    "slug": "bigger-than-a-bus",
    "title": "Bigger Than a Bus",
    "tagline": "A game show about putting things in order. How tall, how heavy, how old? Get it right and your points pile up. Get one wrong and they’re gone, so you’ve got to know when to stop.",
@@ -1165,7 +1184,8 @@
   "harbour-at-midnight": "gloss",
   "the-loudest-thought": "gloss",
   "beat-the-goose": "gloss",
-  "bigger-than-a-bus": "gloss"
+  "bigger-than-a-bus": "gloss",
+  "go-on-then": "gloss"
  },
  "shelves": [
   {
@@ -1191,6 +1211,7 @@
    "line": "Simple rules, and a new one every day.",
    "games": [
     "beat-the-goose",
+    "go-on-then",
     "bigger-than-a-bus",
     "find-the-button",
     "did-what-i-said",
@@ -1297,6 +1318,7 @@
    "line": "Good practice at paying attention.",
    "games": [
     "the-loudest-thought",
+    "go-on-then",
     "forgetful-ghost",
     "who-had-the-soup",
     "know-it-all",
@@ -1325,6 +1347,7 @@
  ],
  "star": [
   "beat-the-goose",
+  "go-on-then",
   "bigger-than-a-bus",
   "the-loudest-thought",
   "harbour-at-midnight",
@@ -1343,6 +1366,7 @@
  ],
  "flat": [
   "beat-the-goose",
+  "go-on-then",
   "bigger-than-a-bus",
   "the-loudest-thought",
   "take-the-moon-away",

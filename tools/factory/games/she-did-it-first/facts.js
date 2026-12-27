@@ -5,7 +5,7 @@ export const THEME=['Clever machines','Up there','Doctors','A long way from home
 export const SHE=[
  F('guppy',1811,'A patent for holding bridges up','Sarah Guppy','bridge-at-night','She was the first woman to patent a bridge.',0),
  F('ada',1843,'A program for a computer','Ada Lovelace','laptop','Lots of people call it the first one ever. They never finished building the computer.',0),
- F('knight',1871,'A machine that makes paper bags stand up','Margaret Knight','basket','A man copied it. She took him to court, and won.',0),
+ F('knight',1871,'A machine that makes paper bags stand up','Margaret Knight','paper-bag','A man tried to patent it himself. She proved it was hers.',0),
  F('cochrane',1886,'A dishwasher that worked','Josephine Cochrane','fork-and-knife','Hotels and restaurants bought it first.',0),
  F('anderson',1903,'Windscreen wipers','Mary Anderson','umbrella-with-rain-drops','She never made any money from them.',0),
  F('magie',1904,'A board game about paying rent','Lizzie Magie','game-die','She made it to show how unfair rent can be. A very famous game was copied from it.',0),

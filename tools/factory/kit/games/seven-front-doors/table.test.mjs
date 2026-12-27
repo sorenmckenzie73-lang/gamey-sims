@@ -1,0 +1,3 @@
+import{LV,deal,copy,tuck,solve,greedy,rng}from'./table.js';let worst=0;
+for(let i=0;i<LV.length;i++){let par=[],gw=0,gp=0,rw=0,rc=0,mx=0;for(let k=1;k<=12;k++){const t0=performance.now(),S=deal(LV[i],i*100+k);mx=Math.max(mx,performance.now()-t0);par.push(S.par);const a=copy(S);for(const o of solve(copy(S),9))tuck(a,o);if(a.end!=='won')throw'not solved';const g=copy(S);const gg=greedy(g);if(gg&&gg<=S.max)gw++;if(gg===S.par)gp++;const R=rng(k);for(let q=0;q<20;q++){const r=copy(S);while(!r.end)tuck(r,Math.floor(R()*r.n));rc++;rw+=r.end==='won';}}worst=Math.max(worst,mx);console.log(i,LV[i].name.padEnd(26),'par',par.join(''),'grabber wins',gw,'at par',gp,'random',(rw/rc).toFixed(2),'ms',mx|0);}
+console.log('ok worst',worst|0,'ms');

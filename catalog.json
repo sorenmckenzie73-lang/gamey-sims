@@ -14,6 +14,27 @@
  },
  "games": [
   {
+   "slug": "seven-front-doors",
+   "title": "Seven Front Doors",
+   "tagline": "Seven homes have asked you to dinner. Spin the table till everybody’s got something they can eat, then tell them to tuck in. Friday night at the Levys, sunset at the Rahmans, Diwali next door, and a goose who’ll eat anything.",
+   "category": "Puzzle",
+   "tags": [
+    "puzzle",
+    "food",
+    "faith",
+    "festivals",
+    "logic",
+    "family",
+    "cosy",
+    "learning"
+   ],
+   "file": "seven-front-doors.html",
+   "thumb": "covers/seven-front-doors.jpg",
+   "free": "First minute free",
+   "date": "2026-12-27",
+   "short": "Spin the table. Feed everybody."
+  },
+  {
    "slug": "she-did-it-first",
    "title": "She Did It First",
    "tagline": "You’re in charge of a museum of things women did. Put each one where it goes in time, find out who she was, and don’t let the Goose swap the labels. 54 real women, 28 rooms, and every date looked up.",
@@ -1553,7 +1574,8 @@
   "nobody-checked": "gloss",
   "island-of-forty": "gloss",
   "both-banks": "gloss",
-  "she-did-it-first": "gloss"
+  "she-did-it-first": "gloss",
+  "seven-front-doors": "gloss"
  },
  "shelves": [
   {
@@ -1601,6 +1623,7 @@
    "name": "Puzzles",
    "line": "Simple rules, and a new one every day.",
    "games": [
+    "seven-front-doors",
     "she-did-it-first",
     "island-of-forty",
     "grandads-shed",
@@ -1699,6 +1722,7 @@
    "name": "Learn something",
    "line": "Programming, design, the cloud, scams, chatbots, space, Spanish, money. All true.",
    "games": [
+    "seven-front-doors",
     "she-did-it-first",
     "one-bag",
     "what-they-meant",
@@ -1747,6 +1771,7 @@
    "name": "Slow down",
    "line": "For a long day, a busy head, or bedtime.",
    "games": [
+    "seven-front-doors",
     "do-it-badly",
     "the-loudest-thought",
     "low-tide",
@@ -1760,6 +1785,7 @@
   }
  ],
  "star": [
+  "seven-front-doors",
   "she-did-it-first",
   "both-banks",
   "island-of-forty",
@@ -1796,6 +1822,7 @@
   "near-miss"
  ],
  "flat": [
+  "seven-front-doors",
   "she-did-it-first",
   "both-banks",
   "island-of-forty",

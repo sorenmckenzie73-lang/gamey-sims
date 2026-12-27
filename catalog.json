@@ -14,6 +14,27 @@
  },
  "games": [
   {
+   "slug": "one-of-these-is-mine",
+   "title": "One of These Is Mine",
+   "tagline": "Paint a picture, any way you like. Then the Goose hangs up a wall of copies, and every one of his has something wrong. Would you know your own work? Fruit, faces, farms and flying saucers, and every picture you get right goes in your gallery.",
+   "category": "Puzzle",
+   "tags": [
+    "art",
+    "painting",
+    "creative",
+    "memory",
+    "spot the difference",
+    "puzzle",
+    "observation",
+    "cosy"
+   ],
+   "file": "one-of-these-is-mine.html",
+   "thumb": "covers/one-of-these-is-mine.jpg",
+   "free": "First minute free",
+   "date": "2026-12-27",
+   "short": "Paint it, then spot it."
+  },
+  {
    "slug": "seven-front-doors",
    "title": "Seven Front Doors",
    "tagline": "Seven homes have asked you to dinner. Spin the table till everybody’s got something they can eat, then tell them to tuck in. Friday night at the Levys, sunset at the Rahmans, Diwali next door, and a goose who’ll eat anything.",
@@ -1575,7 +1596,8 @@
   "island-of-forty": "gloss",
   "both-banks": "gloss",
   "she-did-it-first": "gloss",
-  "seven-front-doors": "gloss"
+  "seven-front-doors": "gloss",
+  "one-of-these-is-mine": "gloss"
  },
  "shelves": [
   {
@@ -1623,6 +1645,7 @@
    "name": "Puzzles",
    "line": "Simple rules, and a new one every day.",
    "games": [
+    "one-of-these-is-mine",
     "seven-front-doors",
     "she-did-it-first",
     "island-of-forty",
@@ -1751,6 +1774,7 @@
    "name": "Memory and focus",
    "line": "Good practice at paying attention.",
    "games": [
+    "one-of-these-is-mine",
     "she-did-it-first",
     "what-they-meant",
     "whats-that-racket",
@@ -1771,6 +1795,7 @@
    "name": "Slow down",
    "line": "For a long day, a busy head, or bedtime.",
    "games": [
+    "one-of-these-is-mine",
     "seven-front-doors",
     "do-it-badly",
     "the-loudest-thought",
@@ -1785,6 +1810,7 @@
   }
  ],
  "star": [
+  "one-of-these-is-mine",
   "seven-front-doors",
   "she-did-it-first",
   "both-banks",
@@ -1822,6 +1848,7 @@
   "near-miss"
  ],
  "flat": [
+  "one-of-these-is-mine",
   "seven-front-doors",
   "she-did-it-first",
   "both-banks",

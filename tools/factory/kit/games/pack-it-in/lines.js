@@ -1,0 +1,5 @@
+const P=(r,a)=>a[Math.floor(r*a.length)%a.length];export const pick=P;
+export const OPEN=['The belt’s come on. Here we go.','Whose is all this?','Somebody’s case came open. Everybody’s, actually.','There’s a plane to catch.'];
+export const SHUT=['Shut!','That’s one packed.','In it goes.','That’s going on the plane.'],WIN=['All packed!','Straight on the plane.','Wheels up!','That’s everybody’s bags.'];
+export const BURST=['That won’t shut.','No. It’s sprung open.','They don’t go together.'],NEAR='They do go together. But one of them’s needed in another case.',ONE='All but one of those go together.',LATE='The plane’s gone.',SLIP='Three burst cases. They’ve sent it all back.';
+export const HON=['Is any of this food?','I had a case once. I lived in it.','That one’s ticking. No, it’s me.','I went round twice.','Who packs a trout?','My label came off.'],UN=['I need that.','Is this mine?','Just looking.','That looked squashed.'],HINT=['I looked at a label. One lot’s','I heard them talking. One of them’s'];

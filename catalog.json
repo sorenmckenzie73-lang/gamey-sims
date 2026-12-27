@@ -14,6 +14,26 @@
  },
  "games": [
   {
+   "slug": "pack-it-in",
+   "title": "Pack It In",
+   "tagline": "Everybody’s cases have burst open in the baggage hall. Work out which things go together, pack them, and shut the lid. 28 levels, 54 kinds of link, and over 400 flights.",
+   "category": "Brain games",
+   "tags": [
+    "words",
+    "links",
+    "sorting",
+    "quiz",
+    "logic",
+    "knowledge",
+    "iq"
+   ],
+   "file": "pack-it-in.html",
+   "thumb": "covers/pack-it-in.jpg",
+   "free": "First minute free",
+   "date": "2026-12-26",
+   "short": "Which four go together?"
+  },
+  {
    "slug": "its-not-the-camel",
    "title": "It’s Not the Camel",
    "tagline": "A sky full of balloons, and one of them’s the answer. Every clue tells you what to pop. Leave the right one till last through 28 levels of animals, food, things and countries.",
@@ -1290,7 +1310,8 @@
   "the-floor-is-lying": "gloss",
   "not-there-goose": "gloss",
   "cough-it-up": "gloss",
-  "its-not-the-camel": "gloss"
+  "its-not-the-camel": "gloss",
+  "pack-it-in": "gloss"
  },
  "shelves": [
   {
@@ -1315,6 +1336,7 @@
    "name": "Quizzes",
    "line": "Things to know, and lots of ways to be asked.",
    "games": [
+    "pack-it-in",
     "its-not-the-camel",
     "cough-it-up",
     "not-there-goose",
@@ -1334,6 +1356,7 @@
    "name": "Puzzles",
    "line": "Simple rules, and a new one every day.",
    "games": [
+    "pack-it-in",
     "its-not-the-camel",
     "cough-it-up",
     "beat-the-goose",
@@ -1474,6 +1497,7 @@
   }
  ],
  "star": [
+  "pack-it-in",
   "its-not-the-camel",
   "cough-it-up",
   "not-there-goose",
@@ -1498,6 +1522,7 @@
   "near-miss"
  ],
  "flat": [
+  "pack-it-in",
   "its-not-the-camel",
   "cough-it-up",
   "not-there-goose",

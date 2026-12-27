@@ -14,6 +14,27 @@
  },
  "games": [
   {
+   "slug": "do-it-badly",
+   "title": "Do It Badly",
+   "tagline": "There’s a parade on, and nobody can see over the wall. Pile up old tyres, cakes and tellies for them to stand on. It’ll be wonky. It only has to hold. 28 parades, eleven animals and one goose with opinions.",
+   "category": "Brain games",
+   "tags": [
+    "stacking",
+    "physics",
+    "funny",
+    "one tap",
+    "productivity",
+    "procrastination",
+    "motivation",
+    "animals"
+   ],
+   "file": "do-it-badly.html",
+   "thumb": "covers/do-it-badly.jpg",
+   "free": "First minute free",
+   "date": "2026-12-27",
+   "short": "It’s wonky. It’ll hold."
+  },
+  {
    "slug": "whats-that-racket",
    "title": "What’s That Racket?",
    "tagline": "It’s the middle of the night and everybody in the flats is making a noise. Listen at each window, work out what it is, and get their lights out. 28 nights, 34 real noises, knocks, tunes, and a goose who sings along.",
@@ -1355,7 +1376,8 @@
   "its-not-the-camel": "gloss",
   "pack-it-in": "gloss",
   "none-of-your-beeswax": "gloss",
-  "whats-that-racket": "gloss"
+  "whats-that-racket": "gloss",
+  "do-it-badly": "gloss"
  },
  "shelves": [
   {
@@ -1467,6 +1489,7 @@
    "name": "Build and grow",
    "line": "Start with not much. Make something of it.",
    "games": [
+    "do-it-badly",
     "tiny-town",
     "dino-valley",
     "deep-reef",
@@ -1491,6 +1514,7 @@
    "name": "Learn something",
    "line": "Programming, design, the cloud, scams, chatbots, space, Spanish, money. All true.",
    "games": [
+    "do-it-badly",
     "flags-in-the-wash",
     "beat-the-goose",
     "bigger-than-a-bus",
@@ -1533,6 +1557,7 @@
    "name": "Slow down",
    "line": "For a long day, a busy head, or bedtime.",
    "games": [
+    "do-it-badly",
     "the-loudest-thought",
     "low-tide",
     "closing-time",
@@ -1545,6 +1570,7 @@
   }
  ],
  "star": [
+  "do-it-badly",
   "whats-that-racket",
   "none-of-your-beeswax",
   "pack-it-in",
@@ -1572,6 +1598,7 @@
   "near-miss"
  ],
  "flat": [
+  "do-it-badly",
   "whats-that-racket",
   "none-of-your-beeswax",
   "pack-it-in",

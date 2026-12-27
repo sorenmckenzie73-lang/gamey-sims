@@ -14,6 +14,27 @@
  },
  "games": [
   {
+   "slug": "nobody-checked",
+   "title": "Nobody Checked",
+   "tagline": "Everybody in the square’s got a story, and none of them match. One of them saw it. Ask who told them, follow the string back, and don’t print the Goose. 28 editions of a very small newspaper.",
+   "category": "Brain games",
+   "tags": [
+    "mystery",
+    "detective",
+    "news",
+    "fake news",
+    "logic",
+    "puzzle",
+    "funny",
+    "critical thinking"
+   ],
+   "file": "nobody-checked.html",
+   "thumb": "covers/nobody-checked.jpg",
+   "free": "First minute free",
+   "date": "2026-12-27",
+   "short": "They all got it off the Goose"
+  },
+  {
    "slug": "sunday-league",
    "title": "Sunday League",
    "tagline": "Five people who should be in bed, a muddy pitch and a borrowed net. Pass, watch everybody run, and work out who’ll be free next. 28 matches, a lot of puddles, and a Goose who thinks it’s his pitch.",
@@ -1465,7 +1486,8 @@
   "what-they-meant": "gloss",
   "one-bag": "gloss",
   "grandads-shed": "gloss",
-  "sunday-league": "gloss"
+  "sunday-league": "gloss",
+  "nobody-checked": "gloss"
  },
  "shelves": [
   {
@@ -1473,6 +1495,7 @@
    "name": "Mysteries",
    "line": "Something’s going on. Work out what.",
    "games": [
+    "nobody-checked",
     "whos-at-the-door",
     "the-numbers-fell-off",
     "what-did-it-say",
@@ -1665,6 +1688,7 @@
   }
  ],
  "star": [
+  "nobody-checked",
   "sunday-league",
   "grandads-shed",
   "one-bag",
@@ -1697,6 +1721,7 @@
   "near-miss"
  ],
  "flat": [
+  "nobody-checked",
   "sunday-league",
   "grandads-shed",
   "one-bag",

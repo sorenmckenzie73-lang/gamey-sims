@@ -66,7 +66,7 @@ Which mountain’s tallest, from bottom to top?~From its very bottom to its top,
 What colour’s the Sun, from space?~From up there, the Sun’s [yellow 77|white 20*|switched off 3].~White. It’s the air down here that makes it look yellow.~She’s sent back a painting.
 How long’s a day on Venus?~One turn of Venus is [shorter than ours 55|longer than its year 41*|lovely 4].~Longer than its year. It takes 243 of our days to spin once, and 225 to go round the Sun.~He’s planned a day trip.
 What’s been around longest, sharks or trees?~It’s [trees 72|sharks 25*|my nan 3].~Sharks, by about 50 million years.~She’s told a shark to respect its elders.
-How many hearts has an octopus got?~An octopus has got [one 58|three 38*|a broken one 4].~Three. Two of them stop when it swims, so it’d rather walk.~He’s sent an octopus one valentine. It wanted three.
+How many hearts has an octopus got?~An octopus has got [one 58|three 38*|a broken one 4].~Three. The main one stops when it swims, so it’d rather walk.~He’s sent an octopus one valentine. It wanted three.
 How far up is space?~Space starts about [a million miles 58|a hundred kilometres 35*|two buses 7] up.~A hundred kilometres. If you could drive straight up, you’d be there in an hour or so.~She’s packed for months.
 Who’s got the most bones, me or a baby?~That’ll be [you 63|the baby 34*|the dog, in the garden 3].~The baby. They’ve got nearly 300, and lots of them join up as they grow. You’ve got 206.~He’s been boasting, to a baby.
 Which country’s got the most pyramids?~The most pyramids are in [Egypt 89|Sudan 9*|a triangle 2].~Sudan. It’s got more than 200, about twice as many as Egypt.~She’s only gone and counted.
@@ -77,7 +77,7 @@ What does the Eiffel Tower do in hot weather?~When it’s hot, it [does nothing 
 When did the last mammoths die?~They were gone [long before the pyramids 71|after the pyramids went up 26*|by last Tuesday 3].~After the pyramids went up. A few lived on an island off Siberia until about 4,000 years ago.~He’s told a museum it’s wrong. It wasn’t.
 What’s older, Oxford University or the Aztecs?~The oldest is [the Aztec city 76|Oxford 22*|a draw 2].~Oxford. People were teaching there by 1096. The Aztecs started their city in 1325.~She’s had words with a professor.
 What colour’s a baby flamingo?~A baby flamingo’s [pink 79|grey 18*|an egg 3*].~Grey. They go pink from what they eat. Before that they’re an egg, so that’s right too.~He’s returned a flamingo. He says it’s the wrong colour.
-How many times can you fold a sheet of paper in half?~The record’s [seven 80|twelve 17*|a paper record 3].~Twelve. A schoolgirl called Britney Gallivan did it in 2002, with a very long roll.~She’s given up at seven, and she was doing so well.
+Can you fold paper in half more than seven times?~Well, [no, nobody can 80|yes, if it’s long 17*|only on a Sunday 3].~Yes. A schoolgirl called Britney Gallivan did it twelve times in 2002, with a very long roll.~She’s given up at seven, and she was doing so well.
 `);
 export const WHO0=B('u',`
 What’s my cat thinking?~Right now she’s thinking about [you 61|fish 30|crime 9].~You’ve never met the cat. Nobody could know that.~She’s told the cat. The cat’s offended.

@@ -14,6 +14,25 @@
  },
  "games": [
   {
+   "slug": "flags-in-the-wash",
+   "title": "Flags in the Wash",
+   "tagline": "The Goose has put the world’s flags on a hot wash. People keep coming in for theirs. Dye the colours back, hang them up, and fill a book with 87 flags.",
+   "category": "Brain games",
+   "tags": [
+    "quiz",
+    "flags",
+    "geography",
+    "knowledge",
+    "iq",
+    "funny"
+   ],
+   "file": "flags-in-the-wash.html",
+   "thumb": "covers/flags-in-the-wash.jpg",
+   "free": "First minute free",
+   "date": "2026-12-26",
+   "short": "Can you put the colours back?"
+  },
+  {
    "slug": "go-on-then",
    "title": "Go On Then",
    "tagline": "A memory game show. Prizes go past on a belt, and everybody says how many they can remember. Keep saying more, or say “Go on then” and make them prove it.",
@@ -1185,7 +1204,8 @@
   "the-loudest-thought": "gloss",
   "beat-the-goose": "gloss",
   "bigger-than-a-bus": "gloss",
-  "go-on-then": "gloss"
+  "go-on-then": "gloss",
+  "flags-in-the-wash": "gloss"
  },
  "shelves": [
   {
@@ -1203,6 +1223,21 @@
     "picky-eater",
     "fooled-by-a-fox",
     "shadow-museum"
+   ]
+  },
+  {
+   "id": "quizzes",
+   "name": "Quizzes",
+   "line": "Things to know, and lots of ways to be asked.",
+   "games": [
+    "flags-in-the-wash",
+    "go-on-then",
+    "bigger-than-a-bus",
+    "beat-the-goose",
+    "know-it-all",
+    "too-close",
+    "take-the-moon-away",
+    "keep-digging"
    ]
   },
   {
@@ -1294,6 +1329,7 @@
    "name": "Learn something",
    "line": "Programming, design, the cloud, scams, chatbots, space, Spanish, money. All true.",
    "games": [
+    "flags-in-the-wash",
     "beat-the-goose",
     "bigger-than-a-bus",
     "harbour-at-midnight",
@@ -1346,6 +1382,7 @@
   }
  ],
  "star": [
+  "flags-in-the-wash",
   "beat-the-goose",
   "go-on-then",
   "bigger-than-a-bus",
@@ -1365,6 +1402,7 @@
   "near-miss"
  ],
  "flat": [
+  "flags-in-the-wash",
   "beat-the-goose",
   "go-on-then",
   "bigger-than-a-bus",

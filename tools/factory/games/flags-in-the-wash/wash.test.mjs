@@ -1,0 +1,9 @@
+import{LV,CH,CHN,BAG,TWIN,POOL,sim,won,fresh,deal,wrong,paint,hang,sameLook}from'./wash.js';import{F,ALL,DYE,pieces}from'./flags.js';import{FACT}from'./facts.js';let bad=0;const X=m=>{if(bad++<20)console.log('BAD',m);};
+if(LV.length!==28||CH.length!==7||CHN.length!==7)X('28');for(const i of ALL){if(!FACT[i]||FACT[i].length!==3)X('no fact '+i);if(!Object.values(BAG).some(b=>b.includes(i)))X('never comes in '+i);}for(const i of[...Object.values(BAG).flat(),...TWIN.flat()])if(!F[i])X('who '+i);
+for(let a=0;a<ALL.length;a++)for(let b=a+1;b<ALL.length;b++)if(sameLook(ALL[a],ALL[b]))X('same flag twice '+ALL[a]+ALL[b]);
+// every job can be done, and the wrong one's really wrong and isn't somebody else's flag
+let n=0;const key=(id,c)=>JSON.stringify(pieces(id,3,2).map((p,i)=>[c[i],p.d])),REAL=new Map(ALL.map(i=>[key(i,pieces(i,3,2).map(p=>p.c)),i]));
+LV.concat([{name:'e',lives:3,bags:['down','up','cross','shape','star','clever'],n:0}]).forEach((q,k)=>{for(let s=1;s<120;s++){const S=fresh(q,s*7+k);for(S.i=0;S.i<(q.n||40);S.i++){const J=deal(S);n++;if(J.now){if(!wrong(J))X('nothing wrong '+J.id);if(J.want.some(c=>!J.dyes.includes(c)))X('no dye '+J.id);const r=J.now.map((c,i)=>c);if(J.kd==='dye'){const z=REAL.get(key(J.id,r));if(z&&z!==J.id)J.note=1;}}else{if(new Set(J.opts.map(o=>o.id)).size!==J.opts.length)X('twice');if(J.kd==='spot'){const o=J.opts[J.a];if(REAL.has(key(o.id,o.c)))X('the wrong one is a real flag '+o.id+' '+REAL.get(key(o.id,o.c)));J.opts.forEach((p,i)=>{if(i!==J.a&&!REAL.has(key(p.id,p.c)))X('two wrong');});}}}}});
+console.log(n,'jobs');const f=Math.round;
+LV.forEach((q,i)=>{const o=[1,.8,.6,.35,.1].map(s=>{let w=0,t=0,g=0;for(let k=0;k<150;k++){const S=sim(q,i*1000+k+1,s);if(S.ph!=='over')X(q.name+' stuck');w+=won(S);t+=S.steps*.05;g+=S.first/q.n;}return`${(w/150).toFixed(2)} (${(g/150).toFixed(2)}, ${f(t/150)}s)`;});console.log(i,q.name.padEnd(20),o.join(' | '));});
+console.log('bad',bad);

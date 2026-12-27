@@ -14,6 +14,25 @@
  },
  "games": [
   {
+   "slug": "the-floor-is-lying",
+   "title": "The Floor Is Lying",
+   "tagline": "A quiz you answer with your feet. Run to the side you believe, watch the wrong floor open, and be the last one standing through 28 shows.",
+   "category": "Brain games",
+   "tags": [
+    "quiz",
+    "true or false",
+    "knowledge",
+    "iq",
+    "party",
+    "funny"
+   ],
+   "file": "the-floor-is-lying.html",
+   "thumb": "covers/the-floor-is-lying.jpg",
+   "free": "First minute free",
+   "date": "2026-12-26",
+   "short": "Which floor’s lying?"
+  },
+  {
    "slug": "flags-in-the-wash",
    "title": "Flags in the Wash",
    "tagline": "The Goose has put the world’s flags on a hot wash. People keep coming in for theirs. Dye the colours back, hang them up, and fill a book with 87 flags.",
@@ -1205,7 +1224,8 @@
   "beat-the-goose": "gloss",
   "bigger-than-a-bus": "gloss",
   "go-on-then": "gloss",
-  "flags-in-the-wash": "gloss"
+  "flags-in-the-wash": "gloss",
+  "the-floor-is-lying": "gloss"
  },
  "shelves": [
   {
@@ -1230,6 +1250,7 @@
    "name": "Quizzes",
    "line": "Things to know, and lots of ways to be asked.",
    "games": [
+    "the-floor-is-lying",
     "flags-in-the-wash",
     "go-on-then",
     "bigger-than-a-bus",
@@ -1382,6 +1403,7 @@
   }
  ],
  "star": [
+  "the-floor-is-lying",
   "flags-in-the-wash",
   "beat-the-goose",
   "go-on-then",
@@ -1402,6 +1424,7 @@
   "near-miss"
  ],
  "flat": [
+  "the-floor-is-lying",
   "flags-in-the-wash",
   "beat-the-goose",
   "go-on-then",

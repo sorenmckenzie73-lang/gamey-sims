@@ -1,0 +1,4 @@
+import{LV,CH,CHN,sim,won,fresh,begin,alive}from'./floor.js';let bad=0;const X=m=>{if(bad++<20)console.log('BAD',m);};if(LV.length!==28||CH.length!==7||CHN.length!==7)X('28');
+const f=Math.round;LV.forEach((q,i)=>{const o=[1,.8,.6,.35,.1].map(s=>{let w=0,t=0,c=0,q0=0,al=0;const N=40;for(let k=0;k<N;k++){const S=sim(q,i*1000+k+1,s);if(S.ph!=='over')X(q.name+' stuck');if(S.A.some(a=>!isFinite(a.x+a.z)))X('nan');w+=won(S);t+=S.steps/30;c+=S.coins;q0+=S.q;al+=won(S)&&alive(S)===0;}return`${(w/N).toFixed(2)} alone ${(al/N).toFixed(2)} c${f(c/N)} ${f(t/N)}s q${(q0/N).toFixed(1)}`;});console.log(i,q.name.padEnd(22),o.join(' | '));});
+for(const q of LV)for(let s=1;s<60;s++){const S=fresh(q,s);for(S.q=0;S.q<q.R;S.q++){begin(S);if(!S.Q)X('no question '+q.name);}}
+let b=0;for(let s=1;s<30;s++){const S=sim({name:'e',lives:3,crowd:12,kinds:[]},s,.8);if(S.ph!=='over'||S.hearts!==0)X('endless '+S.ph);b+=S.q;}console.log('endless',b/29);console.log('bad',bad);

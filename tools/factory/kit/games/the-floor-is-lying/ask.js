@@ -1,0 +1,23 @@
+// The questions. Nearly all of them are made from things that were looked up for the other shows: how tall, how heavy, how old, capitals. The rest are the sourced quiz questions.
+import{SETS,clear}from'../bigger-than-a-bus/things.js';import{KNOW}from'../beat-the-goose/know.js';import{FACT}from'../flags-in-the-wash/facts.js';import{F}from'../flags-in-the-wash/flags.js';
+export const rng=s=>{let a=Math.imul(s|0,2654435761)>>>0;return()=>{a=a+0x6d2b79f5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};};
+export const shuf=(r,a)=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+const cap=t=>t[0].toUpperCase()+t.slice(1),PROPER=/^(Niagara|Mount|Venus|Concorde|Eiffel)/,low=t=>PROPER.test(t)?t:t[0].toLowerCase()+t.slice(1);
+// said a bit differently here, and the ones that don't make a sensible sentence are left out
+const SAY={fast:{penguin:'A swimming penguin',falcon:'A diving falcon',earth:'The Earth going round the Sun'},when:{helicopter:'The helicopter'},hot:{lead:'Melting lead',gold:'Melting gold'}},OUT={tall:/jet|space|station|moon/,life:/oldest|clam|pine|tree/,when:/rex|mammoth|moon|people/i,long:/world|worm/,hot:/zero|cold|ice|you|hottest|ever|day/i,many:/^$/,heavy:/^$/,fast:/station/};
+const T={tall:['is taller than','is shorter than','Which is the tallest?',1],heavy:['weighs more than','weighs less than','Which is the heaviest?',1],fast:['is faster than','is slower than','Which is the fastest?',1],life:['usually lives longer than','usually lives for less time than','Which usually lives the longest?',1],when:['came along after','came along before','Which came along first?',-1],long:['is longer than','is shorter than','Which is the longest?',1],hot:['is hotter than','is cooler than','Which is the hottest?',1],many:['','','Which is there the most of?',1]};
+export const LIST={};for(const k of Object.keys(T))LIST[k]=SETS[k].L.filter(t=>!(OUT[k].test(t.id)||OUT[k].test(t.n))).map(t=>({...t,n:SAY[k]?.[Object.keys(SAY[k]).find(q=>t.id.includes(q)||t.n.toLowerCase().includes(q))]||t.n}));
+const CP=i=>FACT[i][0].replace(', D.C.',' DC');for(const k in LIST)LIST[k].sort((a,b)=>a.v-b.v);
+const CAPS=Object.keys(FACT).filter(i=>FACT[i][0]&&!FACT[i][0].includes(F[i].n)&&!F[i].n.includes(FACT[i][0])&&!['bj','za','ci','tz','mm'].includes(i));
+const size=(t,k)=>`${cap(t.n)}: ${t.say[0].toLowerCase()+t.say.slice(1)}${k==='hot'?' °C':''}.`,why2=(a,b,k)=>`${size(a,k)} ${size(b,k)}`;
+const TF=KNOW.filter(q=>q.tf),MC=KNOW.filter(q=>!q.tf&&!q.n&&q.w.length>1&&[q.r,...q.w].every(t=>t.length<=20)&&q.q.length<72&&!/which one.?s spelt|same backwards|LISTEN|shorter when/i.test(q.q));
+export const KINDS=[...Object.keys(T),'cap','know'];
+// make one. n: how many floors (2 is true or false). x: how far apart things have to be (big is easy)
+export function make(seed,kind,n,x=1.6,used=new Set()){const r=rng(seed);
+ for(let go=0;go<60;go++){let q=null;
+  if(kind==='know'){const P=n===2?TF:MC,t=P[Math.floor(r()*P.length)];if(!t)return null;q=n===2?{q:t.q,o:['True','False'],a:t.r?0:1,why:t.y,s:t.s}:(()=>{const o=shuf(r,[t.r,...shuf(r,t.w).slice(0,n-1)]);return o.length<n?null:{q:t.q,o,a:o.indexOf(t.r),why:t.y,s:t.s};})();}
+  else if(kind==='cap'){const id=CAPS[Math.floor(r()*CAPS.length)],same=CAPS.filter(i=>i!==id&&FACT[i][1]===FACT[id][1]),P=shuf(r,same.length>=n?same:CAPS.filter(i=>i!==id)),nm=F[id].n,c=CP(id);if(n===2){const t=r()<.5;q={q:`${t?c:CP(P[0])} is the capital of ${nm}.`,o:['True','False'],a:t?0:1,why:t?`Yes, it’s ${c}.`:`It’s ${c}. ${CP(P[0])} is the capital of ${F[P[0]].n}.`,s:'cia.gov, The World Factbook'};}else{const o=shuf(r,[id,...P.slice(0,n-1)]);q={q:`What’s the capital of ${nm}?`,o:o.map(CP),a:o.indexOf(id),why:`It’s ${c}.`,s:'cia.gov, The World Factbook'};}}
+  else{const L=LIST[kind],a=L[Math.floor(r()*L.length)];const near=b=>x>=1.6||go>40||Math.abs(L.indexOf(a)-L.indexOf(b))<=3;if(n===2){const b=L[Math.floor(r()*L.length)];if(!near(b)||a===b||!clear(kind,a,b,x))continue;const up=r()<.5,t=(a.v>b.v)===up;q={q:kind==='many'?`There are ${up?'more':'fewer'} ${low(a.n)} than ${low(b.n)}.`:`${cap(a.n)} ${T[kind][up?0:1]} ${low(b.n)}.`,o:['True','False'],a:t?0:1,why:why2(a,b,kind),s:[...new Set([a.s,b.s])].join('; ')};}
+   else{const S=[a];for(const b of shuf(r,L))if(S.length<n&&(S.length>1||near(b))&&S.every(c=>c!==b&&clear(kind,b,c,x)))S.push(b);if(S.length<n)continue;const o=shuf(r,S),best=o.reduce((p,c)=>(c.v-p.v)*T[kind][3]>0?c:p);q={q:T[kind][2],o:o.map(t=>cap(t.n)),a:o.indexOf(best),why:size(best,kind),s:best.s};}}
+  if(q&&!used.has(q.q+q.o.join()))return used.add(q.q+q.o.join()),q;}
+ return null;}

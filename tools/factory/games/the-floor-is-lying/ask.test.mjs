@@ -1,0 +1,7 @@
+import{make,KINDS,LIST}from'./ask.js';import{SETS}from'../bigger-than-a-bus/things.js';let bad=0;const X=m=>{if(bad++<20)console.log('BAD',m);};
+for(const k in LIST)console.log(k,LIST[k].length,LIST[k].map(t=>t.n).join(' | '));let n=0;const tf={};
+for(const k of KINDS)for(const f of[2,3])for(const x of[1.2,1.6,2.2]){const ex=[];for(let s=1;s<1500;s++){const q=make(s*7+f,k,f,x);if(!q){X('none '+k+f+x);break;}n++;if(q.o.length!==f||new Set(q.o).size!==f||!(q.a>=0&&q.a<f)||!q.why||!q.s)X(JSON.stringify(q));if(q.q.length>95)X('long '+q.q);if(q.o.some(o=>o.length>34))X('long option '+q.o);if(f===2){tf[k]??=[0,0];tf[k][q.a]++;}if(/undefined|NaN| ,|\.\./.test(q.q+q.why+q.o))X(q.q+q.why);if(s%500===1&&x===1.6)ex.push(q.q+' ['+q.o+'] '+q.o[q.a]+' // '+q.why);
+ // work it out again from the numbers
+ if(!['cap','know'].includes(k)){const v=t=>LIST[k].find(z=>z.n.toLowerCase()===t.toLowerCase())?.v;if(f===3){const V=q.o.map(v);if(V.some(z=>z===undefined))X('who '+q.o);const w=k==='when'?Math.min(...V):Math.max(...V);if(V[q.a]!==w)X('wrong '+q.q+q.o);}else{const A=LIST[k].filter(t=>q.q.toLowerCase().includes(t.n.toLowerCase())).sort((a,b)=>q.q.toLowerCase().indexOf(a.n.toLowerCase())-q.q.toLowerCase().indexOf(b.n.toLowerCase()));if(A.length===2){const up=/taller|weighs more|faster|lives longer|after| longer|hotter|more /.test(q.q)&&!/less time/.test(q.q);if(((A[0].v>A[1].v)===up)!==(q.a===0))X('wrong '+q.q);}}}}
+ ex.forEach(e=>console.log('  ',e));}
+console.log(n,'questions; true/false',JSON.stringify(tf),'bad',bad);

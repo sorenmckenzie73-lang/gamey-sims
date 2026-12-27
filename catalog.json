@@ -14,6 +14,27 @@
  },
  "games": [
   {
+   "slug": "island-of-forty",
+   "title": "An Island of Forty",
+   "tagline": "Forty people on an island, and every one of them has got their own idea of what’s fair. You share it out, they vote on it, and then the light picks one of them. That’s who you are. 28 days, one pile of coconuts, no right answers.",
+   "category": "Brain games",
+   "tags": [
+    "politics",
+    "fairness",
+    "sharing",
+    "logic",
+    "puzzle",
+    "voting",
+    "justice",
+    "funny"
+   ],
+   "file": "island-of-forty.html",
+   "thumb": "covers/island-of-forty.jpg",
+   "free": "First minute free",
+   "date": "2026-12-27",
+   "short": "You don’t know who you’ll be"
+  },
+  {
    "slug": "nobody-checked",
    "title": "Nobody Checked",
    "tagline": "Everybody in the square’s got a story, and none of them match. One of them saw it. Ask who told them, follow the string back, and don’t print the Goose. 28 editions of a very small newspaper.",
@@ -1487,7 +1508,8 @@
   "one-bag": "gloss",
   "grandads-shed": "gloss",
   "sunday-league": "gloss",
-  "nobody-checked": "gloss"
+  "nobody-checked": "gloss",
+  "island-of-forty": "gloss"
  },
  "shelves": [
   {
@@ -1535,6 +1557,7 @@
    "name": "Puzzles",
    "line": "Simple rules, and a new one every day.",
    "games": [
+    "island-of-forty",
     "grandads-shed",
     "one-bag",
     "none-of-your-beeswax",
@@ -1616,6 +1639,7 @@
    "name": "Boards and battles",
    "line": "Think first, then do it.",
    "games": [
+    "island-of-forty",
     "harbour-at-midnight",
     "sunday-league",
     "bone-to-pick",
@@ -1688,6 +1712,7 @@
   }
  ],
  "star": [
+  "island-of-forty",
   "nobody-checked",
   "sunday-league",
   "grandads-shed",
@@ -1721,6 +1746,7 @@
   "near-miss"
  ],
  "flat": [
+  "island-of-forty",
   "nobody-checked",
   "sunday-league",
   "grandads-shed",

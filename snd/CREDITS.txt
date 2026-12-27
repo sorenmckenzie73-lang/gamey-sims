@@ -1,0 +1,73 @@
+The noises in What's That Racket?
+
+Every one is a cut from a recording its maker gave away for nothing (Creative Commons Zero, CC0) on freesound.org.
+They were found through the ESC-50 list of recordings put together by Karol J. Piczak. The people who recorded them:
+
+dog0.mp3: from "Dog barking at night (nice reflection).wav" by rickyjezz, http://www.freesound.org/people/rickyjezz/sounds/122104/
+dog1.mp3: from "Toupie1.mp3" by Pierre Grandjean, http://www.freesound.org/people/Pierre%20Grandjean/sounds/203128/
+rooster0.mp3: from "rooster_crows_outside.aif" by jsbarrett, http://www.freesound.org/people/jsbarrett/sounds/200339/
+rooster1.mp3: from "rooster_crows_inside.aif" by jsbarrett, http://www.freesound.org/people/jsbarrett/sounds/200334/
+pig0.mp3: from "Pigs in an intensive pigs farming, in Texas, USA." by felix.blume, http://www.freesound.org/people/felix.blume/sounds/208757/
+pig1.mp3: from "Pigs in a farm (10 pigs inside a French farm)" by felix.blume, http://www.freesound.org/people/felix.blume/sounds/166644/
+cow0.mp3: from "Cows mooing in a stockyard in St Joseph, Missouri, USA." by felix.blume, http://www.freesound.org/people/felix.blume/sounds/213915/
+cow1.mp3: from "Bulls and cows in a field in Missouri, USA." by felix.blume, http://www.freesound.org/people/felix.blume/sounds/202795/
+cat0.mp3: from "Cat meowing x5" by peridactyloptrix, http://www.freesound.org/people/peridactyloptrix/sounds/214759/
+cat1.mp3: from "MAD CAT !.wav" by temawas, http://www.freesound.org/people/temawas/sounds/133047/
+hen0.mp3: from "chicken_chatter.aif" by jsbarrett, http://www.freesound.org/people/jsbarrett/sounds/200330/
+hen1.mp3: from "chickensMS.wav" by leosalom, http://www.freesound.org/people/leosalom/sounds/234879/
+sheep0.mp3: from " A herd of sheep are bleating, some dogs are barking and the horses are neighing... in a field in patagonia (Tierra del Fuego, Argentina)" by felix.blume, http://www.freesound.org/people/felix.blume/sounds/197408/
+sheep1.mp3: from "A herd of sheep are bleating, some dogs are barking and the horses are neighing... in a field in patagonia (Tierra del Fuego, Argentina)." by felix.blume, http://www.freesound.org/people/felix.blume/sounds/140199/
+crow0.mp3: from "Crows_01.wav" by Q.K., http://www.freesound.org/people/Q.K./sounds/56233/
+crow1.mp3: from "ANML_M_Ext_Crows_Flock_Angry2.wav" by conleec, http://www.freesound.org/people/conleec/sounds/173865/
+baby0.mp3: from "babys crying.mp3" by winsx87, http://www.freesound.org/people/winsx87/sounds/152007/
+baby1.mp3: from "01 baby crying hard and long.wav" by PickleJones, http://www.freesound.org/people/PickleJones/sounds/151080/
+clap0.mp3: from "Polite Clapping with no Yelling" by dianadesim, http://www.freesound.org/people/dianadesim/sounds/130330/
+clap1.mp3: from "Clapping, Small audience, far away.wav" by issalcake, http://www.freesound.org/people/issalcake/sounds/115921/
+snore0.mp3: from "snoreing.mp3" by milton., http://www.freesound.org/people/milton./sounds/244459/
+snore1.mp3: from "snoring 04.01.11.wav" by toiletrolltube, http://www.freesound.org/people/toiletrolltube/sounds/183882/
+sneeze0.mp3: from "Sneeze AC 2.wav" by oldedgar, http://www.freesound.org/people/oldedgar/sounds/130978/
+sneeze1.mp3: from "Sneeze AC 1.wav" by oldedgar, http://www.freesound.org/people/oldedgar/sounds/130979/
+laugh0.mp3: from "FemaleLaughing.wav" by morningfrost, http://www.freesound.org/people/morningfrost/sounds/118487/
+laugh1.mp3: from "Laughing Man" by scottemoil, http://www.freesound.org/people/scottemoil/sounds/263775/
+steps0.mp3: from "Footsteps in Factory Hall on Wood and Concrete.wav" by RutgerMuller, http://www.freesound.org/people/RutgerMuller/sounds/155858/
+steps1.mp3: from "footsteps crunchy ice.wav" by lwdickens, http://www.freesound.org/people/lwdickens/sounds/263491/
+bells0.mp3: from "Church Bells.wav" by sarson, http://www.freesound.org/people/sarson/sounds/150364/
+bells1.mp3: from "Bells of St Alkelda's Church, Giggleswick, England.flac" by thaighaudio, http://www.freesound.org/people/thaighaudio/sounds/125825/
+alarm0.mp3: from "Alarm Clock's alarm on.wav" by PlayPauseAndRewind, http://www.freesound.org/people/PlayPauseAndRewind/sounds/120526/
+alarm1.mp3: from "alarm clock.wav" by ZyryTSounds, http://www.freesound.org/people/ZyryTSounds/sounds/219242/
+tick0.mp3: from "GB_wall.flac" by Zbylut, http://www.freesound.org/people/Zbylut/sounds/150363/
+tick1.mp3: from "mantelclock.wav" by photog123, http://www.freesound.org/people/photog123/sounds/198965/
+glass0.mp3: from "glass-shattering_02.ogg" by C_Rogers, http://www.freesound.org/people/C_Rogers/sounds/203374/
+glass1.mp3: from "glass-shattering_01.ogg" by C_Rogers, http://www.freesound.org/people/C_Rogers/sounds/203375/
+heli0.mp3: from "helicopters2.mp3" by mw_1984, http://www.freesound.org/people/mw_1984/sounds/37806/
+heli1.mp3: from "helicopter take off distance.wav" by bwav, http://www.freesound.org/people/bwav/sounds/68630/
+siren0.mp3: from "siren_short_low.wav" by UncleSigmund, http://www.freesound.org/people/UncleSigmund/sounds/117122/
+siren1.mp3: from "siren_low.wav" by UncleSigmund, http://www.freesound.org/people/UncleSigmund/sounds/117118/
+horn0.mp3: from "120216_02 car horn with vehicle noise (4).wav" by toiletrolltube, http://www.freesound.org/people/toiletrolltube/sounds/175856/
+horn1.mp3: from "car horn 4 - 26.3.11.wav" by toiletrolltube, http://www.freesound.org/people/toiletrolltube/sounds/179868/
+train0.mp3: from "Between two wagons on a train in Argentina" by felix.blume, http://www.freesound.org/people/felix.blume/sounds/165791/
+train1.mp3: from "Brussels Train Station (Gare de Schaerbeek). Train are passing by without stopping." by felix.blume, http://www.freesound.org/people/felix.blume/sounds/159445/
+bang0.mp3: from "Fireworks - explode and fizz.wav" by soundmary, http://www.freesound.org/people/soundmary/sounds/117615/
+bang1.mp3: from "Fireworks July 4, 2012" by daveincamas, http://www.freesound.org/people/daveincamas/sounds/160614/
+saw0.mp3: from "Woodshop sawing planing.wav" by BitsyMcNics, http://www.freesound.org/people/BitsyMcNics/sounds/251645/
+saw1.mp3: from "WoodSaw2.wav" by Pingel, http://www.freesound.org/people/Pingel/sounds/9887/
+knock0.mp3: from "door knock.wav" by semccab, http://www.freesound.org/people/semccab/sounds/154378/
+knock1.mp3: from "pukanie1.wav" by colo777, http://www.freesound.org/people/colo777/sounds/251426/
+type0.mp3: from "typing.wav" by krissyeliot, http://www.freesound.org/people/krissyeliot/sounds/125548/
+type1.mp3: from "Keyboard.wav" by bsumusictech, http://www.freesound.org/people/bsumusictech/sounds/62594/
+flush0.mp3: from "Toilet Flushed.wav" by RutgerMuller, http://www.freesound.org/people/RutgerMuller/sounds/51170/
+flush1.mp3: from "Toilet.wav" by Q.K., http://www.freesound.org/people/Q.K./sounds/56269/
+drip0.mp3: from "Water splash 2.wav" by Adam_N, http://www.freesound.org/people/Adam_N/sounds/164593/
+drip1.mp3: from "Water splash 3.wav" by Adam_N, http://www.freesound.org/people/Adam_N/sounds/164592/
+cricket0.mp3: from "Evening_crickets.wav" by adneonlux, http://www.freesound.org/people/adneonlux/sounds/195707/
+cricket1.mp3: from "emmentaler crickets.wav" by Zozzy, http://www.freesound.org/people/Zozzy/sounds/59102/
+thunder0.mp3: from "Lightening.wav" by chrscrwfrd18, http://www.freesound.org/people/chrscrwfrd18/sounds/156999/
+thunder1.mp3: from "20120720Thunder.wav" by daveincamas, http://www.freesound.org/people/daveincamas/sounds/161519/
+rain0.mp3: from "Wind and Sprinkling Rain" by asbestos bill, http://www.freesound.org/people/asbestos%20bill/sounds/181286/
+rain1.mp3: from "rain.wav" by aumguy, http://www.freesound.org/people/aumguy/sounds/180380/
+fly0.mp3: from "Foley Small Fly.WAV" by jamesrodavidson, http://www.freesound.org/people/jamesrodavidson/sounds/195517/
+fly1.mp3: from "Flies" by miklovan, http://www.freesound.org/people/miklovan/sounds/198278/
+brush0.mp3: from "brushing teeth" by edhutschek, http://www.freesound.org/people/edhutschek/sounds/218196/
+brush1.mp3: from "brushingteeth.mp3" by stomachache, http://www.freesound.org/people/stomachache/sounds/45641/
+birds0.mp3: from "bird chirps.wav" by keweldog, http://www.freesound.org/people/keweldog/sounds/181132/
+birds1.mp3: from "general birdsong.wav" by keweldog, http://www.freesound.org/people/keweldog/sounds/223127/

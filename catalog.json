@@ -14,6 +14,27 @@
  },
  "games": [
   {
+   "slug": "whats-that-racket",
+   "title": "What’s That Racket?",
+   "tagline": "It’s the middle of the night and everybody in the flats is making a noise. Listen at each window, work out what it is, and get their lights out. 28 nights, 34 real noises, knocks, tunes, and a goose who sings along.",
+   "category": "Brain games",
+   "tags": [
+    "quiz",
+    "sounds",
+    "listening",
+    "memory",
+    "music",
+    "focus",
+    "iq",
+    "funny"
+   ],
+   "file": "whats-that-racket.html",
+   "thumb": "covers/whats-that-racket.jpg",
+   "free": "First minute free",
+   "date": "2026-12-27",
+   "short": "What on earth’s making that noise?"
+  },
+  {
    "slug": "none-of-your-beeswax",
    "title": "None of Your Beeswax",
    "tagline": "A quiz on a honeycomb. Get one right and the cell fills with your honey. Join one side of the hive to the other before the bee does, through 28 hives and seven bees who all know different things.",
@@ -1333,7 +1354,8 @@
   "cough-it-up": "gloss",
   "its-not-the-camel": "gloss",
   "pack-it-in": "gloss",
-  "none-of-your-beeswax": "gloss"
+  "none-of-your-beeswax": "gloss",
+  "whats-that-racket": "gloss"
  },
  "shelves": [
   {
@@ -1358,6 +1380,7 @@
    "name": "Quizzes",
    "line": "Things to know, and lots of ways to be asked.",
    "games": [
+    "whats-that-racket",
     "none-of-your-beeswax",
     "pack-it-in",
     "its-not-the-camel",
@@ -1492,6 +1515,7 @@
    "name": "Memory and focus",
    "line": "Good practice at paying attention.",
    "games": [
+    "whats-that-racket",
     "the-loudest-thought",
     "go-on-then",
     "forgetful-ghost",
@@ -1521,6 +1545,7 @@
   }
  ],
  "star": [
+  "whats-that-racket",
   "none-of-your-beeswax",
   "pack-it-in",
   "its-not-the-camel",
@@ -1547,6 +1572,7 @@
   "near-miss"
  ],
  "flat": [
+  "whats-that-racket",
   "none-of-your-beeswax",
   "pack-it-in",
   "its-not-the-camel",

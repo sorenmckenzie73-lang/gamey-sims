@@ -8,7 +8,7 @@ const SAY={fast:{penguin:'A swimming penguin',falcon:'A diving falcon',earth:'Th
 const T={tall:['is taller than','is shorter than','Which is the tallest?',1],heavy:['weighs more than','weighs less than','Which is the heaviest?',1],fast:['is faster than','is slower than','Which is the fastest?',1],life:['usually lives longer than','usually lives for less time than','Which usually lives the longest?',1],when:['came along after','came along before','Which came along first?',-1],long:['is longer than','is shorter than','Which is the longest?',1],hot:['is hotter than','is cooler than','Which is the hottest?',1],many:['','','Which is there the most of?',1]};
 export const LIST={};for(const k of Object.keys(T))LIST[k]=SETS[k].L.filter(t=>!(OUT[k].test(t.id)||OUT[k].test(t.n))).map(t=>({...t,n:SAY[k]?.[Object.keys(SAY[k]).find(q=>t.id.includes(q)||t.n.toLowerCase().includes(q))]||t.n}));
 const CP=i=>FACT[i][0].replace(', D.C.',' DC');for(const k in LIST)LIST[k].sort((a,b)=>a.v-b.v);
-const CAPS=Object.keys(FACT).filter(i=>FACT[i][0]&&!FACT[i][0].includes(F[i].n)&&!F[i].n.includes(FACT[i][0])&&!['bj','za','ci','tz','mm'].includes(i));
+const CAPS=Object.keys(FACT).filter(i=>FACT[i][0]&&!FACT[i][0].includes(F[i].n)&&!F[i].n.includes(FACT[i][0])&&!['bj','za','ci','tz','mm','id','ch','ye'].includes(i));
 const size=(t,k)=>`${cap(t.n)}: ${t.say[0].toLowerCase()+t.say.slice(1)}${k==='hot'?' °C':''}.`,why2=(a,b,k)=>`${size(a,k)} ${size(b,k)}`;
 const TF=KNOW.filter(q=>q.tf),MC=KNOW.filter(q=>!q.tf&&!q.n&&q.w.length>1&&[q.r,...q.w].every(t=>t.length<=20)&&q.q.length<72&&!/which one.?s spelt|same backwards|LISTEN|shorter when/i.test(q.q));
 export const KINDS=[...Object.keys(T),'cap','know'];

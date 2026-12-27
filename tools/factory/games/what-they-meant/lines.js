@@ -1,0 +1,10 @@
+export const pick=(r,a)=>a[Math.floor(r*a.length)%a.length];
+export const OPEN=['Evening, everybody!','Who’s in?','Something’s cooking.'];
+export const YES=['Oh, you are good.','That’s the one.','How did you know?','Lovely.','Finally.','You remembered!'],GOOD=['You’re getting to know them.','You remembered!','No need to ask.'];
+export const MEANT=['That’s what they meant.','Now you know.','It never hurts to ask.'],AGAIN=['I just told you!','I’ve said this already.'];
+export const HUFF=['Forget it.','Doesn’t matter now.','I’ll go up, then.'],GONE=['Off they go.','That’s the door.'];
+export const NOPE=['Not that.','Hm. No.','Try asking.'];
+export const CHANGED=['I’ve changed, you know.','I’ve been thinking.','I’m a different person now.'];
+export const GOOSE=n=>[`They want ${n}. Trust me.`,`It’ll be ${n}. It always is.`,`I know them. It’s ${n}.`];
+export const SHOW=['Everybody’s happy. More or less.','Listen to that. Nobody’s slamming anything.'],WIN=['You asked. That’s all it was.','They’re not that hard, once you know them.'],LOSE='A lot of doors slammed tonight.';
+export const SAID={tea:'a cup of tea',hug:'a hug',hand:'a hand',peace:'to be left alone',sorry:'you to say sorry',joke:'a joke',sit:'somebody to talk to',biscuit:'a biscuit'};

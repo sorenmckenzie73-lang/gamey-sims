@@ -14,6 +14,27 @@
  },
  "games": [
   {
+   "slug": "what-they-meant",
+   "title": "What They Meant",
+   "tagline": "Gran says she’s fine. Dad says he’s fine. Neither of them’s fine, and they don’t want the same thing. Ask, remember, and get through 28 nights without anybody slamming a door.",
+   "category": "Brain games",
+   "tags": [
+    "memory",
+    "family",
+    "funny",
+    "relationships",
+    "parenting",
+    "listening",
+    "animals",
+    "communication"
+   ],
+   "file": "what-they-meant.html",
+   "thumb": "covers/what-they-meant.jpg",
+   "free": "First minute free",
+   "date": "2026-12-27",
+   "short": "“I’m fine,” said Gran."
+  },
+  {
    "slug": "do-it-badly",
    "title": "Do It Badly",
    "tagline": "There’s a parade on, and nobody can see over the wall. Pile up old tyres, cakes and tellies for them to stand on. It’ll be wonky. It only has to hold. 28 parades, eleven animals and one goose with opinions.",
@@ -1377,7 +1398,8 @@
   "pack-it-in": "gloss",
   "none-of-your-beeswax": "gloss",
   "whats-that-racket": "gloss",
-  "do-it-badly": "gloss"
+  "do-it-badly": "gloss",
+  "what-they-meant": "gloss"
  },
  "shelves": [
   {
@@ -1514,6 +1536,7 @@
    "name": "Learn something",
    "line": "Programming, design, the cloud, scams, chatbots, space, Spanish, money. All true.",
    "games": [
+    "what-they-meant",
     "do-it-badly",
     "flags-in-the-wash",
     "beat-the-goose",
@@ -1539,6 +1562,7 @@
    "name": "Memory and focus",
    "line": "Good practice at paying attention.",
    "games": [
+    "what-they-meant",
     "whats-that-racket",
     "the-loudest-thought",
     "go-on-then",
@@ -1570,6 +1594,7 @@
   }
  ],
  "star": [
+  "what-they-meant",
   "do-it-badly",
   "whats-that-racket",
   "none-of-your-beeswax",
@@ -1598,6 +1623,7 @@
   "near-miss"
  ],
  "flat": [
+  "what-they-meant",
   "do-it-badly",
   "whats-that-racket",
   "none-of-your-beeswax",

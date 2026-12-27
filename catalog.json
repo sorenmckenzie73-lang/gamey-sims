@@ -14,6 +14,27 @@
  },
  "games": [
   {
+   "slug": "the-band-cant-hear",
+   "title": "The Band Can’t Hear",
+   "tagline": "The band can’t hear each other, so somebody’s late, somebody’s flat, and the Cat’s fallen asleep on the piano. You’ve got the tape of how it should go. Pick them out by ear, put them right, and watch the whole place start jumping. If you can’t hear it, the sheet shows it in pictures.",
+   "category": "Puzzle",
+   "tags": [
+    "music",
+    "listening",
+    "rhythm",
+    "band",
+    "puzzle",
+    "animals",
+    "ear training",
+    "party"
+   ],
+   "file": "the-band-cant-hear.html",
+   "thumb": "covers/the-band-cant-hear.jpg",
+   "free": "First minute free",
+   "date": "2026-12-27",
+   "short": "Listen. Who’s off?"
+  },
+  {
    "slug": "one-of-these-is-mine",
    "title": "One of These Is Mine",
    "tagline": "Paint a picture, any way you like. Then the Goose hangs up a wall of copies, and every one of his has something wrong. Would you know your own work? Fruit, faces, farms and flying saucers, and every picture you get right goes in your gallery.",
@@ -1597,7 +1618,8 @@
   "both-banks": "gloss",
   "she-did-it-first": "gloss",
   "seven-front-doors": "gloss",
-  "one-of-these-is-mine": "gloss"
+  "one-of-these-is-mine": "gloss",
+  "the-band-cant-hear": "gloss"
  },
  "shelves": [
   {
@@ -1645,6 +1667,7 @@
    "name": "Puzzles",
    "line": "Simple rules, and a new one every day.",
    "games": [
+    "the-band-cant-hear",
     "one-of-these-is-mine",
     "seven-front-doors",
     "she-did-it-first",
@@ -1745,6 +1768,7 @@
    "name": "Learn something",
    "line": "Programming, design, the cloud, scams, chatbots, space, Spanish, money. All true.",
    "games": [
+    "the-band-cant-hear",
     "seven-front-doors",
     "she-did-it-first",
     "one-bag",
@@ -1774,6 +1798,7 @@
    "name": "Memory and focus",
    "line": "Good practice at paying attention.",
    "games": [
+    "the-band-cant-hear",
     "one-of-these-is-mine",
     "she-did-it-first",
     "what-they-meant",
@@ -1810,6 +1835,7 @@
   }
  ],
  "star": [
+  "the-band-cant-hear",
   "one-of-these-is-mine",
   "seven-front-doors",
   "she-did-it-first",
@@ -1848,6 +1874,7 @@
   "near-miss"
  ],
  "flat": [
+  "the-band-cant-hear",
   "one-of-these-is-mine",
   "seven-front-doors",
   "she-did-it-first",

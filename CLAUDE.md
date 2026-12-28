@@ -22,6 +22,7 @@ The owner had every game taken off the site. **Do not put a game on `main` unles
   - Clean sound: 48 kHz, almost no effects. Never put a pitch effect, heavy compression or reverb on him: that is what made him sound processed before.
   - Don't swap his voice for XTTS-v2: its licence forbids commercial use. Pocket TTS was tried (December 2026) and said "Brong!" for "Wrong!".
   - Write for the ear: under 20 words a sentence, no brackets, no abbreviations he'd have to guess, real punctuation. Short shouts ("Yes!") are fine alone.
+  - **Every game starts with his ready-made pack**: load `snd/volt/pack.js` and `volt.js`, call `v.react('start')`, `v.result(ok,{secs,close,stake})`, `v.react('last'|'won'|'lost'|'back')`. Then record the game's own lines on top (its story, its rules, its questions). The pack alone isn't enough for a finished game. `js/hello.js` is the button that lets him talk on a page.
   - He greets, reacts to how the player is doing (fast, slow, streak, near miss, wrong again) and has at least five lines for each moment, so nothing repeats in a sitting. Words on screen too, and a switch to turn him off. Two lines never overlap, and music drops while he talks.
 - **`mix`, `join`, `themes`**: two kinds that need each other, never two games glued side by side. Say in one line how the first changes the second.
 - **`full`**: the list the owner was shown. Every line of it must be true of the finished game.

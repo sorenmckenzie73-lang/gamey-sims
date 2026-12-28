@@ -1,0 +1,4 @@
+// a button that lets Volt talk: <button class="btn" data-volt="home0|words~home1|words">. Nothing plays until it is pressed.
+const s=document.currentScript?.src||document.querySelector('script[src*="hello.js"]').src;let a=null;
+for(const b of document.querySelectorAll('[data-volt]')){const L=b.dataset.volt.split('~').map(x=>x.split('|')),p=document.createElement('p');p.setAttribute('role','status');p.className='volt-says';p.hidden=true;b.after(p);b.hidden=false;let i=0,on=false;const was=b.textContent;
+ b.onclick=()=>{if(on){a.pause();on=false;b.textContent=was;return}const[f,t]=L[i++%L.length];a?.pause();a=new Audio(new URL('../snd/volt/'+f+'.mp3',s));on=true;b.textContent='Stop';p.textContent='Volt: “'+t+'”';p.hidden=false;const end=()=>{on=false;b.textContent=was};a.onended=a.onerror=end;a.play().catch(end)}}

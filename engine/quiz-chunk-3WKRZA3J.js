@@ -1,4 +1,4 @@
-import{z as e}from"./quiz-chunk-V3ITVTEP.js";var a=`# level|subject|question|right|wrong|wrong|wrong|afterwards
+import{z as e}from"./quiz-chunk-2VFNBSM6.js";var a=`# level|subject|question|right|wrong|wrong|wrong|afterwards
 1|space|Which planet has the famous rings?|Saturn|Mars|Venus|Mercury|They're mostly lumps of ice. Some are as small as sugar, some are as big as a house.
 1|space|What is the Sun?|A star|A planet|A moon|A comet|It's an ordinary star. It only looks special because it's ours.
 1|space|Which planet do we live on?|Earth|Mars|Jupiter|Neptune|Good. That's the hard one out of the way.

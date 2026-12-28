@@ -1,0 +1,38 @@
+# name | bpm | notes (letter octave, length in beats; r is a rest) | about when it's from | easy 1 to hard 4 | a word on it
+Twinkle, Twinkle, Little Star|116|C4:1 C4:1 G4:1 G4:1 A4:1 A4:1 G4:2 F4:1 F4:1 E4:1 E4:1 D4:1 D4:1 C4:2|1|The tune's French. The words are from an English poem called The Star.
+Happy Birthday|120|G4:.75 G4:.25 A4:1 G4:1 C5:1 B4:2 G4:.75 G4:.25 A4:1 G4:1 D5:1 C5:2 G4:.75 G4:.25 G5:1 E5:1 C5:1 B4:1 A4:2|1|It started as a song for saying good morning in school.
+Jingle Bells|168|E4:1 E4:1 E4:2 E4:1 E4:1 E4:2 E4:1 G4:1 C4:1.5 D4:.5 E4:4 F4:1 F4:1 F4:1.5 F4:.5 F4:1 E4:1 E4:1 E4:1|1|It came out in 1857, and it never says the word Christmas.
+Ode to Joy|126|E4:1 E4:1 F4:1 G4:1 G4:1 F4:1 E4:1 D4:1 C4:1 C4:1 D4:1 E4:1 E4:1.5 D4:.5 D4:2|2|It's from Beethoven's Ninth. He was deaf when he finished it.
+Frère Jacques|126|C4:1 D4:1 E4:1 C4:1 C4:1 D4:1 E4:1 C4:1 E4:1 F4:1 G4:2 E4:1 F4:1 G4:2 G4:.5 A4:.5 G4:.5 F4:.5 E4:1 C4:1|1|It's about a monk who's overslept.
+London Bridge|132|G4:1.5 A4:.5 G4:1 F4:1 E4:1 F4:1 G4:2 D4:1 E4:1 F4:2 E4:1 F4:1 G4:2 G4:1.5 A4:.5 G4:1 F4:1 E4:1 F4:1 G4:2|1|The bridge didn't really fall down. One of the old ones was sold to Arizona.
+Mary Had a Little Lamb|132|E4:1.5 D4:.5 C4:1 D4:1 E4:1 E4:1 E4:2 D4:1 D4:1 D4:2 E4:1 G4:1 G4:2|1|Edison said these words into his first recording machine.
+Row, Row, Row Your Boat|180|C4:1.5 C4:1.5 C4:1 D4:.5 E4:1.5 E4:1 D4:.5 E4:1 F4:.5 G4:3 C5:.5 C5:.5 C5:.5 G4:.5 G4:.5 G4:.5 E4:.5 E4:.5 E4:.5 C4:.5 C4:.5 C4:.5 G4:1 F4:.5 E4:1 D4:.5 C4:3|1|You can sing it as a round, with everybody starting at different times.
+Old MacDonald Had a Farm|144|C5:1 C5:1 C5:1 G4:1 A4:1 A4:1 G4:2 E5:1 E5:1 D5:1 D5:1 C5:3 G4:1 C5:1 C5:1 C5:1 G4:1 A4:1 A4:1 G4:2|1|With a moo moo here.
+Für Elise|150|E5:.5 D#5:.5 E5:.5 D#5:.5 E5:.5 B4:.5 D5:.5 C5:.5 A4:1.5 C4:.5 E4:.5 A4:.5 B4:1.5 E4:.5 G#4:.5 B4:.5 C5:1.5|2|Beethoven wrote it, and nobody's sure who Elise was.
+Beethoven's Fifth|120|r:.5 G4:.5 G4:.5 G4:.5 D#4:3 r:.5 F4:.5 F4:.5 F4:.5 D4:3.5 r:.5 G4:.5 G4:.5 G4:.5 D#4:.5 G#4:.5 G#4:.5 G#4:.5 G4:.5 D#5:.5 D#5:.5 D#5:.5 C5:2|2|Four notes, and everybody knows it.
+Here Comes the Bride|100|G4:1 C5:.75 C5:.25 C5:2 G4:1 D5:.75 B4:.25 C5:2 G4:1 C5:.75 F5:.25 F5:1 E5:.75 D5:.25 C5:1 B4:.75 C5:.25 D5:2|2|It's by Wagner, from an opera called Lohengrin.
+When the Saints Go Marching In|168|C4:1 E4:1 F4:1 G4:5 C4:1 E4:1 F4:1 G4:5 C4:1 E4:1 F4:1 G4:2 E4:2 C4:2 E4:2 D4:4|2|New Orleans made it famous.
+Auld Lang Syne|108|G4:1 C5:1.5 C5:.5 C5:1 E5:1 D5:1.5 C5:.5 D5:1 E5:1 C5:1.5 C5:.5 E5:1 G5:1 A5:3|2|Robert Burns wrote the words down in Scotland in 1788.
+Yankee Doodle|176|C5:1 C5:1 D5:1 E5:1 C5:1 E5:1 D5:2 C5:1 C5:1 D5:1 E5:1 C5:2 B4:2 C5:1 C5:1 D5:1 E5:1 F5:1 E5:1 D5:1 C5:1 B4:1 G4:1 A4:1 B4:1 C5:2 C5:2|2|He stuck a feather in his hat and called it macaroni.
+Oh! Susanna|176|C4:.5 D4:.5 E4:1 G4:1 G4:1.5 A4:.5 G4:1 E4:1 C4:1.5 D4:.5 E4:1 E4:1 D4:1 C4:1 D4:3|3|Stephen Foster wrote it in the 1840s.
+Amazing Grace|96|G4:1 C5:2 E5:.5 C5:.5 E5:2 D5:1 C5:2 A4:1 G4:2 G4:1 C5:2 E5:.5 C5:.5 E5:2 D5:1 G5:3|2|John Newton wrote the words in 1772.
+Greensleeves|132|A4:1 C5:2 D5:1 E5:1.5 F5:.5 E5:1 D5:2 B4:1 G4:1.5 A4:.5 B4:1 C5:2 A4:1 A4:1.5 G#4:.5 A4:1 B4:2 G#4:1 E4:2|3|It's over 400 years old. Shakespeare mentions it.
+We Wish You a Merry Christmas|168|G4:1 C5:1 C5:.5 D5:.5 C5:.5 B4:.5 A4:1 A4:1 A4:1 D5:1 D5:.5 E5:.5 D5:.5 C5:.5 B4:1 G4:1 G4:1 E5:1 E5:.5 F5:.5 E5:.5 D5:.5 C5:1 A4:1 G4:.5 G4:.5 A4:1 D5:1 B4:1 C5:2|1|They won't go until they get some figgy pudding.
+Silent Night|96|G4:1.5 A4:.5 G4:1 E4:3 G4:1.5 A4:.5 G4:1 E4:3 D5:2 D5:1 B4:3 C5:2 C5:1 G4:3|1|It was first sung in Austria in 1818.
+Pop Goes the Weasel|190|C4:1 C4:.5 D4:1 D4:.5 E4:.5 G4:.5 E4:.5 C4:1.5 C4:1 C4:.5 D4:1 D4:.5 E4:1.5 C4:1.5 C4:1 C4:.5 D4:1 D4:.5 E4:.5 G4:.5 E4:.5 C4:1.5 A4:1.5 D4:1 F4:.5 E4:1.5 C4:1.5|2|Nobody's quite sure what a weasel was, or why it popped.
+The Blue Danube|180|C4:1 C4:1 E4:1 G4:1 G4:2 G5:1 G5:2 E5:1 E5:2 C4:1 C4:1 E4:1 G4:1 G4:2 G5:1 G5:2 F5:1 F5:2|3|Johann Strauss wrote this waltz about a river in 1866.
+The William Tell Overture|150|G4:.25 G4:.25 G4:.5 G4:.25 G4:.25 G4:.5 G4:.25 G4:.25 C5:.5 D5:.5 E5:.5 G4:.25 G4:.25 G4:.5 G4:.25 G4:.25 C5:.5 E5:.25 E5:.25 D5:.5 B4:.5 G4:.5 G4:.25 G4:.25 G4:.5 G4:.25 G4:.25 G4:.5 G4:.25 G4:.25 C5:.5 D5:.5 E5:.5 C5:.25 E5:.25 G5:1.5|3|Rossini wrote it for an opera. Cowboys borrowed it later.
+The Can-Can|150|C5:2 D5:.5 F5:.5 E5:.5 D5:.5 G5:1 G5:1 G5:.5 A5:.5 E5:.5 F5:.5 D5:1 D5:1 D5:.5 F5:.5 E5:.5 D5:.5 C5:.5 C6:.5 B5:.5 A5:.5 G5:.5 F5:.5 E5:.5 D5:.5 C5:1|3|Offenbach called it the Infernal Galop.
+In the Hall of the Mountain King|138|A3:.5 B3:.5 C4:.5 D4:.5 E4:.5 C4:.5 E4:1 D#4:.5 B3:.5 D#4:1 D4:.5 A#3:.5 D4:1 A3:.5 B3:.5 C4:.5 D4:.5 E4:.5 C4:.5 E4:.5 A4:.5 G4:.5 E4:.5 C4:.5 E4:.5 G4:2|3|Grieg wrote it for a play. The king's a troll.
+Swan Lake|104|E5:2 A4:.5 B4:.5 C5:.5 D5:.5 E5:1.5 C5:.5 E5:1.5 C5:.5 E5:1.5 A4:.5 C5:.5 A4:.5 F4:.5 C5:.5 A4:2|3|Tchaikovsky's ballet. The first night didn't go well.
+Deck the Halls|152|G5:1.5 F5:.5 E5:1 D5:1 C5:1 D5:1 E5:1 C5:1 D5:.5 E5:.5 F5:.5 D5:.5 E5:1.5 D5:.5 C5:1 B4:1 C5:2|2|The tune's Welsh, and hundreds of years old.
+Camptown Races|160|G4:1 G4:1 E4:1 G4:1 A4:1 G4:1 E4:2 E4:1 D4:3 E4:1 D4:3 G4:1 G4:1 E4:1 G4:1 A4:1 G4:1 E4:2 D4:1 E4:1 D4:1 C4:3|4|Doo dah, doo dah.
+My Bonnie Lies over the Ocean|152|G4:1 E5:1 D5:1 C5:1 D5:1 C5:1 A4:1 G4:1 E4:4 G4:1 E5:1 D5:1 C5:1 C5:1 B4:1 C5:1 D5:4|3|It's an old Scottish song.
+This Old Man|152|G4:1 E4:1 G4:2 G4:1 E4:1 G4:2 A4:1 G4:1 F4:1 E4:1 D4:1 E4:1 F4:2 E4:.5 F4:.5 G4:1 C4:1 C4:1 C4:1 D4:.5 E4:.5 F4:.5 G4:.5|2|Knick knack paddywhack, give a dog a bone.
+Brahms' Lullaby|92|E4:.5 E4:.5 G4:2 E4:.5 E4:.5 G4:2 E4:.5 G4:.5 C5:1 B4:1 A4:1 A4:1 G4:1 D4:.5 E4:.5 F4:1 D4:1 D4:.5 E4:.5 F4:2|2|He wrote it for a friend who'd just had a baby.
+La Cucaracha|150|C4:.5 C4:.5 C4:.5 F4:1.5 A4:1 C4:.5 C4:.5 C4:.5 F4:1.5 A4:2 F4:1 F4:.5 E4:.5 E4:.5 D4:.5 D4:.5 C4:1.5|3|It's about a cockroach.
+Take Me Out to the Ball Game|184|C4:2 C5:1 A4:1 G4:1 E4:1 G4:3 D4:3 C4:2 C5:1 A4:1 G4:1 E4:1 G4:5|3|It's from 1908, and the man who wrote the words had never been to a game.
+The Entertainer|152|D5:.5 D#5:.5 E5:.5 C6:1 E5:.5 C6:1 E5:.5 C6:2.5 C6:.5 D6:.5 D#6:.5 E6:.5 C6:.5 D6:.5 E6:1 B5:.5 D6:1 C6:2|3|Scott Joplin, 1902.
+Joy to the World|126|C5:1 B4:.75 A4:.25 G4:1.5 F4:.5 E4:1 D4:1 C4:1.5 G4:.5 A4:1.5 A4:.5 B4:1.5 B4:.5 C5:2|2|The words were written in 1719.
+Daisy Bell|184|G5:3 E5:3 C5:3 G4:3 A4:1 B4:1 C5:1 A4:2 C5:1 G4:4|4|In 1961 it was the first song a computer sang.
+Scarborough Fair|126|A4:2 A4:1 E5:1 E5:1 E5:1 B4:1.5 C5:.5 B4:1 A4:3 E5:1 G5:1 A5:2 G5:1 E5:1 F#5:1 D5:1 E5:4|4|Parsley, sage, rosemary and thyme.

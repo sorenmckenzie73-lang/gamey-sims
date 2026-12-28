@@ -1,7 +1,7 @@
 // node build.mjs [slug...]  bundles each quiz to the site: engine/quiz-SLUG.js and SLUG.html
-import{build}from'esbuild';import fs from'fs';const SITE=process.env.SITE||new URL('../../',import.meta.url).pathname,all=fs.readdirSync('src/games').filter(f=>f.endsWith('.js')).map(f=>f.slice(0,-3)),want=process.argv.slice(2).length?process.argv.slice(2):all,INFO=JSON.parse(fs.readFileSync('games.json','utf8'));
+import{build}from'esbuild';import fs from'fs';const SITE=process.env.SITE||'/home/claude/calm/site/',all=fs.readdirSync('src/games').filter(f=>f.endsWith('.js')).map(f=>f.slice(0,-3)),want=process.argv.slice(2).length?process.argv.slice(2):all,INFO=JSON.parse(fs.readFileSync('games.json','utf8'));
 const have=fs.existsSync('voice')?fs.readdirSync('voice').filter(f=>/^\w+\.mp3$/.test(f)):[];fs.writeFileSync('src/voiced.js','export const VOICED='+JSON.stringify(have.map(f=>f.slice(0,-4)))+';\n');
-fs.mkdirSync(SITE+'snd/voice',{recursive:true});for(const f of have)if(!fs.existsSync(SITE+'snd/voice/'+f))fs.copyFileSync('voice/'+f,SITE+'snd/voice/'+f);
+fs.mkdirSync(SITE+'vid/how',{recursive:true});fs.writeFileSync('src/how.js','export const HOWV='+JSON.stringify(fs.readdirSync(SITE+'vid/how').filter(f=>/\.mp4$/.test(f)).map(f=>f.slice(0,-4)))+';\n');fs.mkdirSync(SITE+'snd/voice',{recursive:true});for(const f of have)if(!fs.existsSync(SITE+'snd/voice/'+f))fs.copyFileSync('voice/'+f,SITE+'snd/voice/'+f);
 const base=fs.readFileSync('src/base.css','utf8')+fs.readFileSync('src/gloss.css','utf8');fs.writeFileSync(SITE+'css/quiz.css',(await build({stdin:{contents:base,loader:'css'},minify:true,write:false})).outputFiles[0].text);
 const U=JSON.parse(fs.readFileSync(SITE+'catalog.json','utf8')).site.url,H=fs.readFileSync(SITE+'tools/game.html','utf8');
 for(const f of fs.readdirSync(SITE+'engine'))if(/^quiz-/.test(f))fs.rmSync(SITE+'engine/'+f);

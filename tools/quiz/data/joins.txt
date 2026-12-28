@@ -1,0 +1,84 @@
+Sunflower|Sun|Tulip|1
+Football|Foot|Soccer ball|1
+Snowman|Snowflake|Man|1
+Butterfly|Butter|Fly|1
+Starfish|Star|Fish|1
+Cupcake|Teacup without handle|Birthday cake|1
+Handbag|Raised hand|Shopping bags|1
+Horseshoe|Horse|Mans shoe|1
+Raincoat|Cloud with rain|Coat|1
+Sunglasses|Sun|Glasses|1
+Snowball|Snowflake|Soccer ball|1
+Doorbell|Door|Bell|1
+Fireman|Fire|Man|1
+School bus|School|Bus|1
+Hot dog|Hot face|Dog|1
+Treehouse|Deciduous tree|House|1
+Basketball|Basket|Volleyball|1
+Rainbow|Cloud with rain|Ribbon|2
+Teapot|Teacup without handle|Pot of food|1
+Jellyfish|Custard|Fish|2
+Toothbrush|Tooth|Paintbrush|1
+Bookworm|Books|Worm|1
+Eyeball|Eye|Soccer ball|1
+Cowboy|Cow|Boy|1
+Ladybird|Woman|Bird|1
+Firefly|Fire|Fly|1
+Dragonfly|Dragon face|Fly|1
+Houseboat|House|Sailboat|2
+Lighthouse|Light bulb|House|1
+Greenhouse|Green circle|House|2
+Doghouse|Dog|House|1
+Honeymoon|Honey pot|Crescent moon|2
+Peanut|Pea pod|Nut and bolt|2
+Catfish|Cat|Fish|1
+Earring|Ear|Ring|1
+Eggplant|Egg|Potted plant|2
+Pancake|Cooking|Birthday cake|2
+Keyhole|Key|Hole|1
+Manhole|Man|Hole|2
+Cookbook|Cook|Closed book|2
+Notebook|Musical note|Closed book|2
+Bookcase|Books|Briefcase|2
+Armchair|Flexed biceps|Chair|2
+Wheelchair|Wheel|Chair|1
+Toothpick|Tooth|Pick|2
+Tooth fairy|Tooth|Person fairy|2
+Crab apple|Crab|Red apple|2
+Foxglove|Fox|Gloves|2
+Eggcup|Egg|Teacup without handle|1
+Teaspoon|Teacup without handle|Spoon|1
+Bow tie|Ribbon|Necktie|1
+Penknife|Pen|Kitchen knife|2
+Pineapple|Evergreen tree|Red apple|2
+Piggy bank|Pig|Bank|1
+Banknote|Bank|Musical note|2
+Key ring|Key|Ring|1
+Cowbell|Cow|Bell|1
+Bluebell|Blue circle|Bell|2
+Buttercup|Butter|Teacup without handle|2
+Raindrop|Cloud with rain|Droplet|1
+Rock star|Rock|Star|1
+Seahorse|Water wave|Horse|1
+Seashell|Water wave|Spiral shell|1
+Watermelon|Droplet|Melon|2
+Bed bug|Bed|Beetle|1
+Sun hat|Sun|Womans hat|1
+Moonlight|Crescent moon|Light bulb|2
+Starlight|Star|Light bulb|2
+Horsefly|Horse|Fly|2
+Cheeseburger|Cheese wedge|Hamburger|1
+Bus stop|Bus|Stop sign|1
+Snowshoe|Snowflake|Mans shoe|2
+Milkman|Glass of milk|Man|2
+Earphone|Ear|Mobile phone|1
+Firewood|Fire|Wood|1
+Fish and chips|Fish|French fries|1
+Fingerprint|Index pointing up|Footprints|2
+Sandcastle|Desert|Castle|2
+Ice cube|Ice|Game die|3
+Swordfish|Dagger|Fish|2
+Bulldog|Ox|Dog|2
+Spaceman|Milky way|Man|2
+Boxing ring|Boxing glove|Ring|2
+Crown jewels|Crown|Gem stone|3

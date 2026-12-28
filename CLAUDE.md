@@ -102,7 +102,16 @@ Every game page gets a Record button from `js/pass.js` (source in the shared pas
 
 ## The quiz games (tools/quiz)
 
-Ten games on one engine: top-floor, six-down, goose-on-the-loose, pull-the-other-one, on-the-line, near-enough, wish-you-were-here, name-the-lot, odd-socks, what-am-i. Volt hosts them all.
+Ten talking games on one engine: top-floor, six-down, goose-on-the-loose, pull-the-other-one, on-the-line, near-enough, wish-you-were-here, name-the-lot, odd-socks, what-am-i. Volt hosts them all.
+
+Ten more have **no talking**: hurry-up, zoomed-in, whose-shadow, odd-duck, flag-day, put-it-together, gone-missing, this-or-that, name-that-tune, how-many. They run on `src/show.js` on top of core.js:
+
+- `paint()` draws the whole round on one canvas (question, clock, picture, answers) for any shape of screen, with real see-through buttons on top. The same drawing makes the videos, so what you see is what you film.
+- `src/film.js` is the **Make a video** button: tall 1080x1920 or wide 1920x1080. Words keep clear of the parts YouTube Shorts and TikTok cover. `src/band.js` is the music and noises. Volt never speaks in these.
+- Words may never be small, faint or cut off. `python3 test/film_check.py` measures every word in every video; `test/play.py` measures them in play on six screens.
+- `python3 film.py SLUG tall|wide N OUT.mp4` makes a finished video on a machine with no screen.
+- Pictures: `gen_pics.py` (Fluent emoji, MIT) to `img/big` and `img/svg`. Flags: flag-icons (MIT) in `img/flags`. Tunes in `data/tunes.txt` are all old enough to be free.
+- **Every game has a how to play video**: `howto.json` has the words, `tut_voice.py` records Volt for the talking ones, `tut.py SLUG` films the real game with a robot and a hand. They live in `vid/how` and show in How to play and on `how-to-play.html`. A new game needs one.
 
 - `cd tools/quiz && npm i && node build.mjs` writes `engine/quiz-*.js`, the ten pages, `css/quiz.css` and the voices, then runs `tools/build.mjs`. Never edit those by hand.
 - `src/core.js`: clock, saves, sound, Volt, controls, menus. `src/games/*.js`: the rules. `src/places/*.js`: the 3D place for each game. `src/toy.js`: the toy box (houses, trees, badger, hen, goose, camera). `src/three/`: the lit look, with a fallback for machines with no graphics chip. `src/gloss.css`: moulded buttons and boards.

@@ -27,3 +27,5 @@
 @media(prefers-reduced-transparency:reduce){.q-over{backdrop-filter:none}}
 /* the free minute sits in the middle at the top. on a phone it gets a row to itself */
 .slim.q-app .q-stage{inset:104px 0 0 0}.low.q-app .q-lv{max-width:190px;font-size:16px}.low.q-app .q-slot small{display:none}.low .tf-l,.low .gl-b{display:none}
+/* the how to play video sits next to the words, or over them on a phone */
+.q-hb.q-hb{width:min(860px,100%)}.q-how{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:start}.q-vid video{display:block;height:min(66vh,600px);width:auto;aspect-ratio:9/16;border-radius:18px;background:#1d1530;box-shadow:0 0 0 5px var(--rim),0 8px 18px #0005}.slim .q-how{grid-template-columns:1fr}.slim .q-vid video{height:auto;width:min(62vw,270px);margin:0 auto}.low .q-vid video{height:64vh}

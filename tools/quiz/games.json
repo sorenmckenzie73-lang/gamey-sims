@@ -1,10 +1,276 @@
-{"top-floor":{"title":"Top Floor","short":"15 questions up the side of a building","tag":"Fifteen questions, fifteen floors and one rope. Get them right and your window cleaner’s cradle goes up. Get one wrong and it doesn’t.","cat":"Quiz","tags":["quiz","trivia","general knowledge","ladder","questions","game show"]},
-"six-down":{"title":"Six Down","short":"Buzz before the badger does","tag":"Six subjects, thirty clues and two rivals who’d like your chair. Buzz in first, get it right, and bet what you dare on the last one.","cat":"Quiz","tags":["quiz","trivia","buzzer","clue board","categories","game show"]},
-"goose-on-the-loose":{"title":"Goose on the Loose","short":"You’ve got his sandwich. Run.","tag":"You’ve got the Goose’s sandwich, and he’d like it back. Every right answer’s a step. Every wrong one, you trip.","cat":"Quiz","tags":["quiz","quick","chase","trivia","fast","goose"]},
-"pull-the-other-one":{"title":"Pull the Other One","short":"True, or is he pulling your leg?","tag":"Volt tells you something. It’s true, or it’s rubbish. Say which, say how sure you are, and watch your leg.","cat":"Quiz","tags":["true or false","facts","quiz","myths","trivia"]},
-"on-the-line":{"title":"On the Line","short":"Peg everything out in order","tag":"It’s washing day. Peg things on the line in the right order: oldest first, smallest first, hottest last. Three in the mud and you’re done.","cat":"Quiz","tags":["order","timeline","history","sorting","quiz"]},
-"near-enough":{"title":"Near Enough","short":"Nobody knows. Get closest.","tag":"How many steps are there up the Eiffel Tower? You don’t have to know. You only have to get closer than the badger, and there’s pie in it.","cat":"Quiz","tags":["guess","numbers","estimate","quiz","closest"]},
-"wish-you-were-here":{"title":"Wish You Were Here","short":"Where in the world is Volt?","tag":"Volt’s been away, and he’s sent you 80 postcards. Read what he wrote, and stick a pin in the map where he was.","cat":"Quiz","tags":["map","geography","world","places","quiz"]},
-"name-the-lot":{"title":"Name the Lot","short":"How many can you type?","tag":"All the planets. All the parishes of Jamaica. Every country in Africa. Pull out a drawer and type until it’s full.","cat":"Quiz","tags":["typing","lists","countries","memory","quiz"]},
-"odd-socks":{"title":"Odd Socks","short":"16 socks. They go in fours.","tag":"Sixteen socks with a word on each. They go together in fours, but some could go in two drawers. Work out who belongs with who.","cat":"Quiz","tags":["words","groups","connections","puzzle","quiz"]},
-"what-am-i":{"title":"What Am I?","short":"Five clues. Guess on the first.","tag":"There’s something behind the curtain. It gives you five clues, and the sooner you guess, the more it’s worth.","cat":"Quiz","tags":["riddles","clues","guess","animals","quiz"]}}
+{
+"top-floor": {
+"title": "Top Floor",
+"short": "15 questions up the side of a building",
+"tag": "Fifteen questions, fifteen floors and one rope. Get them right and your window cleaner’s cradle goes up. Get one wrong and it doesn’t.",
+"cat": "Quiz",
+"tags": [
+"quiz",
+"trivia",
+"general knowledge",
+"ladder",
+"questions",
+"game show"
+]
+},
+"six-down": {
+"title": "Six Down",
+"short": "Buzz before the badger does",
+"tag": "Six subjects, thirty clues and two rivals who’d like your chair. Buzz in first, get it right, and bet what you dare on the last one.",
+"cat": "Quiz",
+"tags": [
+"quiz",
+"trivia",
+"buzzer",
+"clue board",
+"categories",
+"game show"
+]
+},
+"goose-on-the-loose": {
+"title": "Goose on the Loose",
+"short": "You’ve got his sandwich. Run.",
+"tag": "You’ve got the Goose’s sandwich, and he’d like it back. Every right answer’s a step. Every wrong one, you trip.",
+"cat": "Quiz",
+"tags": [
+"quiz",
+"quick",
+"chase",
+"trivia",
+"fast",
+"goose"
+]
+},
+"pull-the-other-one": {
+"title": "Pull the Other One",
+"short": "True, or is he pulling your leg?",
+"tag": "Volt tells you something. It’s true, or it’s rubbish. Say which, say how sure you are, and watch your leg.",
+"cat": "Quiz",
+"tags": [
+"true or false",
+"facts",
+"quiz",
+"myths",
+"trivia"
+]
+},
+"on-the-line": {
+"title": "On the Line",
+"short": "Peg everything out in order",
+"tag": "It’s washing day. Peg things on the line in the right order: oldest first, smallest first, hottest last. Three in the mud and you’re done.",
+"cat": "Quiz",
+"tags": [
+"order",
+"timeline",
+"history",
+"sorting",
+"quiz"
+]
+},
+"near-enough": {
+"title": "Near Enough",
+"short": "Nobody knows. Get closest.",
+"tag": "How many steps are there up the Eiffel Tower? You don’t have to know. You only have to get closer than the badger, and there’s pie in it.",
+"cat": "Quiz",
+"tags": [
+"guess",
+"numbers",
+"estimate",
+"quiz",
+"closest"
+]
+},
+"wish-you-were-here": {
+"title": "Wish You Were Here",
+"short": "Where in the world is Volt?",
+"tag": "Volt’s been away, and he’s sent you 80 postcards. Read what he wrote, and stick a pin in the map where he was.",
+"cat": "Quiz",
+"tags": [
+"map",
+"geography",
+"world",
+"places",
+"quiz"
+]
+},
+"name-the-lot": {
+"title": "Name the Lot",
+"short": "How many can you type?",
+"tag": "All the planets. All the parishes of Jamaica. Every country in Africa. Pull out a drawer and type until it’s full.",
+"cat": "Quiz",
+"tags": [
+"typing",
+"lists",
+"countries",
+"memory",
+"quiz"
+]
+},
+"odd-socks": {
+"title": "Odd Socks",
+"short": "16 socks. They go in fours.",
+"tag": "Sixteen socks with a word on each. They go together in fours, but some could go in two drawers. Work out who belongs with who.",
+"cat": "Quiz",
+"tags": [
+"words",
+"groups",
+"connections",
+"puzzle",
+"quiz"
+]
+},
+"what-am-i": {
+"title": "What Am I?",
+"short": "Five clues. Guess on the first.",
+"tag": "There’s something behind the curtain. It gives you five clues, and the sooner you guess, the more it’s worth.",
+"cat": "Quiz",
+"tags": [
+"riddles",
+"clues",
+"guess",
+"animals",
+"quiz"
+]
+},
+"hurry-up": {
+"title": "Hurry Up!",
+"short": "Quick questions against a very loud clock",
+"tag": "Ten seconds a question, then six. No talking, just the clock. Play it, or turn it into a Short.",
+"cat": "Quiz",
+"tags": [
+"quiz",
+"no talking",
+"make a video",
+"quick",
+"trivia",
+"general knowledge",
+"clock"
+]
+},
+"zoomed-in": {
+"title": "Zoomed In",
+"short": "What is it, from much too close?",
+"tag": "A picture starts far too close and slowly backs away. Say what it is before it gets easy.",
+"cat": "Quiz",
+"tags": [
+"quiz",
+"no talking",
+"make a video",
+"pictures",
+"close up",
+"guess"
+]
+},
+"whose-shadow": {
+"title": "Whose Shadow?",
+"short": "Name the thing from its shadow",
+"tag": "Something’s thrown a shadow on the wall. Work out what it was before the lights come on.",
+"cat": "Quiz",
+"tags": [
+"quiz",
+"no talking",
+"make a video",
+"shadows",
+"pictures",
+"guess"
+]
+},
+"odd-duck": {
+"title": "The Odd Duck",
+"short": "Spot the one that’s different",
+"tag": "They’re all the same, except one. Find it before the clock does.",
+"cat": "Quiz",
+"tags": [
+"quiz",
+"no talking",
+"make a video",
+"spot the difference",
+"odd one out",
+"eyes"
+]
+},
+"flag-day": {
+"title": "Flag Day",
+"short": "187 flags. Whose are they?",
+"tag": "A flag goes up and you name the country. It starts easy and ends with ones hardly anybody knows.",
+"cat": "Quiz",
+"tags": [
+"quiz",
+"no talking",
+"make a video",
+"flags",
+"countries",
+"geography"
+]
+},
+"put-it-together": {
+"title": "Put It Together",
+"short": "Two pictures make one word",
+"tag": "Star, then fish. Starfish. Two pictures go together to make a word, and you work out which.",
+"cat": "Quiz",
+"tags": [
+"quiz",
+"no talking",
+"make a video",
+"words",
+"pictures",
+"rebus"
+]
+},
+"gone-missing": {
+"title": "Gone Missing",
+"short": "What’s been taken off the tray?",
+"tag": "Have a good look at the tray. The lid goes down, it comes up, and something’s gone.",
+"cat": "Quiz",
+"tags": [
+"quiz",
+"no talking",
+"make a video",
+"memory",
+"remember",
+"pictures"
+]
+},
+"this-or-that": {
+"title": "This or That",
+"short": "Bigger, faster, older? Pick one",
+"tag": "Two things get in the ring. Which is heavier? Which came first? Pick a corner.",
+"cat": "Quiz",
+"tags": [
+"quiz",
+"no talking",
+"make a video",
+"compare",
+"facts",
+"which is bigger"
+]
+},
+"name-that-tune": {
+"title": "Name That Tune",
+"short": "Famous old tunes on a gramophone",
+"tag": "A tune plays and you name it. Nursery rhymes, carols, Beethoven, and a cockroach.",
+"cat": "Quiz",
+"tags": [
+"quiz",
+"no talking",
+"make a video",
+"music",
+"songs",
+"tunes"
+]
+},
+"how-many": {
+"title": "How Many?",
+"short": "Count them before they go",
+"tag": "They pop up for three seconds. How many were there?",
+"cat": "Quiz",
+"tags": [
+"quiz",
+"no talking",
+"make a video",
+"counting",
+"numbers",
+"quick"
+]
+}
+}

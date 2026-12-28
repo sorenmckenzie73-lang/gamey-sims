@@ -1,0 +1,1 @@
+var i=(a,o,c,{at:s=[0,1.5,0],from:p=[.1,.24,1],w:e=8,h:n=5,out:r=1.35})=>{let t=c&&!o.menu&&!o.film;a.look({at:s,from:p,w:t?e*r:e,h:t?n*r:n,area:t?[0,0,1,1]:o.area,fov:28})},h=a=>(performance.now()-(a.at||0))/1e3,f=a=>{let o=h(a);return a.hit>0&&o<1.1?Math.abs(Math.sin(o*8.5))*(1.1-o):0};export{i as a,h as b,f as c};

@@ -195,6 +195,197 @@
    "free": "First minute free",
    "date": "2026-12-28",
    "short": "True, or is he pulling your leg?"
+  },
+  {
+   "slug": "hurry-up",
+   "title": "Hurry Up!",
+   "tagline": "Ten seconds a question, then six. No talking, just the clock. Play it, or turn it into a Short.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "no talking",
+    "make a video",
+    "quick",
+    "trivia",
+    "general knowledge",
+    "clock"
+   ],
+   "file": "hurry-up.html",
+   "thumb": "covers/hurry-up.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Quick questions against a very loud clock"
+  },
+  {
+   "slug": "zoomed-in",
+   "title": "Zoomed In",
+   "tagline": "A picture starts far too close and slowly backs away. Say what it is before it gets easy.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "no talking",
+    "make a video",
+    "pictures",
+    "close up",
+    "guess"
+   ],
+   "file": "zoomed-in.html",
+   "thumb": "covers/zoomed-in.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "What is it, from much too close?"
+  },
+  {
+   "slug": "whose-shadow",
+   "title": "Whose Shadow?",
+   "tagline": "Something’s thrown a shadow on the wall. Work out what it was before the lights come on.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "no talking",
+    "make a video",
+    "shadows",
+    "pictures",
+    "guess"
+   ],
+   "file": "whose-shadow.html",
+   "thumb": "covers/whose-shadow.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Name the thing from its shadow"
+  },
+  {
+   "slug": "odd-duck",
+   "title": "The Odd Duck",
+   "tagline": "They’re all the same, except one. Find it before the clock does.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "no talking",
+    "make a video",
+    "spot the difference",
+    "odd one out",
+    "eyes"
+   ],
+   "file": "odd-duck.html",
+   "thumb": "covers/odd-duck.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Spot the one that’s different"
+  },
+  {
+   "slug": "flag-day",
+   "title": "Flag Day",
+   "tagline": "A flag goes up and you name the country. It starts easy and ends with ones hardly anybody knows.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "no talking",
+    "make a video",
+    "flags",
+    "countries",
+    "geography"
+   ],
+   "file": "flag-day.html",
+   "thumb": "covers/flag-day.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "187 flags. Whose are they?"
+  },
+  {
+   "slug": "put-it-together",
+   "title": "Put It Together",
+   "tagline": "Star, then fish. Starfish. Two pictures go together to make a word, and you work out which.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "no talking",
+    "make a video",
+    "words",
+    "pictures",
+    "rebus"
+   ],
+   "file": "put-it-together.html",
+   "thumb": "covers/put-it-together.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Two pictures make one word"
+  },
+  {
+   "slug": "gone-missing",
+   "title": "Gone Missing",
+   "tagline": "Have a good look at the tray. The lid goes down, it comes up, and something’s gone.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "no talking",
+    "make a video",
+    "memory",
+    "remember",
+    "pictures"
+   ],
+   "file": "gone-missing.html",
+   "thumb": "covers/gone-missing.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "What’s been taken off the tray?"
+  },
+  {
+   "slug": "this-or-that",
+   "title": "This or That",
+   "tagline": "Two things get in the ring. Which is heavier? Which came first? Pick a corner.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "no talking",
+    "make a video",
+    "compare",
+    "facts",
+    "which is bigger"
+   ],
+   "file": "this-or-that.html",
+   "thumb": "covers/this-or-that.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Bigger, faster, older? Pick one"
+  },
+  {
+   "slug": "name-that-tune",
+   "title": "Name That Tune",
+   "tagline": "A tune plays and you name it. Nursery rhymes, carols, Beethoven, and a cockroach.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "no talking",
+    "make a video",
+    "music",
+    "songs",
+    "tunes"
+   ],
+   "file": "name-that-tune.html",
+   "thumb": "covers/name-that-tune.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Famous old tunes on a gramophone"
+  },
+  {
+   "slug": "how-many",
+   "title": "How Many?",
+   "tagline": "They pop up for three seconds. How many were there?",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "no talking",
+    "make a video",
+    "counting",
+    "numbers",
+    "quick"
+   ],
+   "file": "how-many.html",
+   "thumb": "covers/how-many.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Count them before they go"
   }
  ],
  "next": null,
@@ -272,8 +463,18 @@
  },
  "note": "Factory games come from g/*.json and get their page, card and place on the home page by themselves. \"games\" here lists only the hand-made ones. \"front\" orders the first cards.",
  "front": [
+  "six-down",
+  "near-enough",
+  "what-am-i",
+  "name-the-lot",
   "on-the-line",
-  "pull-the-other-one"
+  "pull-the-other-one",
+  "whose-shadow",
+  "odd-duck",
+  "put-it-together",
+  "gone-missing",
+  "name-that-tune",
+  "how-many"
  ],
  "skins": {},
  "shelves": [
@@ -282,6 +483,23 @@
    "name": "Mysteries",
    "line": "Something’s going on. Work out what.",
    "games": []
+  },
+  {
+   "id": "notalk",
+   "name": "No talking",
+   "line": "Music, pictures and big bold words. Play them with the sound off, or turn them into videos.",
+   "games": [
+    "hurry-up",
+    "zoomed-in",
+    "whose-shadow",
+    "odd-duck",
+    "flag-day",
+    "put-it-together",
+    "gone-missing",
+    "this-or-that",
+    "name-that-tune",
+    "how-many"
+   ]
   },
   {
    "id": "quizzes",
@@ -297,7 +515,11 @@
     "what-am-i",
     "name-the-lot",
     "on-the-line",
-    "pull-the-other-one"
+    "pull-the-other-one",
+    "hurry-up",
+    "flag-day",
+    "name-that-tune",
+    "this-or-that"
    ]
   },
   {
@@ -307,7 +529,10 @@
    "games": [
     "odd-socks",
     "what-am-i",
-    "on-the-line"
+    "on-the-line",
+    "put-it-together",
+    "zoomed-in",
+    "whose-shadow"
    ]
   },
   {
@@ -317,7 +542,10 @@
    "games": [
     "goose-on-the-loose",
     "six-down",
-    "top-floor"
+    "top-floor",
+    "hurry-up",
+    "how-many",
+    "odd-duck"
    ]
   },
   {
@@ -347,14 +575,21 @@
     "near-enough",
     "on-the-line",
     "name-the-lot",
-    "pull-the-other-one"
+    "pull-the-other-one",
+    "flag-day",
+    "this-or-that",
+    "name-that-tune"
    ]
   },
   {
    "id": "focus",
    "name": "Memory and focus",
    "line": "Good practice at paying attention.",
-   "games": []
+   "games": [
+    "gone-missing",
+    "how-many",
+    "odd-duck"
+   ]
   },
   {
    "id": "calm",
@@ -365,13 +600,13 @@
  ],
  "star": [
   "top-floor",
+  "hurry-up",
   "wish-you-were-here",
+  "zoomed-in",
   "odd-socks",
+  "flag-day",
   "goose-on-the-loose",
-  "six-down",
-  "near-enough",
-  "what-am-i",
-  "name-the-lot"
+  "this-or-that"
  ],
  "flat": [],
  "testers": [

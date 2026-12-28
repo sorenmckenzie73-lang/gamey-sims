@@ -11,4 +11,4 @@ honeybee~A worker bee~.12~about six weeks in summer|butterfly~A butterfly~.06~a 
 #hotter|Which is hotter?|C|1|
 snowman~A snowman~0~0 °C or colder|ice-cream~Ice cream~-12~about -12 °C|man-standing~You~37~about 37 °C|chicken~A hen~41~about 41 °C|hot-beverage~A cup of tea~65~about 65 °C|pizza~A pizza oven~430~about 430 °C|volcano~Lava~1100~about 1,100 °C|sun~The outside of the Sun~5500~about 5,500 °C|high-voltage~A bolt of lightning~30000~about 30,000 °C
 #number|Which has more legs?|n|1|
-snail~A snail~0~none. One big foot|flamingo~A flamingo~2~2, usually up one at a time|cow~A cow~4~4|ant~An ant~6~6|spider~A spider~8~8|crab~A crab~10~10, with the claws
+snail~A snail~0~none. One big foot|flamingo~A flamingo~2~2, one usually tucked up|cow~A cow~4~4|ant~An ant~6~6|spider~A spider~8~8|crab~A crab~10~10, with the claws

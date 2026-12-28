@@ -1,5 +1,22 @@
 # For any Claude working on Gamey Sims
 
+## READ FIRST: games are made to order now (27 December 2026)
+The owner had every game taken off the site. **Do not put a game on `main` unless the owner has chosen it in the Game maker (or asked for it by name), played the private version and said yes.** Do not bring old games back, and do not carry on with a list of games from an older chat.
+1. The owner picks a game in the Game maker page (his private Claude page called "Game maker"). Each order is a document in its `games` list: type, play, place, characters, pieces, look, voices, length, idea.
+2. All 92 old games, with how each was made, are on the branch `saved-games-2026-12-27` (`SAVED-GAMES.md`). An order's `play` names the saved game to start from; one that starts with `new-` has none. Always build a new game with its own rules and look. Never republish the old one under a new name.
+3. Pieces: `tools/library/packs.json` and `assets.csv.gz` list 80,992 free pieces with maker and licence. `python3 tools/library/get_assets.py "Pack Name" OUT` downloads one.
+4. Build, test (the 30-player gate below), give the owner a private playable page, wait for his yes, then add it here.
+
+### It must not look AI-made
+- One art style a game, from one maker's packs or drawn in one hand. Never mix three styles because they were free.
+- No AI-looking pictures, purple-blue gradients, glow, glass cards, emoji as buttons, or rows of three equal cards. Its own colours, picked from the place it is set in.
+- Lettering chosen for this game, with drawn title art. Menus are part of the game's world (a chalkboard, a ticket, a cereal box).
+- Uneven on purpose: worn edges, leaning signs, one odd detail in every scene that belongs to nobody else's game.
+- Movement has weight: a wind-up, a squash, a pause on a hit. Characters react to what the player just did.
+- Words are short and odd and about this game. Run the Humanizer skill.
+- Compare a screenshot with the last two games made. If you could swap the characters and not notice, start the look again.
+- The About page still says the games are made with AI tools. That is true and stays.
+
 This repository is the live website. Everything on `main` goes public at the address in `catalog.json`. Read `README.md` too: it has the game factory and the list of things that must not change.
 
 ## Add a product

@@ -1,0 +1,6 @@
+export const HI=['Morning, boss.','Right. Who’s doing what?','It’s all yours. Good luck.','They’re all looking at you.'],MORN=['Morning, boss. Here’s today.','New day. Who can take that off you?','Have a look at tomorrow before you start.','Who hasn’t learnt anything lately?'];
+export const FULL=n=>`${n} got enough on already.`,OFFD=n=>`${n} got the day off.`,NOHR='Showing somebody takes two hours. You haven’t got two hours.',NOH1='You’ve run out of day.';
+export const SHOW=['They’ve got it for good.','That’ll save you all week.','They won’t need showing again.'],SELF=['You could do it. That’s how it starts.','Fine. One hour.','Quicker today. Not tomorrow.'],GIVE=['They’ve got that.','Good. Leave them to it.','Off your plate.'];
+export const DONE=['All done. Go home.','Everything’s done and nobody’s crying.','That’s how you do it.'],LEFT=['Somebody’s going to be cross about that.','That one didn’t get done.','They’ve left a message. It’s not a nice one.'];
+export const OVER=[['The boss’s boss is here','She’s brought a clipboard. Too many people got let down this week.'],['You got through it','Just about. Have a lie down.'],['Nobody got let down','They did it all, and you only had to help a bit.'],['They don’t need you','You spent the last day having a biscuit. That’s the job.']];
+export const pick=(r,a)=>a[Math.floor(r*a.length)%a.length];

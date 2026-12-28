@@ -1,0 +1,2 @@
+import{LV,make,plan,first,alone,spare}from'./work.js';import{SEEDS}from'./seeds.js';let bad=0;
+LV.forEach((l,i)=>{let a=0;for(const s of SEEDS[i]){const W=make(l,s),q=plan(W,first(W),0,{beam:120}),z=alone(W);if(q.left||q.last)bad++;if(i>0&&z<=spare(l))bad++;a+=z;}console.log(i,l.name,SEEDS[i].length,'weeks. doing it all yourself leaves',(a/SEEDS[i].length).toFixed(1),'undone, and',spare(l),'is the most you can get away with');});console.log('bad',bad);

@@ -14,6 +14,27 @@
  },
  "games": [
   {
+   "slug": "too-good-to-be-true",
+   "title": "Too Good to Be True",
+   "tagline": "There’s a row of tents at the fair, and every one of them says it’ll pay you. Some earn it. Some hand you the next person’s money. One owner’s got a bag packed. Don’t read the sign. Pull a few curtains, read the books, and work out where the money’s coming from.",
+   "category": "Puzzle",
+   "tags": [
+    "puzzle",
+    "money",
+    "detective",
+    "logic",
+    "scams",
+    "maths",
+    "fairground",
+    "deduction"
+   ],
+   "file": "too-good-to-be-true.html",
+   "thumb": "covers/too-good-to-be-true.jpg",
+   "free": "First minute free",
+   "date": "2026-12-27",
+   "short": "Don’t read the sign"
+  },
+  {
    "slug": "lemon-street",
    "title": "Lemon Street",
    "tagline": "You’ve got a table, a jug and a goose on the till, and everybody’s walking straight past. Ask them why. The runners want something cold, the office lot want a real lemon, and somebody’s gran has only got three coins. Find out, change one thing, and open up again tomorrow.",
@@ -1685,7 +1706,8 @@
   "the-band-cant-hear": "gloss",
   "the-last-page-is-missing": "gloss",
   "would-you-pull-it": "gloss",
-  "lemon-street": "gloss"
+  "lemon-street": "gloss",
+  "too-good-to-be-true": "gloss"
  },
  "shelves": [
   {
@@ -1693,6 +1715,7 @@
    "name": "Mysteries",
    "line": "Something’s going on. Work out what.",
    "games": [
+    "too-good-to-be-true",
     "would-you-pull-it",
     "nobody-checked",
     "whos-at-the-door",
@@ -1734,6 +1757,7 @@
    "name": "Puzzles",
    "line": "Simple rules, and a new one every day.",
    "games": [
+    "too-good-to-be-true",
     "would-you-pull-it",
     "the-last-page-is-missing",
     "the-band-cant-hear",
@@ -1838,6 +1862,7 @@
    "name": "Learn something",
    "line": "Programming, design, the cloud, scams, chatbots, space, Spanish, money. All true.",
    "games": [
+    "too-good-to-be-true",
     "lemon-street",
     "would-you-pull-it",
     "the-last-page-is-missing",
@@ -1909,6 +1934,7 @@
   }
  ],
  "star": [
+  "too-good-to-be-true",
   "lemon-street",
   "would-you-pull-it",
   "the-last-page-is-missing",
@@ -1951,6 +1977,7 @@
   "near-miss"
  ],
  "flat": [
+  "too-good-to-be-true",
   "lemon-street",
   "would-you-pull-it",
   "the-last-page-is-missing",

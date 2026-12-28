@@ -1,0 +1,4 @@
+import{LV,setup,fill,open,look,type,adds,lasts,rng,careful}from'./books.js';let bad=0;
+for(const l of LV){let par=0,no=0,det=0,guess=0,N=60,tm=0,mx=0,ty=[0,0,0];for(let s=1;s<=N;s++){const t0=performance.now(),q=setup(l,l.i*100+s);tm=Math.max(tm,performance.now()-t0);if(!q){no++;continue;}par+=q.par;mx=Math.max(mx,q.par);const R=rng(s+4);let g=1;for(const t of q.T){ty[t.ty]++;if(!adds(t.v)||type(t.v)!==t.ty)bad++;const k=t.k.slice();for(let n=0;n<5&&open(t,t.b?k:fill(k)).length>1;n++){const j=look(t,k);k[j]=t.v[j];}const o=open(t,t.b?k:fill(k));if(o.length!==1||o[0]!==t.ty)bad++;if(open(t,t.b?t.k:fill(t.k)).length===1)det++;if(Math.floor(R()*3)!==t.ty)g=0;}guess+=g;}
+ console.log(String(l.i).padStart(2),l.name.padEnd(22),'none',no,'par',(par/N).toFixed(1),'max',mx,'known at once',(det/N/l.n).toFixed(2),'guess',(guess/N).toFixed(2),'kinds',ty.join('/'),Math.round(tm)+'ms',l.q?'week '+lasts(l.q.town,l.q.k):'');}
+console.log('bad',bad);

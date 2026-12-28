@@ -1,6 +1,22 @@
 """python3 tools/hosts/testvoice.py   the tricky words and lines Volt must always get right"""
 import sys; sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__))); from voltvoice import sounds,write_out
-T='''There's a tear in his eye.|tˈɪɹ
+T='''Is it 4, 9 or 16?|fˈɔɹ, nˈIn
+Henry VIII had six wives.|ði ˈAθ hæd
+World War II ended.|wˈɔɹ tˈu
+World War I began.|wˈɔɹ wˈʌn
+Rocky IV, then.|fˈɔɹ,
+It's -40°C outside.|mˈInəs fˈɔɹɾi
+H2O is water.|ˈAʧ tˈu ˈO
+Is Nice in France?|nˈIs
+We went to the beach in Nice.|nˈis
+Polish food is great.|pˈOlɪʃ
+Chopin was Polish.|ʃˈOpæn
+Who was Descartes?|dAkˈɑɹt
+Deimos orbits Mars.|dˈImɑs
+Goethe wrote Faust.|ɡˈɜɹtə
+Pepys kept a diary.|pˈips
+Anansi is a spider.|ənˈɑnsi
+There's a tear in his eye.|tˈɪɹ
 Don't tear it.|tˈɛɹ
 The bass player is loud.|bˈAs
 A sea bass bit me.|bˈæs

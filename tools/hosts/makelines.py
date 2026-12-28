@@ -18,6 +18,6 @@ for g,L in json.load(open(sys.argv[2])).items():
     for l in L:
         l,mood=l if isinstance(l,list) else (l,None); w,t=l.split('|',1); i=vid(w,t)
         if w!='volt' or not clean(t) or os.path.exists(S+i+'.mp3') and i in IX: continue
-        a,s,h=say(clean(t),mood=mood); mp3(a,S+i+'.mp3'); IX[i]=round(len(a)/240)
+        a,s,h=say(clean(t),mood=mood); mp3(a,S+i+'.mp3'); IX[i]=round(len(a)/480)
         if s<.93: bad.append((t,h)); print('LISTEN',round(s,2),t,'| heard:',h,flush=True)
 json.dump(dict(sorted(IX.items())),open(X,'w'),separators=(',',':')); print(len(IX),'lines ready,',len(bad),'to listen to')

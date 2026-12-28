@@ -1,0 +1,1 @@
+air.onnx: FlashSR by Yatharth Sharma, Apache-2.0, https://github.com/ysharma3501/FlashSR (based on HierSpeech++, MIT)

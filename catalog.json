@@ -14,6 +14,27 @@
  },
  "games": [
   {
+   "slug": "the-last-page-is-missing",
+   "title": "The Last Page Is Missing",
+   "tagline": "The Goose has eaten the endings out of 28 books. You’ve got the first three pages and a handful of things that might happen. Pick the ones that would, put them in order, and read it out to an owl, a bear and a mouse. Then write one of your own.",
+   "category": "Puzzle",
+   "tags": [
+    "stories",
+    "reading",
+    "writing",
+    "logic",
+    "puzzle",
+    "funny",
+    "books",
+    "cosy"
+   ],
+   "file": "the-last-page-is-missing.html",
+   "thumb": "covers/the-last-page-is-missing.jpg",
+   "free": "First minute free",
+   "date": "2026-12-27",
+   "short": "How does it end?"
+  },
+  {
    "slug": "the-band-cant-hear",
    "title": "The Band Can’t Hear",
    "tagline": "The band can’t hear each other, so somebody’s late, somebody’s flat, and the Cat’s fallen asleep on the piano. You’ve got the tape of how it should go. Pick them out by ear, put them right, and watch the whole place start jumping. If you can’t hear it, the sheet shows it in pictures.",
@@ -1619,7 +1640,8 @@
   "she-did-it-first": "gloss",
   "seven-front-doors": "gloss",
   "one-of-these-is-mine": "gloss",
-  "the-band-cant-hear": "gloss"
+  "the-band-cant-hear": "gloss",
+  "the-last-page-is-missing": "gloss"
  },
  "shelves": [
   {
@@ -1667,6 +1689,7 @@
    "name": "Puzzles",
    "line": "Simple rules, and a new one every day.",
    "games": [
+    "the-last-page-is-missing",
     "the-band-cant-hear",
     "one-of-these-is-mine",
     "seven-front-doors",
@@ -1768,6 +1791,7 @@
    "name": "Learn something",
    "line": "Programming, design, the cloud, scams, chatbots, space, Spanish, money. All true.",
    "games": [
+    "the-last-page-is-missing",
     "the-band-cant-hear",
     "seven-front-doors",
     "she-did-it-first",
@@ -1820,6 +1844,7 @@
    "name": "Slow down",
    "line": "For a long day, a busy head, or bedtime.",
    "games": [
+    "the-last-page-is-missing",
     "one-of-these-is-mine",
     "seven-front-doors",
     "do-it-badly",
@@ -1835,6 +1860,7 @@
   }
  ],
  "star": [
+  "the-last-page-is-missing",
   "the-band-cant-hear",
   "one-of-these-is-mine",
   "seven-front-doors",
@@ -1874,6 +1900,7 @@
   "near-miss"
  ],
  "flat": [
+  "the-last-page-is-missing",
   "the-band-cant-hear",
   "one-of-these-is-mine",
   "seven-front-doors",

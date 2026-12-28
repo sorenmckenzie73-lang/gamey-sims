@@ -12,7 +12,191 @@
    "https://sorenmckenzie73-lang.github.io/gamey-sims/"
   ]
  },
- "games": [],
+ "games": [
+  {
+   "slug": "top-floor",
+   "title": "Top Floor",
+   "tagline": "Fifteen questions, fifteen floors and one rope. Get them right and your window cleaner’s cradle goes up. Get one wrong and it doesn’t.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "trivia",
+    "general knowledge",
+    "ladder",
+    "questions",
+    "game show"
+   ],
+   "file": "top-floor.html",
+   "thumb": "covers/top-floor.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "15 questions up the side of a building"
+  },
+  {
+   "slug": "wish-you-were-here",
+   "title": "Wish You Were Here",
+   "tagline": "Volt’s been away, and he’s sent you 80 postcards. Read what he wrote, and stick a pin in the map where he was.",
+   "category": "Quiz",
+   "tags": [
+    "map",
+    "geography",
+    "world",
+    "places",
+    "quiz"
+   ],
+   "file": "wish-you-were-here.html",
+   "thumb": "covers/wish-you-were-here.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Where in the world is Volt?"
+  },
+  {
+   "slug": "odd-socks",
+   "title": "Odd Socks",
+   "tagline": "Sixteen socks with a word on each. They go together in fours, but some could go in two drawers. Work out who belongs with who.",
+   "category": "Quiz",
+   "tags": [
+    "words",
+    "groups",
+    "connections",
+    "puzzle",
+    "quiz"
+   ],
+   "file": "odd-socks.html",
+   "thumb": "covers/odd-socks.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "16 socks. They go in fours."
+  },
+  {
+   "slug": "goose-on-the-loose",
+   "title": "Goose on the Loose",
+   "tagline": "You’ve got the Goose’s sandwich, and he’d like it back. Every right answer’s a step. Every wrong one, you trip.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "quick",
+    "chase",
+    "trivia",
+    "fast",
+    "goose"
+   ],
+   "file": "goose-on-the-loose.html",
+   "thumb": "covers/goose-on-the-loose.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "You’ve got his sandwich. Run."
+  },
+  {
+   "slug": "six-down",
+   "title": "Six Down",
+   "tagline": "Six subjects, thirty clues and two rivals who’d like your chair. Buzz in first, get it right, and bet what you dare on the last one.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "trivia",
+    "buzzer",
+    "clue board",
+    "categories",
+    "game show"
+   ],
+   "file": "six-down.html",
+   "thumb": "covers/six-down.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Buzz before the badger does"
+  },
+  {
+   "slug": "near-enough",
+   "title": "Near Enough",
+   "tagline": "How many steps are there up the Eiffel Tower? You don’t have to know. You only have to get closer than the badger, and there’s pie in it.",
+   "category": "Quiz",
+   "tags": [
+    "guess",
+    "numbers",
+    "estimate",
+    "quiz",
+    "closest"
+   ],
+   "file": "near-enough.html",
+   "thumb": "covers/near-enough.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Nobody knows. Get closest."
+  },
+  {
+   "slug": "what-am-i",
+   "title": "What Am I?",
+   "tagline": "There’s something behind the curtain. It gives you five clues, and the sooner you guess, the more it’s worth.",
+   "category": "Quiz",
+   "tags": [
+    "riddles",
+    "clues",
+    "guess",
+    "animals",
+    "quiz"
+   ],
+   "file": "what-am-i.html",
+   "thumb": "covers/what-am-i.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Five clues. Guess on the first."
+  },
+  {
+   "slug": "name-the-lot",
+   "title": "Name the Lot",
+   "tagline": "All the planets. All the parishes of Jamaica. Every country in Africa. Pull out a drawer and type until it’s full.",
+   "category": "Quiz",
+   "tags": [
+    "typing",
+    "lists",
+    "countries",
+    "memory",
+    "quiz"
+   ],
+   "file": "name-the-lot.html",
+   "thumb": "covers/name-the-lot.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "How many can you type?"
+  },
+  {
+   "slug": "on-the-line",
+   "title": "On the Line",
+   "tagline": "It’s washing day. Peg things on the line in the right order: oldest first, smallest first, hottest last. Three in the mud and you’re done.",
+   "category": "Quiz",
+   "tags": [
+    "order",
+    "timeline",
+    "history",
+    "sorting",
+    "quiz"
+   ],
+   "file": "on-the-line.html",
+   "thumb": "covers/on-the-line.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Peg everything out in order"
+  },
+  {
+   "slug": "pull-the-other-one",
+   "title": "Pull the Other One",
+   "tagline": "Volt tells you something. It’s true, or it’s rubbish. Say which, say how sure you are, and watch your leg.",
+   "category": "Quiz",
+   "tags": [
+    "true or false",
+    "facts",
+    "quiz",
+    "myths",
+    "trivia"
+   ],
+   "file": "pull-the-other-one.html",
+   "thumb": "covers/pull-the-other-one.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "True, or is he pulling your leg?"
+  }
+ ],
  "next": null,
  "downloads": [],
  "labs": [
@@ -87,7 +271,10 @@
   "buy": "https://sorenmckenzie3.gumroad.com/l/motion-forces-pack"
  },
  "note": "Factory games come from g/*.json and get their page, card and place on the home page by themselves. \"games\" here lists only the hand-made ones. \"front\" orders the first cards.",
- "front": [],
+ "front": [
+  "on-the-line",
+  "pull-the-other-one"
+ ],
  "skins": {},
  "shelves": [
   {
@@ -100,19 +287,38 @@
    "id": "quizzes",
    "name": "Quizzes",
    "line": "Things to know, and lots of ways to be asked.",
-   "games": []
+   "games": [
+    "top-floor",
+    "wish-you-were-here",
+    "odd-socks",
+    "goose-on-the-loose",
+    "six-down",
+    "near-enough",
+    "what-am-i",
+    "name-the-lot",
+    "on-the-line",
+    "pull-the-other-one"
+   ]
   },
   {
    "id": "puzzles",
    "name": "Puzzles",
-   "line": "Simple rules, and a new one every day.",
-   "games": []
+   "line": "Work it out. No rush, and a new one every day.",
+   "games": [
+    "odd-socks",
+    "what-am-i",
+    "on-the-line"
+   ]
   },
   {
    "id": "action",
-   "name": "Run, jump and bash",
-   "line": "Fast, silly, and hard to stop at one go.",
-   "games": []
+   "name": "Quick thinking",
+   "line": "Something’s behind you, or somebody’s about to buzz.",
+   "games": [
+    "goose-on-the-loose",
+    "six-down",
+    "top-floor"
+   ]
   },
   {
    "id": "drive",
@@ -135,8 +341,14 @@
   {
    "id": "learn",
    "name": "Learn something",
-   "line": "Programming, design, the cloud, scams, chatbots, space, Spanish, money. All true.",
-   "games": []
+   "line": "Places, dates, sizes and odd facts. All checked.",
+   "games": [
+    "wish-you-were-here",
+    "near-enough",
+    "on-the-line",
+    "name-the-lot",
+    "pull-the-other-one"
+   ]
   },
   {
    "id": "focus",
@@ -151,7 +363,16 @@
    "games": []
   }
  ],
- "star": [],
+ "star": [
+  "top-floor",
+  "wish-you-were-here",
+  "odd-socks",
+  "goose-on-the-loose",
+  "six-down",
+  "near-enough",
+  "what-am-i",
+  "name-the-lot"
+ ],
  "flat": [],
  "testers": [
   {

@@ -99,3 +99,14 @@ Every game page gets a Record button from `js/pass.js` (source in the shared pas
 
 ## Shelves (categories)
 `catalog.json` has `shelves`: nine of them, each with an id, a name, a line and a list of game slugs. A game can sit on more than one. Put a new game's slug on every shelf it suits, best games first (the first four show on the games page). If you forget, the build puts it on the nearest shelf by its `category`. `star` is the row on the front page.
+
+## The quiz games (tools/quiz)
+
+Ten games on one engine: top-floor, six-down, goose-on-the-loose, pull-the-other-one, on-the-line, near-enough, wish-you-were-here, name-the-lot, odd-socks, what-am-i. Volt hosts them all.
+
+- `cd tools/quiz && npm i && node build.mjs` writes `engine/quiz-*.js`, the ten pages, `css/quiz.css` and the voices, then runs `tools/build.mjs`. Never edit those by hand.
+- `src/core.js`: clock, saves, sound, Volt, controls, menus. `src/games/*.js`: the rules. `src/places/*.js`: the 3D place for each game. `src/toy.js`: the toy box (houses, trees, badger, hen, goose, camera). `src/three/`: the lit look, with a fallback for machines with no graphics chip. `src/gloss.css`: moulded buttons and boards.
+- The look the owner asked for is lacquered 3D toys, soft shadows, thick coloured edges. No flat drawings.
+- `data/`: the questions. Change the words of a voiced line and `python3 voice.py` has to record it again (it needs the voice setup in tools/hosts). A line with no recording shows as text.
+- `test/play.py SLUG 6` has robots play it on six screens, with six amounts of brain. `node test/db.mjs` first if the questions changed.
+- `gen_socks.py` makes the sock puzzles and proves each has one answer.

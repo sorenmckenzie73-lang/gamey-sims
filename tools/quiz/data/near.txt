@@ -1,0 +1,54 @@
+How many bones does a grown-up have?|206|0|400||Babies have more. Some of them join up later.
+How many steps are there up the Eiffel Tower, from the ground to the second floor?|674|100|2000|steps|There's a lift.
+In what year did the Titanic sink?|1912|1850|1950|year|The night of the 14th of April, into the 15th.
+How many countries are in the United Nations?|193|50|300|countries|The newest is South Sudan, from 2011.
+How tall is Mount Everest, in metres?|8849|2000|12000|metres|It grows a few millimetres a year.
+How many keys are on a full-size piano?|88|20|160|keys|52 white, 36 black.
+How many days does the Moon take to go round the Earth?|27|1|60|days|27 and a bit. It's 29 and a half between full moons.
+In what year did people first walk on the Moon?|1969|1930|2000|year|Twelve people have done it so far, up to 1972.
+How many minutes does a football match last, without the extra bits?|90|20|150|minutes|Two lots of 45.
+How fast is a cheetah at its quickest, in kilometres an hour?|100|20|200|km/h|For less than a minute. Then it needs a sit down.
+How long is the River Nile, in kilometres?|6650|1000|10000|km|People argue about whether the Amazon beats it.
+How many squares are on a chessboard?|64|16|144|squares|Little ones. If you count every size, it's 204.
+In what year did the Berlin Wall come down?|1989|1950|2010|year|The ninth of November.
+How many teeth does a grown-up have, if they've got them all?|32|10|60|teeth|That's with the four wisdom teeth.
+How far away is the Moon, in thousands of kilometres?|384|50|1000|thousand km|Every other planet would just about fit in the gap.
+How hot does water have to get to boil at the seaside, in Fahrenheit?|212|80|400|°F|That's 100 Celsius.
+How many miles long is a marathon?|26|5|60|miles|26.2, if you're the one running.
+In what year did Jamaica become independent?|1962|1900|2000|year|The sixth of August.
+How many legs do seven spiders and three dogs have, all together?|68|20|120|legs|56 and 12.
+How long is a giraffe's tongue, in centimetres?|45|5|100|cm|It's long enough to clean its own ears.
+How many letters are in the longest word in most English dictionaries?|45|15|80|letters|Pneumonoultramicroscopicsilicovolcanoconiosis. It's a lung disease.
+How many days does an ostrich egg take to hatch?|42|5|100|days|A hen's egg takes 21.
+How deep is the deepest bit of the sea, in metres?|10935|2000|20000|metres|If you put Everest in it, the top would still be two kilometres under. Give or take.
+How many stars are on the flag of the United States?|50|5|100|stars|One for each state.
+How many years did Queen Elizabeth the Second reign?|70|20|90|years|From 1952 to 2022.
+How many dots are on a pair of dice?|42|10|80|dots|21 on each.
+How many times does your heart beat in a day, in thousands?|100|10|300|thousand|Without you asking it to.
+How long can a blue whale grow, in metres?|30|5|80|metres|That's about three buses.
+How many litres of blood are in a grown-up?|5|1|20|litres|About that. It depends on the grown-up.
+How many islands are part of The Bahamas, in hundreds?|7|1|40|hundred|About 700, and people live on about 30.
+How many feathers does a swan have, in thousands?|25|1|60|thousand|Somebody counted once. Most of them are on its neck.
+How tall is the Statue of Liberty without her block, in metres?|46|10|120|metres|From her feet to the torch.
+How many floors does the Empire State Building have?|102|30|200|floors|It took just over a year to build.
+In what year did the first modern Olympics happen?|1896|1800|1960|year|In Athens.
+How many hours does it take to fly from London to Sydney, about?|22|6|40|hours|With a stop on the way.
+What temperature is the middle of the Earth, in thousands of degrees Celsius?|5|1|20|thousand °C|About the same as the outside of the Sun.
+How many plays did Shakespeare write, about?|38|5|90|plays|People argue about one or two of them.
+How many years does it take Saturn to go round the Sun?|29|2|100|years|So most people there would have two or three birthdays.
+How many time zones does Russia have?|11|1|24|zones|Teatime takes all day to get across.
+How many eyes do most spiders have?|8|2|20|eyes|And most of them still can't see very well.
+How much does a hen's egg weigh, in grams?|60|10|200|grams|A big one, with its shell on.
+How many cards are in two packs, without jokers?|104|60|160|cards|Two lots of 52.
+How high can a flea jump, in centimetres?|18|1|100|cm|It's about a hundred times its own height.
+How many kilos does an elephant eat in a day?|150|10|500|kilos|Leaves, bark, grass, and somebody's garden.
+In what year did World War Two end?|1945|1920|1970|year|In September, when Japan signed.
+How many seconds are there in an hour?|3600|600|10000|seconds|60 lots of 60.
+How many ribs do you have?|24|6|60|ribs|12 on each side.
+How long did it take Phileas Fogg to go round the world, in days?|80|20|200|days|He thought it was 81. He'd forgotten about the date line.
+How many weeks are in a year?|52|30|70|weeks|And one day over. That's why your birthday moves.
+How old was the oldest person ever checked, in years?|122|90|180|years|Jeanne Calment, from France.
+How many degrees is the Leaning Tower of Pisa leaning?|4|1|25|degrees|It was nearly five and a half until they pulled it back a bit.
+How wide is the Moon, in kilometres?|3474|500|12000|km|About as wide as Australia. A bit less.
+How many players are on the pitch in a rugby union match?|30|10|60|players|15 on each side.
+How many weeks does a hen sit on her eggs?|3|1|12|weeks|21 days, and she's in no mood.

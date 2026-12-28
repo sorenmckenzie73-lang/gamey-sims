@@ -1,0 +1,180 @@
+#Things in the sky
+1|This is what's left behind a jet, and it's mostly ice.|A vapour trail|Smoke|A rainbow
+2|You only see one if the Sun's behind you and it's raining in front.|A rainbow|An eclipse|The northern lights
+3|It happens when the Moon gets between us and the Sun.|A solar eclipse|A lunar eclipse|A full moon
+4|Charged bits from the Sun hit the air near the North Pole and make this.|The northern lights|Thunder|A shooting star
+5|It was last near us in 1986, and it's due back in 2061.|Halley's Comet|The asteroid Ceres|Pluto
+#Loud animals
+1|It says good morning to the whole village.|A cockerel|An owl|A cat
+2|It laughs, but it isn't happy. It's a dog-shaped thing, and it's closer to a cat.|A hyena|A jackal|A fox
+3|This whale sings songs that go on for hours, and other males copy them.|A humpback|An orca|A narwhal
+4|This monkey can be heard about three miles away.|A howler monkey|A marmoset|A baboon
+5|It snaps one claw so fast that the bubble it makes goes off like a gun.|A pistol shrimp|A hermit crab|A lobster
+#What's in the shed?
+1|You bang nails in with it.|A hammer|A saw|A spanner
+2|It has a bubble in it, and the bubble is never wrong.|A spirit level|A plumb line|A tape measure
+3|A saw with a thin blade, for cutting metal.|A hacksaw|A bow saw|A fretsaw
+4|It's a string with a weight on the end, and it hangs dead straight.|A plumb line|A spirit level|A chalk line
+5|You'd use an awl to do this.|Make a small hole|Cut glass|Sharpen a chisel
+#Inventions
+1|Alexander Graham Bell got a patent for one in 1876. Ring any bells?|The telephone|The doorbell|The radio
+2|Before these, a car with no windows open got very wet inside.|Windscreen wipers|Seat belts|Headlights
+3|George de Mestral got the idea from the burrs stuck on his dog.|Velcro|The zip|Sticky tape
+4|Percy Shaw came up with these for foggy nights. They sit in the middle of the road and look at you.|Cat's eyes|Speed bumps|Traffic cones
+5|Hedy Lamarr was a film star, and she helped invent a way of doing this.|Hopping between radio channels|Colour film|X-rays
+#Breakfast round the world
+1|France dips this in its coffee.|A croissant|A kipper|A pretzel
+2|Oats, water or milk, and an argument about salt.|Porridge|Muesli|Pancakes
+3|In Jamaica, this yellow fruit goes with saltfish.|Ackee|Mango|Pawpaw
+4|In Egypt, breakfast is often ful, which is this.|Stewed beans|Flat bread|Fried fish
+5|In Japan, it often comes with natto, which is sticky, stringy and made from this.|Soya beans|Seaweed|Rice
+#Kings and queens
+1|This playing card is worth more than a queen.|A king|A jack|A ten
+2|He had six wives. It didn't go well for most of them.|Henry the Eighth|Richard the Third|King John
+3|She was queen of Britain for more than 63 years, in the 1800s.|Victoria|Anne|Mary
+4|This French king had himself called the Sun King.|Louis the Fourteenth|Louis the Sixteenth|Napoleon
+5|Nanny led this lot against the British in the Blue Mountains.|The Maroons|The Tainos|The Rastafari
+#Small countries
+1|The Pope lives in it.|Vatican City|Monaco|Malta
+2|Rich people keep boats in it, and once a year racing cars go round it.|Monaco|Andorra|Luxembourg
+3|This island country sits at the bottom of India, and is shaped like a teardrop.|Sri Lanka|The Maldives|Mauritius
+4|It's completely inside South Africa.|Lesotho|Botswana|Malawi
+5|It's between Switzerland and Austria, and it has no airport.|Liechtenstein|Andorra|San Marino
+#Rivers
+1|The longest river in Africa.|The Nile|The Congo|The Niger
+2|It goes through London.|The Thames|The Severn|The Mersey
+3|It carries more water than any other river in the world.|The Amazon|The Nile|The Mississippi
+4|It carved the Grand Canyon.|The Colorado|The Missouri|The Rio Grande
+5|It starts in the Himalayas, and Hindus call it holy.|The Ganges|The Mekong|The Yangtze
+#Bones
+1|There are 206 of them in most grown-ups, and one lot inside you now.|Bones|Teeth|Muscles
+2|Your skull's job is to look after this.|Your brain|Your heart|Your stomach
+3|Hitting your funny bone doesn't hit a bone. It hits one of these.|A nerve|A vein|A muscle
+4|You have 12 pairs of these.|Ribs|Toes|Vertebrae
+5|It's the only bone in your body that isn't joined to another one. It's in your throat.|The hyoid|The clavicle|The patella
+#Round things
+1|You blow it up, and then you lose hold of it.|A balloon|A biscuit|A wheel
+2|Bowling uses ten of these, and one ball.|Pins|Sticks|Hoops
+3|It has 32 panels if it's the old kind, and 22 people chase it.|A football|A rugby ball|A cricket ball
+4|It's the line that goes round the middle of the Earth.|The equator|The meridian|The horizon
+5|About 3.14 of these fit round the edge of any circle.|Its own width|Its own area|Its own radius
+#Bits of a castle
+1|It's full of water, and it's there to annoy visitors.|The moat|The keep|The well
+2|It goes up and down on chains.|The drawbridge|The dungeon|The turret
+3|It's the strongest tower, in the middle, for when everything else has gone wrong.|The keep|The gatehouse|The bailey
+4|Archers shot through this, and it's too thin to shoot back.|An arrow slit|A murder hole|A chimney
+5|The name of the heavy gate that drops down.|The portcullis|The barbican|The buttress
+#Weather
+1|It's frozen, it falls, and no two people agree what shape to make it.|Snow|Fog|Dew
+2|It spins, it's shaped like a funnel, and it takes sheds.|A tornado|A monsoon|A blizzard
+3|A cloud that's come down to have a look at you.|Fog|Hail|Frost
+4|A hurricane has this in the middle, where it's calm.|An eye|A heart|A hole
+5|The lines on a weather map that join up places with the same pressure.|Isobars|Contours|Isotherms
+#Shakespeare said it first
+1|To be or not to be. Who's asking?|Hamlet|Romeo|Macbeth
+2|This play has three witches and a cauldron.|Macbeth|The Tempest|King Lear
+3|Romeo's family name.|Montague|Capulet|Lancaster
+4|In this one, a man's given a donkey's head.|A Midsummer Night's Dream|Twelfth Night|As You Like It
+5|Exit, pursued by one of these.|A bear|A wolf|A goose
+#Dogs
+1|It's long, it's low, and people call it a sausage.|A dachshund|A poodle|A beagle
+2|It's named after a place in Mexico, and it fits in a bag.|A chihuahua|A pug|A terrier
+3|This sort leads sheep about, and is probably cleverer than you'd like.|A border collie|A bulldog|A greyhound
+4|It used to run alongside carriages, and it's spotty.|A Dalmatian|A boxer|A setter
+5|It's from Africa, and it hardly ever barks.|A basenji|A husky|A whippet
+#Cooking words
+1|You do this to an egg in boiling water, with the shell on.|Boil it|Poach it|Fry it
+2|You do this to an egg in water with the shell off.|Poach it|Bake it|Steam it
+3|To cut something into very small cubes.|Dice|Peel|Baste
+4|Pasta that's al dente is like this.|Still a bit firm|Very soft|Covered in cheese
+5|To julienne a carrot is to cut it into these.|Thin sticks|Circles|Cubes
+#Old Egypt
+1|Wrapped up, and not keen on visitors.|A mummy|A sphinx|A pharaoh
+2|They wrote on this, and we got the word paper from it.|Papyrus|Parchment|Silk
+3|The body of a lion, the head of a person, and no nose.|The Sphinx|The Minotaur|Anubis
+4|The boy king whose tomb was found nearly full in 1922.|Tutankhamun|Rameses|Khufu
+5|It had the same message in three kinds of writing, and that's how people learned to read hieroglyphs.|The Rosetta Stone|The Book of the Dead|Cleopatra's Needle
+#Sea creatures
+1|It walks sideways, and it'd like you to go away.|A crab|A prawn|A seal
+2|It's not a fish and there's no jelly in it.|A jellyfish|A starfish|A whale
+3|It has a tooth like a unicorn's horn.|A narwhal|A walrus|A swordfish
+4|This is the biggest fish there is, and it eats tiny things.|The whale shark|The great white|The tuna
+5|People thought it had been dead for 66 million years. Then one turned up in a net in 1938.|The coelacanth|The megalodon|The nautilus
+#The body, in Latin
+1|Your abs are in here.|Your belly|Your back|Your legs
+2|Your patella is this.|Your kneecap|Your elbow|Your shoulder blade
+3|Your clavicle is this.|Your collarbone|Your jaw|Your ankle
+4|Your phalanges are these.|Your fingers and toes|Your ears|Your ribs
+5|Your gluteus maximus is what you do this with.|Sit down|Chew|Wave
+#Ball games
+1|You can't use your hands, unless you're the goalkeeper.|Football|Rugby|Netball
+2|Hoops, mallets, and very polite cheating.|Croquet|Polo|Hockey
+3|Wickets, overs and tea.|Cricket|Rounders|Baseball
+4|Two teams, one net, and three touches each side.|Volleyball|Tennis|Handball
+5|It's played on horses.|Polo|Lacrosse|Hurling
+#Sums that sound hard
+1|Two dozen.|24|20|12
+2|Three quarters of 100.|75|70|80
+3|The degrees in a full circle.|360|180|100
+4|Two to the power of ten.|1,024|1,000|512
+5|The numbers from 1 to 100, all added up.|5,050|5,000|10,100
+#Capitals
+1|The capital of Spain.|Madrid|Barcelona|Seville
+2|The capital of Japan.|Tokyo|Osaka|Kyoto
+3|The capital of Kenya.|Nairobi|Mombasa|Kampala
+4|The capital of Brazil.|Brasilia|Rio de Janeiro|Sao Paulo
+5|The capital of Mongolia.|Ulaanbaatar|Astana|Bishkek
+#Music makers
+1|He was the King of Reggae, and he came from Nine Mile.|Bob Marley|Peter Tosh|Jimmy Cliff
+2|It has black and white keys, and somebody's aunt has one.|A piano|A harp|A cello
+3|He wrote music for a queen at three, or very nearly. He was on tour at six.|Mozart|Beethoven|Chopin
+4|It's Australian, it's a long hollow branch, and you breathe in through your nose while you blow.|A didgeridoo|A bagpipe|An alphorn
+5|Vivaldi wrote four of them, and named them after bits of the year.|Violin concertos|Operas|Symphonies
+#Monsters
+1|She had snakes for hair.|Medusa|Circe|The Hydra
+2|It has one eye, in the middle.|A cyclops|A centaur|A griffin
+3|Half man, half bull, lost in a maze.|The Minotaur|The Sphinx|Pan
+4|Cut off a head, and two more grew.|The Hydra|Cerberus|The Kraken
+5|The dog with three heads that guards the way to the dead.|Cerberus|Fenrir|Anubis
+#On the farm
+1|It gives you wool, and it isn't pleased.|A sheep|A cow|A hen
+2|A boy pig that's all grown up.|A boar|A ram|A gander
+3|A person who looks after bees.|An apiarist|An aviarist|A vintner
+4|A donkey and a horse had one of these.|A mule|A pony|A zebra
+5|A cow has one stomach with this many parts.|Four|Two|Seven
+#Clothes
+1|You need two of them, and one's always missing.|Socks|Hats|Scarves
+2|Denim trousers, made with rivets, first sold to miners.|Jeans|Chinos|Dungarees
+3|A Scottish pleated thing. Don't ask.|A kilt|A sari|A poncho
+4|Silk comes from one of these.|A moth's caterpillar|A spider|A plant
+5|The holes that laces go through.|Eyelets|Aglets|Welts
+#Volcanoes and wobbles
+1|The hot stuff that comes out.|Lava|Coal|Mud
+2|It buried Pompeii.|Vesuvius|Etna|Krakatoa
+3|A huge wave, often from an earthquake at sea.|A tsunami|A tornado|A tide
+4|The ring round the Pacific where most of them happen is called this.|The Ring of Fire|The Bermuda Triangle|The Equator
+5|The very light rock that floats in the bath.|Pumice|Marble|Flint
+#Time
+1|Sixty of them make a minute.|Seconds|Hours|Moments
+2|It has an extra day in February.|A leap year|A jubilee|An equinox
+3|Ten years.|A decade|A century|A fortnight
+4|The clock that needs sunshine.|A sundial|An hourglass|A pendulum
+5|The two days a year when day and night are nearly the same length.|Equinoxes|Solstices|Eclipses
+#Famous fakes
+1|It's meant to live in a very deep Scottish lake.|The Loch Ness Monster|The Kraken|The Yeti
+2|Big feet, bigger mystery, North America.|Bigfoot|The Yeti|The Chupacabra
+3|In 1957, a TV programme fooled Britain about where this grows.|Spaghetti|Rice|Cheese
+4|Piltdown Man was made of a human skull and the jaw of one of these.|An orangutan|A gorilla|A pig
+5|In 1770, this machine beat people at chess. There was a man in it.|The Turk|The Enigma|The Clockwork Prince
+#Trees
+1|Acorns come from it.|An oak|An elm|A pine
+2|Conkers come from it.|A horse chestnut|A sycamore|A birch
+3|Baseball bats are often made from it. So are lots of axe handles.|Ash|Balsa|Yew
+4|Its leaf's on the Canadian flag.|A maple|A beech|A cedar
+5|One of these in California is over 115 metres tall.|A coast redwood|A baobab|A eucalyptus
+#Once upon a time
+1|She left a glass shoe on the stairs.|Cinderella|Rapunzel|Snow White
+2|He climbed a beanstalk, and he wasn't invited.|Jack|Hansel|Tom Thumb
+3|It'd take her prince a ladder, or her hair.|Rapunzel|The Little Mermaid|Goldilocks
+4|He spun straw into gold, and hated anybody knowing his name.|Rumpelstiltskin|The Pied Piper|Bluebeard
+5|He wrote The Ugly Duckling and The Snow Queen.|Hans Christian Andersen|Jacob Grimm|Charles Perrault

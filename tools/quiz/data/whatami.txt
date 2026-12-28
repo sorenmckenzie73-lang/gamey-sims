@@ -1,0 +1,48 @@
+animal|A penguin|I have knees, but you'd never know.|My feathers are packed so tight that my skin stays dry.|I can drink sea water.|I'm a bird that can't fly.|I look like I'm off to a posh dinner.|penguin
+animal|A giraffe|I only sleep for a couple of hours, and not all at once.|My tongue's nearly black.|I have the same number of neck bones as you.|I have to do the splits to get a drink.|I'm the tallest animal there is.|giraffe
+animal|An octopus|My blood's blue.|I can squeeze through anything bigger than my beak.|I have three hearts.|I squirt ink when I'm cross.|I have eight arms.|octopus
+animal|A bat|My knees bend backwards compared with yours.|I hang about with thousands of friends.|Some of us shout at moths, and listen for the echo.|I sleep upside down.|I'm the only mammal that can really fly.|bat
+animal|A camel|I have three eyelids on each eye.|I can close my nose.|I can drink a bath's worth of water in one go.|I'm known for spitting.|I have a hump, or two.|camel
+animal|A hedgehog|I'm hardly bothered by snake bites.|I grunt when I'm eating.|I sleep most of the winter.|I curl into a ball when I'm worried.|I'm covered in spikes, and I'm in your garden.|hedgehog
+animal|A sloth|Things grow in my fur.|I only go to the toilet about once a week.|I'm a better swimmer than you'd think.|I hang from branches.|I'm the slowest mammal there is.|sloth
+animal|A woodpecker|My tongue goes right round the back of my head.|My nose is covered in feathers to keep the dust out.|I live in a hole I made myself.|I eat what's under the bark.|You'll hear me banging on a tree.|woodpecker
+animal|A crocodile|My temperature as an egg decided if I'd be a boy or a girl.|I swallow stones.|I'm closer to a bird than a lizard.|I can't stick my tongue out.|I look like a log with teeth.|crocodile|alligator
+animal|A bee|I have five eyes.|I dance to tell my sisters where to go.|I can do my job for only a few weeks before I wear out.|I'm fond of flowers.|I make honey.|bee|honeybee|honey bee
+animal|A platypus|I glow a bit under the right lamp.|I sweat my milk.|When they first sent one of me to Britain, people thought it was a joke.|I'm a mammal, and I lay eggs.|I have a duck's bill and a beaver's tail.|platypus|duckbilled platypus
+animal|A goose|I can fly over the Himalayas, if I'm the right sort.|People have used me to guard whisky.|I usually stay with one partner for life.|My babies think the first thing they see is their mum.|I honk.|goose
+animal|A kangaroo|I can't easily walk backwards.|I use my tail as a fifth leg.|My babies are born as big as a bean.|I box.|I hop.|kangaroo
+animal|A chameleon|My eyes look in two directions at once.|My tongue's longer than I am.|I walk as if I'm not sure about it.|I go bright when I'm showing off.|I change colour.|chameleon
+animal|An elephant|I can hear with my feet.|I'm pregnant for nearly two years.|I'm frightened of bees.|I remember where the water was.|I have a trunk.|elephant
+animal|A spider|I rebuild my house most nights, and eat the old one.|I taste with my feet.|I have no ears.|I have eight legs.|I'm in the corner of your bathroom.|spider
+place|Iceland|I have almost no mosquitoes.|My phone book goes by first names.|I sit where two bits of the Earth's crust are pulling apart.|I have more hot springs than I know what to do with.|My name makes me sound colder than Greenland.|iceland
+place|Jamaica|I had a railway before most of my neighbours.|One of my rivers is called the Black River, and it has crocodiles in it.|The Maroons beat an army in my mountains.|My flag's black, green and gold.|I gave you reggae.|jamaica
+place|Egypt|I sit in two continents.|Nearly everybody here lives within a few miles of one river.|I had cats as holy animals.|There's a canal through me that saves ships going round Africa.|I have the pyramids.|egypt
+place|Venice|I'm built on millions of wooden posts.|I have about 400 bridges.|My taxis are boats.|People come for my masks.|My streets are canals.|venice
+place|Australia|I'm the only country that's a whole continent, more or less.|I once lost a war against emus.|I have the longest fence in the world.|Most of my animals keep their babies in a pouch.|I have a barrier reef.|australia
+place|Japan|I have over 14,000 islands.|You can buy nearly anything from a machine here.|My trains say sorry if they're a minute late.|My flag's a red circle.|I gave you sushi.|japan
+place|The Moon|I'm moving away from you by about four centimetres a year.|I smell like gunpowder, somebody said.|There are golf balls on me.|I always show you the same side.|I'm the brightest thing in your night sky.|moon|the moon
+place|New York|I was called New Amsterdam first.|I have a library with stone lions outside.|There are gold bars under my streets.|My most famous park isn't as natural as it looks. Somebody planned every hill.|I have a very big statue with a torch.|new york|new york city|nyc
+place|Paris|There are millions of skeletons under me.|I'm on the river Seine.|I had a tower that everybody hated at first.|I have a museum with a glass pyramid.|I'm the capital of France.|paris
+place|Mount Everest|I'm made of old seabed.|There are fossils at my top.|I grow a few millimetres every year.|I'm on the border of Nepal and China.|I'm the highest mountain above the sea.|everest|mount everest|mt everest
+place|India|I had shampoo before you did.|I invented a game that turned into chess.|My post offices sometimes float.|My favourite game has wickets in it.|I have the Taj Mahal.|india
+place|Antarctica|I've got no time zone of my own.|I have a mailbox, but nobody lives here for good.|I'm the driest place there is.|I hold most of the world's fresh water.|I'm at the bottom of your globe.|antarctica
+thing|A pencil|I can write upside down.|I could draw a line about 35 miles long.|There's no lead in me.|I'm usually made of cedar.|You sharpen me.|pencil
+thing|A clock|I was invented for monks, more or less.|I've got a face.|I have hands and no arms.|I go off when you'd rather I didn't.|I tell the time.|clock|alarm clock|watch
+thing|An umbrella|I started as a sunshade.|A man was laughed at in London in the 1750s for carrying me.|You leave me on trains.|I have ribs.|I keep the rain off.|umbrella
+thing|Chewing gum|I was the first thing sold with a barcode.|I used to be made of tree sap.|You're not allowed to sell me in Singapore, most of the time.|I'm under your school desk.|You chew me and don't swallow.|chewing gum|gum|bubble gum
+thing|A piano|I have over 200 strings.|I was invented in Italy around 1700.|I can be upright or grand.|I have pedals, but I don't go anywhere.|I have 88 keys and no locks.|piano
+thing|A mirror|The first ones were bowls of water.|I'm slightly green, if you look closely.|People say it's bad luck to break me.|I swap your left and right, or it looks like it.|You look in me to see you.|mirror
+thing|A football|I've been a pig's bladder.|I used to have 32 sides.|I get a pump now and then.|22 people want me.|You kick me.|football|soccer ball|ball
+thing|A zip|I was first shown to people in 1893, and I kept falling open.|I was first made for boots.|My name comes from the noise.|I have teeth.|You check I'm done up.|zip|zipper
+thing|A candle|I was once made of whale.|I tell you how old somebody is.|Birthday cakes have a lot of me.|I have a wick.|I melt while I work.|candle
+thing|A bicycle|The Wright brothers sold me before they made planes.|My first pedals were on the front wheel.|I helped women get about on their own in the 1890s.|I have a chain.|I have two wheels and a bell.|bicycle|bike|cycle|push bike
+thing|A tea bag|I may have been an accident.|I was first a little silk sample.|There's an argument about when milk comes into it.|I spend five minutes in hot water.|I make a cuppa.|tea bag|teabag|tea
+thing|A wheelbarrow|They had me in China about 2,000 years ago.|I've got one leg fewer than a table, if you count the wheel.|I carry bricks and small brothers.|I'm in the garden.|I have one wheel and two handles.|wheelbarrow|barrow
+food|Chocolate|I've been used as money.|I was a drink for a few thousand years before I was a bar.|I can make a dog very ill.|I melt at about your body's temperature.|I'm made from cocoa.|chocolate
+food|A pineapple|I was so posh that people rented me for parties.|I'm lots of small fruits stuck together.|I'll eat your tongue a bit, while you eat me.|I have a crown.|People fall out over me on pizza.|pineapple
+food|A tomato|People thought I was poisonous for 200 years.|I was ketchup, sold as medicine.|I'm a berry.|I'm a fruit, but not in a fruit salad.|I'm red, and I'm in your sauce.|tomato
+food|Honey|I last nearly for ever.|I've been found in tombs.|I'm made by being sick, more or less.|It takes about two million flowers to make a jar of me.|Bees make me.|honey
+food|A potato|I was the first vegetable grown in space.|I came from the Andes.|I can run a clock, with the right wires.|I have eyes, but I can't see.|I turn into chips.|potato
+food|Popcorn|I've been found in caves, thousands of years old.|I'm a drop of water in a hard coat.|I turn inside out.|I go to the cinema.|I go pop.|popcorn|pop corn
+food|Ackee|I came over from West Africa in the 1700s.|I'm related to the lychee.|You must wait until I open by myself.|I look like scrambled egg when I'm cooked.|I go with saltfish.|ackee
+food|An egg|The colour of my outside depends on my mum.|I'm stronger than I look, end to end.|If I float, throw me out.|I have a yolk.|A hen made me.|egg

@@ -1,0 +1,80 @@
+1|Paris|48.86|2.35|fr|We went up the tower. It took 674 steps, and then there was more of it.
+1|London|51.51|-0.13|gb|Saw the big clock. The bell's called Ben. The clock isn't.
+1|Cairo|30.04|31.24|eg|The pyramids are at the end of a bus route. Nobody tells you that.
+1|New York|40.71|-74.01|us|A huge green lady waved a torch at us. Bagels are good.
+1|Sydney|-33.87|151.21|au|The opera house looks like somebody dropped the plates. Went for a swim after.
+1|Rome|41.9|12.5|it|There's half a stadium in the middle of town. Cats live in it.
+1|Kingston|17.99|-76.79|jm|Went to Bob Marley's house. Patty for lunch, patty for tea.
+1|Tokyo|35.68|139.69|jp|One of the biggest cities there is, and nobody bumped into me once.
+1|Rio de Janeiro|-22.91|-43.17|br|There's a statue on the mountain with his arms out. I waved back.
+1|The North Pole|89.5|0|-|There's no land here. It's ice, on a sea. Every way is south.
+1|The South Pole|-89.5|0|aq|There's a pole at the pole. It's stripy. My nose has frozen.
+1|Moscow|55.76|37.62|ru|The church on the square looks like ice creams.
+1|Athens|37.98|23.73|gr|Climbed up to the old temple. Everybody here invented something.
+1|Beijing|39.9|116.4|cn|A day trip to a very long wall. I didn't do all of it.
+1|Madrid|40.42|-3.7|es|Tea's at ten at night. I've had to have two lunches.
+2|Machu Picchu|-13.16|-72.55|pe|A whole town on top of a mountain. A llama ate my map.
+2|The Taj Mahal|27.17|78.04|in|He built all this because he missed his wife. White marble, all of it.
+2|Venice|45.44|12.33|it|The bus is a boat. The taxi's a boat. The bin lorry's a boat.
+2|Istanbul|41.01|28.98|tr|Had breakfast in Europe and lunch in Asia. Same city.
+2|Reykjavik|64.15|-21.94|is|Sat outdoors in a hot pool, and it snowed on my head.
+2|Cape Town|-33.92|18.42|za|The mountain's flat on top. When the cloud comes over, they call it the tablecloth.
+2|Mount Everest|27.99|86.93|np|I can see it from here. That's near enough for me.
+2|The Grand Canyon|36.1|-112.1|us|It's a mile deep. I dropped my sandwich.
+2|Nairobi|-1.29|36.82|ke|There's a park with lions in it, and you can see the office blocks behind them.
+2|Montego Bay|18.47|-77.92|jm|Beach, then lunch, then beach. It's a hard life out west.
+2|Havana|23.11|-82.37|cu|All the cars are older than Grandad, and in better colours.
+2|Mumbai|19.08|72.88|in|They make more films here than anywhere. I was in the back of one.
+2|Singapore|1.35|103.82|sg|A whole country that's a city. I did all of it on the train.
+2|Dubai|25.2|55.27|ae|Went up the tallest building in the world. You can see tomorrow.
+2|Berlin|52.52|13.4|de|There used to be a wall through the middle. Bits of it are in the gift shops.
+2|Amsterdam|52.37|4.9|nl|More bikes than people. I've been rung at.
+2|Mexico City|19.43|-99.13|mx|It was built on a lake, and it's still sinking. The tacos make up for it.
+2|Buenos Aires|-34.6|-58.38|ar|They tango in the street here. I got my foot stood on.
+2|Hawaii|19.9|-155.6|us|Swam in the morning, saw lava at night, and there was snow up the mountain.
+2|The Great Barrier Reef|-18.29|147.7|-|You can see it from space. I saw it from a glass-bottomed boat.
+2|San Francisco|37.77|-122.42|us|The bridge is called golden, and it's orange. When you can see it.
+2|Hollywood|34.1|-118.33|us|The letters on the hill are taller than a house. They were an advert for houses.
+2|Edinburgh|55.95|-3.19|gb|There's a castle on a dead volcano. They fire a gun at one o'clock, and I dropped my chips.
+2|Dublin|53.35|-6.26|ie|There's a bridge here called the Ha'penny. It's free now.
+2|Naples|40.85|14.27|it|Had a pizza where they invented it. The mountain behind it smokes.
+2|Jerusalem|31.78|35.22|-|Three religions, one small hill. I took my shoes off a lot.
+2|Mecca|21.39|39.83|sa|People all over the world turn to face this way.
+2|Bridgetown|13.1|-59.62|bb|Flying fish for dinner. Cricket on the radio, in the taxi, in the bank.
+2|Port of Spain|10.65|-61.52|tt|Two days of carnival. I've got feathers in my ears.
+2|Nassau|25.05|-77.35|bs|Pigs swim at one of the islands. This one has the airport.
+3|Easter Island|-27.12|-109.37|-|Nearly 900 stone heads. They have bodies too, under the ground.
+3|Timbuktu|16.77|-3|ml|People say it when they mean the middle of nowhere. It had a great library.
+3|Petra|30.33|35.44|jo|You walk down a crack in the rock, and there's a pink building at the end of it.
+3|Angkor Wat|13.41|103.87|kh|The biggest temple in the world, and there are trees growing through the one next door.
+3|Victoria Falls|-17.92|25.86|zm|The local name means the smoke that thunders. I'm soaked.
+3|Loch Ness|57.3|-4.45|gb|Looked for four hours. Saw a duck.
+3|Stonehenge|51.18|-1.83|gb|Big stones, stood up by somebody, for some reason. There's a car park.
+3|Pompeii|40.75|14.49|it|A whole town stopped in the middle of its lunch.
+3|Zanzibar|-6.16|39.2|tz|Everything smells of cloves. They fought a war here that took about 40 minutes.
+3|Lake Titicaca|-15.8|-69.4|pe|There are islands here made of reeds. They bounce.
+3|Kilimanjaro|-3.07|37.35|tz|Snow, near the equator. I looked at it from the bottom with a cup of tea.
+3|Uluru|-25.34|131.04|au|One enormous red rock, a very long way from the shops.
+3|The Galapagos|-0.8|-91.1|ec|The birds have never learned to be scared of anybody. One sat on my hat.
+3|Yellowstone|44.6|-110.5|us|The ground's boiling. A hole in it goes off about every hour and a half.
+3|Chernobyl|51.39|30.1|ua|Nobody lives here now. The wolves are doing well.
+3|Marrakesh|31.63|-8|ma|Got lost in the market, bought a lamp to get out.
+3|Kathmandu|27.72|85.32|np|Everybody here is either going up a mountain or has just come down.
+3|Ulaanbaatar|47.89|106.91|mn|The coldest capital city there is. Half of it's tents, and the tents are warmer.
+3|Ushuaia|-54.8|-68.3|ar|They call it the end of the world. There's a post office with a stamp that says so.
+3|Lagos|6.52|3.38|ng|The traffic's so slow you can buy your whole dinner through the window.
+3|Addis Ababa|9.03|38.74|et|They have their own calendar here, with 13 months in it. I've got seven years younger.
+3|Samarkand|39.65|66.97|uz|It was halfway along the Silk Road. The buildings are the blue of a good biro.
+3|Tromso|69.65|18.96|no|Green lights in the sky all night. In summer they don't bother with night.
+3|Bora Bora|-16.5|-151.74|-|An old volcano with a sea round it, and a hotel on legs.
+3|Dodoma|-6.17|35.74|tz|Hardly anybody guesses this one's the capital.
+3|Canberra|-35.28|149.13|au|Two bigger cities argued, so they built this in between.
+3|Wellington|-41.29|174.78|nz|My hat's gone. So have I, nearly. It's the windy one.
+3|Quebec City|46.81|-71.21|ca|It has walls round it, and everybody speaks French.
+3|The Bermuda Triangle|26|-71|-|I'm fine. Everybody's fine. It's just busy, and the weather's bad.
+3|Nuuk|64.18|-51.69|gl|The biggest island in the world, and nearly all of it's under ice. This is its biggest town.
+3|Antananarivo|-18.88|47.51|mg|Came to see the lemurs. One of them came to see me.
+3|Pisa|43.72|10.4|it|Did the photo. You know the one.
+3|Bethlehem|31.7|35.2|-|There was room at the inn. I'd booked.
+3|Port Royal|17.94|-76.84|jm|Half of it fell in the sea in 1692. There were a lot of pirates, and then there weren't.
+3|Vatican City|41.9|12.45|it|I've been round the whole country, and I'm still in time for lunch.

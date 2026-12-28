@@ -1,0 +1,2 @@
+import b1 from'../data/bank1.txt';import b2 from'../data/bank2.txt';import{mcq}from'./core.js';export const BANK=mcq(b1+'\n'+b2);
+export const SUBJ={space:'Space',animals:'Animals',body:'Your body',food:'Food',places:'Places',history:'A long time ago',science:'Science',music:'Music',art:'Art',sport:'Sport and games',words:'Words',things:'Everyday things',nature:'Outdoors',books:'Books',numbers:'Numbers'};

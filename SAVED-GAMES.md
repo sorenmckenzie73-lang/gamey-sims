@@ -47,20 +47,20 @@ How each kind is rebuilt is in `README.md`. Kit games: `tools/factory/kit/make.p
 | Tiny Town | Build a town. Then see what goes wrong. | World building | `tools/factory/world` |
 | Who Lit the Lamp? | Nobody lives there. The light’s on. | Adventure | `tools/factory/kit/games/who-lit-the-lamp` |
 | Near Miss | Miss the truck by an inch. Get paid for it. | Driving | `tools/factory/drive` |
-| Stickman Sprint | He never stops running | Running | `stickman-sprint.html (hand made, one file)` |
-| Evolve Island | You turn into something new | Balance | `evolve-island.html (hand made, one file)` |
+| Stickman Sprint | He never stops running | Running | `tools/factory/specs.mjs` and `guide.mjs`, built by `factory.mjs` |
+| Evolve Island | You turn into something new | Balance | `tools/factory/specs.mjs` and `guide.mjs`, built by `factory.mjs` |
 | Blob Gauntlet | Twelve blobs go in. One comes out. | Running | `tools/factory/blob` |
 | Zip Up | Nobody finds it easy | Climbing | `zip-up.html (hand made, one file)` |
-| Soda Rising | The soda never stops | Climbing | `soda-rising.html (hand made, one file)` |
-| Rush Hour | Beat the clock | Running | `rush-hour.html (hand made, one file)` |
-| Moon Hop | Gravity: one third | Space | `moon-hop.html (hand made, one file)` |
-| Slippery Snow | Good luck stopping | Balance | `slippery-snow.html (hand made, one file)` |
-| Don’t Stop | Everything falls | Running | `dont-stop.html (hand made, one file)` |
-| Windy Rooftops | The wind pushes back | Balance | `windy-rooftops.html (hand made, one file)` |
-| Pirate Planks | The sea is hungry | Balance | `pirate-planks.html (hand made, one file)` |
-| Lights Out | You can’t see far | Timing | `lights-out.html (hand made, one file)` |
-| Can’t Stop Bouncing | You never stop jumping | Balance | `cant-stop-bouncing.html (hand made, one file)` |
-| Rolling Pins | Jump the bar | Timing | `rolling-pins.html (hand made, one file)` |
+| Soda Rising | The soda never stops | Climbing | `tools/factory/specs.mjs` and `guide.mjs`, built by `factory.mjs` |
+| Rush Hour | Beat the clock | Running | `tools/factory/specs.mjs` and `guide.mjs`, built by `factory.mjs` |
+| Moon Hop | Gravity: one third | Space | `tools/factory/specs.mjs` and `guide.mjs`, built by `factory.mjs` |
+| Slippery Snow | Good luck stopping | Balance | `tools/factory/specs.mjs` and `guide.mjs`, built by `factory.mjs` |
+| Don’t Stop | Everything falls | Running | `tools/factory/specs.mjs` and `guide.mjs`, built by `factory.mjs` |
+| Windy Rooftops | The wind pushes back | Balance | `tools/factory/specs.mjs` and `guide.mjs`, built by `factory.mjs` |
+| Pirate Planks | The sea is hungry | Balance | `tools/factory/specs.mjs` and `guide.mjs`, built by `factory.mjs` |
+| Lights Out | You can’t see far | Timing | `tools/factory/specs.mjs` and `guide.mjs`, built by `factory.mjs` |
+| Can’t Stop Bouncing | You never stop jumping | Balance | `tools/factory/specs.mjs` and `guide.mjs`, built by `factory.mjs` |
+| Rolling Pins | Jump the bar | Timing | `tools/factory/specs.mjs` and `guide.mjs`, built by `factory.mjs` |
 | Take the Moon Away | What goes wrong first? | Science | `tools/factory/kit/games/take-the-moon-away` |
 | Too Close | What is it? | Brain games | `tools/factory/kit/games/too-close` |
 | Picky Eater | He won’t say what he likes. | Brain games | `tools/factory/kit/games/picky-eater` |
@@ -97,3 +97,4 @@ How each kind is rebuilt is in `README.md`. Kit games: `tools/factory/kit/make.p
 | Sky Courier | Fly parcels between floating islands. | Flying | `sky-courier.html (hand made, one file)` |
 | Marble Run Architect | Build a track and drop a marble down it. | Puzzle | `marble-run.html (hand made, one file)` |
 | Gravity Slingshot | Bend a rocket round the planets. | Space | `gravity-slingshot.html (hand made, one file)` |
+| First Day as the Boss | You’re in charge now | Strategy | `tools/factory/kit/games/first-day-as-the-boss` |

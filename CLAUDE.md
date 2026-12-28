@@ -120,3 +120,11 @@ Ten more have **no talking**: hurry-up, zoomed-in, whose-shadow, odd-duck, flag-
 - `data/`: the questions. Change the words of a voiced line and `python3 voice.py` has to record it again (it needs the voice setup in tools/hosts). A line with no recording shows as text.
 - `test/play.py SLUG 6` has robots play it on six screens, with six amounts of brain. `node test/db.mjs` first if the questions changed.
 - `gen_socks.py` makes the sock puzzles and proves each has one answer.
+
+## The leaderboard
+- `js/board.js` (points, names, the strip on a game's end screen), `js/leaderboard.js` (the page), `server/worker.js` (counts everything). The words in `TITLES` and `BGS` in `js/board.js` go with the numbers in the same places in `server/worker.js`: only ever add to the end of both.
+- Points are 10 a star, 20 a star on Today's, 50 a goal, best go on each round each week. Never let a pass buy points, never add prizes, chance or made-up players, and never let people type a name: many players are children.
+- A new game on the quiz engine is on the board by itself once it's in `catalog.json`. The server reads `games.json` every hour.
+- Characters: `img/pals/pals.json` has the order they're won in. Add new ones to the end of `stars`, or `club` for the members' ones (one a week, 52 so far, so add more before December 2027).
+- The vote: change `VOTE` in `server/worker.js` (a new round name and the choices), then deploy.
+- Tests: `server/tests/board.mjs` (rules), `board_srv.mjs` with `board_ui.py` (the pages). Paths at the top of each need setting for your machine.

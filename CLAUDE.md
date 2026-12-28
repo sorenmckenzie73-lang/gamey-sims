@@ -4,8 +4,25 @@
 The owner had every game taken off the site. **Do not put a game on `main` unless the owner has chosen it in the Game maker (or asked for it by name), played the private version and said yes.** Do not bring old games back, and do not carry on with a list of games from an older chat.
 1. The owner picks a game in the Game maker page (his private Claude page called "Game maker"). Each order is a document in its `games` list: type, play, place, characters, pieces, look, voices, length, idea.
 2. All 92 old games, with how each was made, are on the branch `saved-games-2026-12-27` (`SAVED-GAMES.md`). An order's `play` names the saved game to start from; one that starts with `new-` has none. Always build a new game with its own rules and look. Never republish the old one under a new name.
-3. Pieces: `tools/library/packs.json` and `assets.csv.gz` list 80,992 free pieces with maker and licence. `python3 tools/library/get_assets.py "Pack Name" OUT` downloads one.
+3. Pieces: `tools/library/packs.json` and `assets.csv.gz` list 89,610 free pieces with maker, licence, proof and the exact version checked. `python3 tools/library/get_assets.py "Pack Name" OUT` downloads one.
 4. Build, test (the 30-player gate below), give the owner a private playable page, wait for his yes, then add it here.
+
+### Every order also says
+- **`host`**: every game has a host who speaks. Voices and lines: `tools/hosts/record.py` (Kokoro, Apache-2.0; voice files come from npm `kokoro-js`). The host greets, reacts to how the player is doing (fast, slow, streak, near miss, wrong again) and has at least five lines for each moment so nothing repeats in a sitting. Words on screen too, and a switch to turn voices off.
+- **`mix`, `join`, `themes`**: two kinds that need each other, never two games glued side by side. Say in one line how the first changes the second.
+- **`full`**: the list the owner was shown. Every line of it must be true of the finished game.
+- **`q`, `subjects`**: for quizzes. Each fact is checked against a source, with the source kept in the game's folder. Mix easy, medium and hard, and answers that aren't all names of people. A good question lets people find out they do know it.
+- **`video`**: made from the real game after the owner says yes to it, with the host talking (skill `any-game-shorts`). Music for videos is written by our own code, never a downloaded track, so nobody can claim it.
+- **`like`**: a game or show the owner named. Use its kind of rules only. Never its name, logo, look, music, characters, levels, catchphrases or questions.
+
+### What quiz shows do well (use it)
+A ladder with safe steps; an offer that tempts you to risk more; help you can use once; the lights and music climbing with the stakes; one task at a time and few choices; a round that everybody at home can shout at; a last question that nearly nobody gets. Schools' style: opening round, three 60-second speed rounds, buzzer round with five seconds to answer.
+
+### Puzzles
+`tools/brain/brainkit.js` makes 21 kinds of puzzle from a seed, each proved to have one right answer (`node tools/brain/test.mjs`). Never call a score an IQ, and never say a game makes anybody cleverer.
+
+### Rights
+Use only what is in `tools/library`. Keep `LICENSES.csv` with each game, and the MIT, ISC, Apache and OFL notices in its credits. Before using a piece, look at it: if it looks like a known character, brand or logo, leave it out. Nobody can promise that a stranger never uploaded something that wasn't theirs, so prefer Kenney, KayKit and Quaternius, who made their own packs.
 
 ### It must not look AI-made
 - One art style a game, from one maker's packs or drawn in one hand. Never mix three styles because they were free.

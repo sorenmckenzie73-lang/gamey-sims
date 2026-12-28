@@ -108,6 +108,7 @@ Ten more have **no talking**: hurry-up, zoomed-in, whose-shadow, odd-duck, flag-
 
 - `paint()` draws the whole round on one canvas (question, clock, picture, answers) for any shape of screen, with real see-through buttons on top. The same drawing makes the videos, so what you see is what you film.
 - `src/film.js` is the **Make a video** button: tall 1080x1920 or wide 1920x1080. Words keep clear of the parts YouTube Shorts and TikTok cover. `src/band.js` is the music and noises. Volt never speaks in these.
+- `src/crew.js` has the twenty characters (`K.crew('chip',x,z,size,turn,y)`, then `K.act(g,t,m,i)` each frame: they jump when you're right and droop when you're wrong). They never talk. Portraits: `gen_crew.py` to `img/crew`. Who they are is on the Characters page.
 - Words may never be small, faint or cut off. `python3 test/film_check.py` measures every word in every video; `test/play.py` measures them in play on six screens.
 - `python3 film.py SLUG tall|wide N OUT.mp4` makes a finished video on a machine with no screen.
 - Pictures: `gen_pics.py` (Fluent emoji, MIT) to `img/big` and `img/svg`. Flags: flag-icons (MIT) in `img/flags`. Tunes in `data/tunes.txt` are all old enough to be free.

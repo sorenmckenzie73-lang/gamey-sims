@@ -1,0 +1,5 @@
+import{Stage,T}from'./three/gloss3d.js';import{toys}from'./toy.js';
+const c=document.getElementById('c'),V=new Stage(c,false,{env:.5});V.size(innerWidth,innerHeight,2);const K=toys(V);K.whole=true;K.sky('#8fd0f0','#cfeefa','#f4fbff');V.sun(0xffffff,2.4,[-6,14,12],16,0xffffff,0x9aa0c0,.95);const n=K.crewList,one=new URLSearchParams(location.search).get('one');
+if(one){window.shot=(k,m={})=>{V.s.children.filter(o=>o.isGroup&&o.n).forEach(o=>V.s.remove(o));const g=K.crew(k,0,0,1,-.28);K.act(g,1.2,m,0);g.updateMatrixWorld(true);const b=new T.Box3().setFromObject(g),q=b.getCenter(new T.Vector3()),z=b.getSize(new T.Vector3());K.look({at:[q.x,q.y,0],from:[0,.1,1],w:Math.max(z.x*1.08,3.2),h:Math.max(z.y*(k==='inky'?1.25:1.1),3),area:[0,0,1,1],fov:24});V.s.background=new T.Color(m.bg||0);V.frame(.02);return c.toDataURL('image/png');};window.N=n;}
+else{K.B(V.s,60,.4,60,0xe8f0e0,0,-.2,0);n.forEach((k,i)=>K.act(K.crew(k,(i%5-2)*4,-(i/5|0)*4.6+4,1,0),1+i,null,i));K.look({at:[0,1.4,-2.6],from:[0,.62,1],w:20,h:19,area:[0,0,1,1]});V.frame(.02);setTimeout(()=>V.frame(.02),500);}
+window.OK=1;

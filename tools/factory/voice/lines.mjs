@@ -1,0 +1,17 @@
+// Writes down every line the four game shows can say, so record.py can record them. node voice/lines.mjs > /tmp/lines.json
+const G='../kit/games/',I=p=>import(G+p),out={};const R=[...Array(24)].map((_,i)=>i/24+.001);
+const set=()=>{const s=new Set();s.v=t=>t&&s.add('volt|'+t);s.g=t=>t&&s.add('goose|'+t);return s;};
+const WHOS=async g=>{const m=await I(g+'/show.js');return Object.values(m.WHO||{}).map(w=>w.name||w.n).filter(Boolean);};
+{const s=set(),{SAY,HONK}=await I('beat-the-goose/lines.js'),{NAMES}=await I('beat-the-goose/show.js'),{KNOW}=await I('beat-the-goose/know.js'),W=await WHOS('beat-the-goose');
+ for(const r of R){for(const d of[{lives:3},{}]){s.v(SAY.open(r,{def:d}));}for(const q of[0,1])s.v(SAY.mine(r,{r:q}));for(const k of['look','lock','both','you','none','good','bad','win'])s.v(SAY[k](r));for(const w of W){s.v(SAY.his(r,{},w));s.v(SAY.near(r,{},w));s.v(SAY.lose(r,{},w));s.v(SAY.him(r).replace('The Goose',w));}s.v(SAY.near(r,{},'You'));for(const n of Object.values(NAMES))s.v(SAY.kind(r,{},n));}
+ for(const k of['twice','time','stake'])s.v(SAY[k]());for(const n of Object.values(NAMES))s.v(n+'. Good luck.');for(let g=0;g<41;g++)s.v(SAY.end(0,{got:g}));s.v('Everybody got it!');for(const l of[...HONK.won,...HONK.lost])s.g(l);
+ for(const q of KNOW)s.v(q.tf?`True or false? ${q.q}`:q.q);for(const h of HONK.know)for(const o of['true','false'])s.g(h.replace('OPT',o).replace(/^./,c=>c.toUpperCase()));out['beat-the-goose']=[...s];}
+{const s=set(),{SAY,HONK}=await I('bigger-than-a-bus/lines.js'),{SETS}=await I('bigger-than-a-bus/things.js'),W=[...await WHOS('bigger-than-a-bus')];
+ for(const r of R){for(const d of[{lives:3},{}])s.v(SAY.open(r,{def:d}));for(const k of['lock','good','bad','none','kept','win','sum'])s.v(SAY[k](r));s.v(SAY.choose(r,{}));for(const w of W){s.v(SAY.lose(r,w));s.v(SAY.bank(r,[w]));}s.v(SAY.bank(r,['You']).replace('You’s','You’ve'));for(const q of Object.values(SETS))for(const t of q.L){s.v(SAY.line(r,{},q,t));s.v(SAY.last(r,{},q,t));s.v(SAY.ask(r,t));}}
+ s.v(SAY.time());s.v(SAY.full(0));for(let g=0;g<31;g++)s.v(SAY.end(0,{ok:g}));for(const L of Object.values(HONK))for(const l of L)s.g(l);out['bigger-than-a-bus']=[...s];}
+{const s=set(),{SAY,HONK}=await I('go-on-then/lines.js'),W=await WHOS('go-on-then');
+ for(const r of R){for(const d of[{lives:3},{}])s.v(SAY.open(r,{def:d}));for(const k of['go','shut','sum','win'])s.v(SAY[k](r));for(const w of['You',...W]){s.v(SAY.ask(r,w));s.v(SAY.good(r,w));s.v(SAY.bad(r,w));if(w!=='You')s.v(SAY.lose(r,w));for(let n=1;n<12;n++)for(const c of[null,'You',...W])if(c!==w)s.v(SAY.dare(r,c,w,n));}}
+ for(const l of Object.values(SAY.call))s.v(l);s.v(SAY.last);s.v(SAY.late());for(let g=0;g<31;g++)s.v(SAY.end({ok:g}));for(let n=1;n<13;n++)for(const l of HONK.bid(n)){s.g(l);}for(const k of['out','good','call'])for(const l of HONK[k])s.g(l);s.add('critter|Go on then!');const{word,cap}=await I('go-on-then/lines.js');for(let n=1;n<13;n++)s.add('critter|'+cap(word(n))+'.');out['go-on-then']=[...s];}
+{const s=set(),L=await I('the-floor-is-lying/lines.js'),A=await I('the-floor-is-lying/ask.js');for(const k of['OPEN','HUSH','SAFE','FELL','ALL','ONLY','SWAP'])for(const l of L[k])s.v(l);s.v(L.MORE);for(const k of['GLUB','HA'])for(const l of L[k])s.g(l);for(const a of L.HONKTF)for(const l of a)s.g(l);
+ for(const k of A.KINDS)for(const n of[2,3,4])for(let i=0;i<(n===2?60:400);i++){const q=A.make(i*13+n,k,n,1.6);if(q)s.v(q.q);}out['the-floor-is-lying']=[...s];}
+console.log(JSON.stringify(out));

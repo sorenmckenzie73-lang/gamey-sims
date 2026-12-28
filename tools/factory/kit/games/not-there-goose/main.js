@@ -3,7 +3,7 @@
 //  * You find places by turning a real globe, so you learn where things are next to each other, and how big they really are. Flat maps get that wrong.
 //  * If you miss, you're told where you hit, how far off you were, and which way to go. So there's always a next move, even if you'd never heard of the place.
 //  * Places you missed come round again. Every delivery ends with something to remember it by.
-import{Kit,esc}from'../../core/kit.js';import{Stage}from'../../core/three/gloss3d.js';import{build}from'./view.js';import{C,BY,LB,mid,wide,wrap,at,far}from'./geo.js';import{F}from'../flags-in-the-wash/flags.js';import{drawFlag}from'../flags-in-the-wash/view.js';
+import{Voice}from'../../core/voice.js';import{Kit,esc}from'../../core/kit.js';import{Stage}from'../../core/three/gloss3d.js';import{build}from'./view.js';import{C,BY,LB,mid,wide,wrap,at,far}from'./geo.js';import{F}from'../flags-in-the-wash/flags.js';import{drawFlag}from'../flags-in-the-wash/view.js';
 import{LV,CH,CHN,POOL,CAN,fresh,begin,step as tickS,drop,next,land,won,bot,sim,slack,FLY}from'./post.js';import{OPEN,GO,YES,EDGE,GY,GN,SEA,LATE,TRIES,FREE,wind,miss,list,pick,Cap}from'./lines.js';import{Volt}from'../beat-the-goose/volt.js';
 const{min,max,abs,floor,round,sin,cos,hypot,ceil,exp,PI}=Math,$=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],CALM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let SN=null,K,V,W,S=null,s={ph:'menu'},TT=0,rob=null,MD=null,VO=null;const nm=id=>BY[id].n,ASKED=C.filter(c=>LB[c.i]),ST=ASKED.length,RG={eu:'Europe',af:'Africa',as:'Asia',xx:'Europe and Asia',na:'North and Central America',ca:'The Caribbean',sa:'South America',oc:'Oceania'};
@@ -14,7 +14,7 @@ function make(i,md,seed,z){s={ph:'on',i,md:md||null,seed,vx:0,vy:0,z:1,p:{}};con
  if(z){Object.assign(S,{i:z.at,score:z.score,ok:z.ok,first:z.first,lost:z.lost,had:z.had.slice(),force:{id:z.id,kd:z.kd}});begin(S);}else{const q=fresh(D,seed,S.o);begin(q);SN={i,md:s.md,seed,at:0,score:0,ok:0,first:0,lost:0,had:[],id:q.J.id,kd:q.J.kd};S.ev.push({k:'open'});}flush();}
 const snap=()=>{SN={i:s.i,md:s.md,seed:s.seed,at:S.i,score:S.score,ok:S.ok,first:S.first,lost:S.lost,had:S.had.slice(0,-1).slice(-80),id:S.J.id,kd:S.J.kd};};
 const J=()=>S?.J,on=()=>S&&s.ph==='on'&&S.ph==='job';
-const honk=(t,sec=2.8)=>{const e=$('#ngg');s.gt=sec;if(!e)return;e.textContent=t;e.hidden=false;W.gh=min(1.2,.3+t.length*.025);K.tone(330,.12,'sawtooth',.045,240);K.tone(300,.15,'sawtooth',.045,210,.14);},noG=()=>{const e=$('#ngg');if(e)e.hidden=true;s.gt=0;},volt=(t,p)=>{VO?.say(t,null,p);s.vs=t;},tag=(t,p,c='')=>{const e=$('#ngt');s.tag=t?p:null;if(e){e.hidden=!t;e.textContent=t||'';e.className=c;}};
+const honk=(t,sec=2.8)=>{Voice.say(t,'goose');const e=$('#ngg');s.gt=sec;if(!e)return;e.textContent=t;e.hidden=false;W.gh=min(1.2,.3+t.length*.025);K.tone(330,.12,'sawtooth',.045,240);K.tone(300,.15,'sawtooth',.045,210,.14);},noG=()=>{const e=$('#ngg');if(e)e.hidden=true;s.gt=0;},volt=(t,p)=>{VO?.say(t,null,p);s.vs=t;},tag=(t,p,c='')=>{const e=$('#ngt');s.tag=t?p:null;if(e){e.hidden=!t;e.textContent=t||'';e.className=c;}};
 const LBL={n:j=>'Take this to',c:()=>'Take this to the country with this capital',f:()=>'Only a flag on this one',b:()=>'Find who lives next door to all of these',s:()=>'The Goose drew this one'};
 // ---- what happens ----
 function flush(){const E=S.ev;S.ev=[];for(const e of E)switch(e.k){

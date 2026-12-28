@@ -3,7 +3,7 @@
 //  * You answer with your feet, in front of a crowd. The crowd's right more often than not, so following them is tempting, and some nights they're nearly always wrong.
 //  * You're told why straight afterwards, with where it came from. The ones you fell on are kept in a list, so you can look at them again.
 //  * Coins turn up on both floors, so you've got a reason to leave the safe one.
-import{Kit,esc}from'../../core/kit.js';import{Stage}from'../../core/three/gloss3d.js';import{build,FOLK,COL,SIGN}from'./view.js';import{LV,CH,CHN,need,fresh,begin,shape,step as tickS,next,barge,bot,sim,won,alive,floorAt,mid,pw}from'./floor.js';import{OPEN,HUSH,SAFE,FELL,ALL,ONLY,SWAP,HONK,HONKTF,GLUB,HA,MORE,pick}from'./lines.js';import{Volt}from'../beat-the-goose/volt.js';
+import{Voice}from'../../core/voice.js';import{Kit,esc}from'../../core/kit.js';import{Stage}from'../../core/three/gloss3d.js';import{build,FOLK,COL,SIGN}from'./view.js';import{LV,CH,CHN,need,fresh,begin,shape,step as tickS,next,barge,bot,sim,won,alive,floorAt,mid,pw}from'./floor.js';import{OPEN,HUSH,SAFE,FELL,ALL,ONLY,SWAP,HONK,HONKTF,GLUB,HA,MORE,pick}from'./lines.js';import{Volt}from'../beat-the-goose/volt.js';
 const{min,max,abs,floor,round,sin,hypot,ceil}=Math,$=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],CALM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let SN=null,K,V,W,S=null,s={ph:'menu'},TT=0,rob=null,MD=null,VO=null;
 const M0=()=>{const m=K.meta;if(!Array.isArray(m.fell))m.fell=[];if(!(m.me>=0&&m.me<FOLK.length))m.me=0;return m;},today=()=>floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
@@ -11,7 +11,7 @@ const DAY=n=>({name:'Tonight’s show',n:[2,3],R:8,T:10.5,kinds:'tall heavy fast
 const defOf=(i,md)=>md?md.end?EVER:DAY(md.day):LV[i],R=k=>{const x=sin((S.seed%9973)*12.9+S.q*78.2+k*37.7)*43758.5;return x-floor(x);},tall=()=>K.w/K.h<.85;
 function make(i,md,seed,z){s={ph:'on',i,md:md||null,seed};S=fresh(defOf(i,md),seed);shape(S,tall());if(z){for(S.q=0;S.q<z.q;S.q++)begin(S);S.ev.length=0;S.hearts=z.hearts;S.falls=z.falls;S.coins=z.coins;S.ok=z.ok;for(const a of S.A)if(!a.you){a.on=z.on.includes(a.id)?1:0;a.fall=0;}begin(S);}else{SN={i,md:s.md,seed,q:0,hearts:S.hearts,falls:0,coins:0,ok:0,on:S.A.filter(a=>!a.you).map(a=>a.id)};S.ev.push({k:'open'});}W.cast(S.A,M0().me);W.pan.forEach(p=>p.x=null);lay();flush();}
 const snap=()=>{SN={i:s.i,md:s.md,seed:s.seed,q:S.q,hearts:S.hearts,falls:S.falls,coins:S.coins,ok:S.ok,on:S.A.filter(a=>a.on&&!a.you).map(a=>a.id)};};
-const on=()=>S&&s.ph==='on'&&S.ph==='ask',honk=(t,sec=2.6)=>{const e=$('#flg');s.gt=sec;if(!e)return;e.textContent=t;e.hidden=false;W.gh=min(1.2,.3+t.length*.025);K.tone(330,.12,'sawtooth',.045,240);K.tone(300,.15,'sawtooth',.045,210,.14);},volt=(t,p)=>{if(VO){VO.say(t,null,p);s.vs=t;}},noG=()=>{const e=$('#flg');if(e)e.hidden=true;s.gt=0;};
+const on=()=>S&&s.ph==='on'&&S.ph==='ask',honk=(t,sec=2.6)=>{Voice.say(t,'goose');const e=$('#flg');s.gt=sec;if(!e)return;e.textContent=t;e.hidden=false;W.gh=min(1.2,.3+t.length*.025);K.tone(330,.12,'sawtooth',.045,240);K.tone(300,.15,'sawtooth',.045,210,.14);},volt=(t,p)=>{if(VO){VO.say(t,null,p);s.vs=t;}},noG=()=>{const e=$('#flg');if(e)e.hidden=true;s.gt=0;};
 function flush(){const E=S.ev;S.ev=[];let f=0;for(const e of E)switch(e.k){
  case'open':noG();volt(pick(R(1),OPEN),'wave');K.sfx('whoosh');signs();plaque();break;
  case'ask':snap();noG();s.beep=99;s.tg=null;s.next=0;volt(S.Q.q,'you');K.tone(523,.1,'triangle',.1);K.tone(784,.16,'triangle',.1,0,.1);lay();signs();plaque();break;

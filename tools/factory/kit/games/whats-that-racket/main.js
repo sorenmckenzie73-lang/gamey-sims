@@ -3,7 +3,7 @@
 //  * It's real noises, recorded by real people, so you're listening the way you do at home. Nothing's offered next to something it could be mistaken for.
 //  * Eight sorts of listening: what it is, how many, which gaps, up or down, what shape, what order, what's missing, and two at once.
 //  * You don't have to be able to hear it. "Show me it" puts every noise on the screen, and it doesn't cost you anything.
-import{Kit,esc}from'../../core/kit.js';import{Stage}from'../../core/three/gloss3d.js';import{build,file,COL}from'./view.js';import*as Sn from'./sound.js';import{N,IDS}from'./noises.js';
+import{Voice}from'../../core/voice.js';import{Kit,esc}from'../../core/kit.js';import{Stage}from'../../core/three/gloss3d.js';import{build,file,COL}from'./view.js';import*as Sn from'./sound.js';import{N,IDS}from'./noises.js';
 import{LV,CH,CHN,KD,LIFE,fresh,choose,answer,again,canHear,canPick,next,step as tickS,won,bot,sim,awake,left,make as mkQ}from'./racket.js';import*as Li from'./lines.js';import{Volt}from'../beat-the-goose/volt.js';
 const{pick}=Li,{min,max,abs,floor,round,sin,ceil}=Math,$=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],CALM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let SN=null,K,V,W,S=null,s={ph:'menu'},TT=0,rob=null,MD=null,VO=null;
@@ -12,7 +12,7 @@ const DAY=n=>({name:'Tonight',c:3,r:2,q:['wo2cth','wnr2hw','w2tocn','whrno2','ww
 const defOf=(i,md)=>md?md.end?EVER(md.n||0):DAY(md.day):LV[i],R=k=>{const x=sin((S.seed%9973)*12.9+S.at*78.2+k*37.7)*43758.5;return x-floor(x);};
 const KEEP=['lost','again','at','score','ok'],snap=()=>{const z={i:s.i,md:s.md,seed:s.seed,up:S.up.join(''),tr:S.tr.slice()};for(const k of KEEP)z[k]=S[k];return z;};
 function make(i,md,seed,z){Sn.stop();s={ph:'on',i,md:md||null,seed,cur:0,sel:0,hot:-1};S=fresh(defOf(i,md),seed,{lost:md?.lost||0});if(z){for(const k of KEEP)S[k]=z[k];S.up=[...z.up].map(Number);S.tr=z.tr.slice();S.q=S.q.map((q,j)=>q&&z.tr[j]?mkQ(seed*4099+j*271+z.tr[j]*7907+3,S.kd[j],S.def.e):q);S.ph='pick';}W.set(S);SN=snap();S.ev.push({k:z?'pick':'open'});s.cur=S.up.indexOf(1);s.top=0;if(!rob||window.kitFilm)Sn.load(K,S.q);flush();}
-const ins=()=>S&&s.ph==='on',asking=()=>ins()&&S.ph==='ask',q0=()=>S.q[S.i],volt=(t,p)=>{VO?.say(t,null,p);s.vs=t;},noG=()=>{const e=$('#flg');if(e)e.hidden=true;s.gt=0;},honk=(t,sec=2.6,mute)=>{const e=$('#flg');s.gt=sec;if(!e)return;e.textContent=t;e.hidden=false;W.gh=min(1,.3+t.length*.025);if(!mute){K.tone(330,.12,'sawtooth',.045,240);K.tone(300,.15,'sawtooth',.045,210,.14);}};
+const ins=()=>S&&s.ph==='on',asking=()=>ins()&&S.ph==='ask',q0=()=>S.q[S.i],volt=(t,p)=>{VO?.say(t,null,p);s.vs=t;},noG=()=>{const e=$('#flg');if(e)e.hidden=true;s.gt=0;},honk=(t,sec=2.6,mute)=>{Voice.say(t,'goose');const e=$('#flg');s.gt=sec;if(!e)return;e.textContent=t;e.hidden=false;W.gh=min(1,.3+t.length*.025);if(!mute){K.tone(330,.12,'sawtooth',.045,240);K.tone(300,.15,'sawtooth',.045,210,.14);}};
 const showing=()=>!!(M0().show||s.nosnd||!(K.audio?.()?.on??true));
 function play(){const q=q0();s.pt=0;s.nosnd=0;s.shown=-1;const e=$('#rkb');if(e)e.innerHTML='';if(rob&&!window.kitFilm)return;const me=s,i=S.i,at=S.at;Sn.play(K,q,{muffle:S.def.tw.includes('m'),goose:S.def.tw.includes('g')}).then(ok=>{if(!ok&&me===s&&S.i===i&&S.at===at&&S.ph==='ask')s.nosnd=1;});if(S.def.tw.includes('g'))W.gh=q.len;}
 function flush(){const E=S.ev;S.ev=[];for(const e of E)switch(e.k){

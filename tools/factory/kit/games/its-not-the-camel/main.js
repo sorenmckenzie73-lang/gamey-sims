@@ -3,7 +3,7 @@
 //  * You never have to know the answer. You have to know what it isn't, and most people know a lot more of that.
 //  * Every clue makes you think about everything that's still up there, not just the one you've got your eye on.
 //  * We only ask when the answer's certain for every balloon in the sky. If somebody could argue about one, that clue isn't used.
-import{Kit,esc}from'../../core/kit.js';import{Stage}from'../../core/three/gloss3d.js';import{build,file}from'./view.js';import{ALL,BY,SN as KN,say}from'./facts.js';
+import{Voice}from'../../core/voice.js';import{Kit,esc}from'../../core/kit.js';import{Stage}from'../../core/three/gloss3d.js';import{build,file}from'./view.js';import{ALL,BY,SN as KN,say}from'./facts.js';
 import{LV,CH,CHN,fresh,begin,pop,claim,canClaim,alive,bad,next,step as tickS,won,bot,sim,LOOK}from'./pop.js';import{OPEN,YES,CL,GOT,SLIPS,WRONG,SLIP,SLOW,HON,PIN,PINW,pick}from'./lines.js';import{Volt}from'../beat-the-goose/volt.js';
 const{min,max,abs,floor,round,sin,hypot,ceil}=Math,$=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],CALM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let SN=null,K,V,W,S=null,s={ph:'menu'},TT=0,rob=null,MD=null,VO=null;const NB=Object.keys(BY).length;
@@ -12,7 +12,7 @@ const KS=Object.keys(ALL),DAY=n=>({name:'Today’s sky',k:KS,N:9,n:6,T:12.5,tw:[
 const defOf=(i,md)=>md?md.end?EVER:DAY(md.day):LV[i],R=k=>{const x=sin((S.seed%9973)*12.9+S.i*78.2+(S.J?.c||0)*9.7+(S.J?.pops||0)*3.1+k*37.7)*43758.5;return x-floor(x);};
 function make(i,md,seed,z){s={ph:'on',i,md:md||null,seed};S=fresh(defOf(i,md),seed);W.set([]);if(z){Object.assign(S,{i:z.at,score:z.score,ok:z.ok,lost:z.lost,slips:z.slips});begin(S);}else{SN={i,md:s.md,seed,at:0,score:0,ok:0,lost:0,slips:0};S.ev.push({k:'open'});}flush();}
 const snap=()=>{SN={i:s.i,md:s.md,seed:s.seed,at:S.i,score:S.score,ok:S.ok,lost:S.lost,slips:S.slips};};
-const J=()=>S?.J,on=()=>S&&s.ph==='on'&&S.ph==='clue',honk=(t,sec=2.4)=>{const e=$('#flg');s.gt=sec;if(!e)return;e.textContent=t;e.hidden=false;W.gh=min(1,.3+t.length*.025);K.tone(330,.12,'sawtooth',.045,240);K.tone(300,.15,'sawtooth',.045,210,.14);},noG=()=>{const e=$('#flg');if(e)e.hidden=true;s.gt=0;},volt=(t,p)=>{VO?.say(t,null,p);s.vs=t;};
+const J=()=>S?.J,on=()=>S&&s.ph==='on'&&S.ph==='clue',honk=(t,sec=2.4)=>{Voice.say(t,'goose');const e=$('#flg');s.gt=sec;if(!e)return;e.textContent=t;e.hidden=false;W.gh=min(1,.3+t.length*.025);K.tone(330,.12,'sawtooth',.045,240);K.tone(300,.15,'sawtooth',.045,210,.14);},noG=()=>{const e=$('#flg');if(e)e.hidden=true;s.gt=0;},volt=(t,p)=>{VO?.say(t,null,p);s.vs=t;};
 const bang=(f=1)=>{K.tone(900*f,.05,'square',.09,120);K.tone(180*f,.09,'triangle',.16,60);};
 function flush(){const E=S.ev;S.ev=[];for(const e of E)switch(e.k){
  case'open':noG();volt(pick(R(1),OPEN),'wave');K.sfx('whoosh');plaque();lay();break;

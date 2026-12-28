@@ -3,7 +3,7 @@
 //  * Nobody tells you what the lots are. You've got to spot what four things have in common, and what they don't.
 //  * Lots of the words mean two things. A turkey's a bird and a country. That's the whole game.
 //  * We checked every flight: there's exactly one way to pack it. If you find four that really do go together but one's needed elsewhere, you're told so, and it costs nothing.
-import{Kit,esc}from'../../core/kit.js';import{Stage}from'../../core/three/gloss3d.js';import{build,CC}from'./view.js';
+import{Voice}from'../../core/voice.js';import{Kit,esc}from'../../core/kit.js';import{Stage}from'../../core/three/gloss3d.js';import{build,CC}from'./view.js';
 import{LV,CH,CHN,POOL,ALL,LIFE,fresh,begin,put,take,hint,room,inside,next,step as tickS,won,bot,sim,fits}from'./pack.js';import{OPEN,SHUT,WIN,BURST,NEAR,ONE,LATE,SLIP,HON,UN,HINT,pick}from'./lines.js';import{Volt}from'../beat-the-goose/volt.js';
 const{min,max,abs,floor,round,sin,hypot,ceil}=Math,$=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],CALM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let SN=null,K,V,W,S=null,s={ph:'menu'},TT=0,rob=null,MD=null,VO=null;
@@ -12,7 +12,7 @@ const DAY=n=>({name:'Today'+n%2,g:4,k:4,e:n%3===2?2:0,lo:n%2?2:0,hi:n%2?3:1,n:3,
 const defOf=(i,md)=>md?md.end?EVER:DAY(md.day):LV[i],R=k=>{const x=sin((S.seed%9973)*12.9+S.i*78.2+(S.J?.slip||0)*9.7+(S.J?.sq||0)*3.1+k*37.7)*43758.5;return x-floor(x);};
 function make(i,md,seed,z){s={ph:'on',i,md:md||null,seed};const m=M0();S=fresh(defOf(i,md),seed,{done:m.book});W.set(null);W.J=null;if(z){Object.assign(S,{i:z.at,score:z.score,ok:z.ok,lost:z.lost,slips:z.slips,had:z.had.slice(),force:z.id});begin(S);}else{const q=fresh(S.def,seed,S.o);begin(q);SN={i,md:s.md,seed,at:0,score:0,ok:0,lost:0,slips:0,had:[],id:q.J.id};S.ev.push({k:'open'});}flush();}
 const snap=()=>{SN={i:s.i,md:s.md,seed:s.seed,at:S.i,score:S.score,ok:S.ok,lost:S.lost,slips:S.slips,had:S.had.slice(0,-1).slice(-200),id:S.J.id};};
-const J=()=>S?.J,on=()=>S&&s.ph==='on'&&S.ph==='job'&&!S.J.hold&&S.J.auto==null,honk=(t,sec=2.6)=>{const e=$('#flg');s.gt=sec;if(!e)return;e.textContent=t;e.hidden=false;W.gh=min(1,.3+t.length*.025);K.tone(330,.12,'sawtooth',.045,240);K.tone(300,.15,'sawtooth',.045,210,.14);},noG=()=>{const e=$('#flg');if(e)e.hidden=true;s.gt=0;},volt=(t,p)=>{VO?.say(t,null,p);s.vs=t;};
+const J=()=>S?.J,on=()=>S&&s.ph==='on'&&S.ph==='job'&&!S.J.hold&&S.J.auto==null,honk=(t,sec=2.6)=>{Voice.say(t,'goose');const e=$('#flg');s.gt=sec;if(!e)return;e.textContent=t;e.hidden=false;W.gh=min(1,.3+t.length*.025);K.tone(330,.12,'sawtooth',.045,240);K.tone(300,.15,'sawtooth',.045,210,.14);},noG=()=>{const e=$('#flg');if(e)e.hidden=true;s.gt=0;},volt=(t,p)=>{VO?.say(t,null,p);s.vs=t;};
 const tl=g=>J().p.lots[g].t,low=t=>/^(Roman|From)/.test(t)?t:t[0].toLowerCase()+t.slice(1);
 function flush(){const E=S.ev;S.ev=[];for(const e of E)switch(e.k){
  case'open':noG();volt(pick(R(1),OPEN),'wave');K.sfx('whoosh');plaque();lay();break;

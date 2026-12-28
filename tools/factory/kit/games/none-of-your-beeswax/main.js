@@ -3,7 +3,7 @@
 //  * You choose the question, so it's never just "what do you know". It's where you need to be, what you're good at, and what the bee's hopeless at.
 //  * When the bee gets one wrong, you get a go at it. So their turn's yours as well.
 //  * A honeycomb can't be a draw. When it's full, one of you has always joined up. So every cell matters.
-import{Kit,esc}from'../../core/kit.js';import{Stage}from'../../core/three/gloss3d.js';import{build,file,YOU,hex}from'./view.js';import{drawFlag}from'../flags-in-the-wash/view.js';
+import{Voice}from'../../core/voice.js';import{Kit,esc}from'../../core/kit.js';import{Stage}from'../../core/three/gloss3d.js';import{build,file,YOU,hex}from'./view.js';import{drawFlag}from'../flags-in-the-wash/view.js';
 import{LV,CH,CHN,BEE,fresh,choose,answer,next,step as tickS,won,bot,sim,togo,left,canPick,near}from'./hive.js';import{TP,TK}from'./ask.js';import*as Li from'./lines.js';import{Volt}from'../beat-the-goose/volt.js';
 const{pick,SAY}=Li,{min,max,abs,floor,round,sin,ceil}=Math,$=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],CALM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let SN=null,K,V,W,S=null,s={ph:'menu'},TT=0,rob=null,MD=null,VO=null;
@@ -13,7 +13,7 @@ const defOf=(i,md)=>md?md.end?EVER(md.n||0):DAY(md.day):LV[i],beeOf=(i,md)=>md?m
 const KEEP=['at','goes','miss','pin','score','g','gw'],BITS=['own','wax','gold','fog'];
 const pack=()=>{const z={i:s.i,md:s.md,seed:s.seed,had:S.had.slice(-60),tp:S.tp.map(t=>TK.indexOf(t)).join('')};for(const k of KEEP)z[k]=S[k];for(const k of BITS)z[k]=S[k].join('');return z;};
 function make(i,md,seed,z){s={ph:'on',i,md:md||null,seed,cur:0,sel:0};S=fresh(defOf(i,md),seed,{bee:beeOf(i,md)});if(z){for(const k of KEEP)S[k]=z[k];for(const k of BITS)S[k]=[...z[k]].map(Number);S.tp=[...z.tp].map(q=>TK[q]);S.had=z.had.slice();S.ph='pick';S.t=0;}W.set(S,S.bee);SN=pack();S.ev.push({k:z?'pick':'open'});s.cur=floor(S.def.r/2)*S.def.c+floor(S.def.c/2);s.top=0;flush();}
-const B=()=>BEE[S.bee],ins=()=>S&&s.ph==='on',asking=()=>ins()&&(S.ph==='ask'||S.ph==='steal'),volt=(t,p)=>{VO?.say(t,null,p);s.vs=t;},noG=()=>{const e=$('#flg');if(e)e.hidden=true;s.gt=0;},bub=(t,who,sec=2.4)=>{const e=$('#flg');s.gt=sec;s.gw=who;if(!e)return;e.textContent=t;e.hidden=false;if(who==='g'){W.gh=min(1,.3+t.length*.025);K.tone(330,.12,'sawtooth',.045,240);K.tone(300,.15,'sawtooth',.045,210,.14);}else{K.tone(210+S.bee*25,.18,'sawtooth',.028,230+S.bee*25);}},sq=()=>S.q.p||S.q.f?0:1;
+const B=()=>BEE[S.bee],ins=()=>S&&s.ph==='on',asking=()=>ins()&&(S.ph==='ask'||S.ph==='steal'),volt=(t,p)=>{VO?.say(t,null,p);s.vs=t;},noG=()=>{const e=$('#flg');if(e)e.hidden=true;s.gt=0;},bub=(t,who,sec=2.4)=>{Voice.say(t,'critter');const e=$('#flg');s.gt=sec;s.gw=who;if(!e)return;e.textContent=t;e.hidden=false;if(who==='g'){W.gh=min(1,.3+t.length*.025);K.tone(330,.12,'sawtooth',.045,240);K.tone(300,.15,'sawtooth',.045,210,.14);}else{K.tone(210+S.bee*25,.18,'sawtooth',.028,230+S.bee*25);}},sq=()=>S.q.p||S.q.f?0:1;
 const list=a=>a.map(k=>TP[k].toLowerCase()).join(', '),of=k=>k==='size'?'the most':TP[k].toLowerCase();
 function flush(){const E=S.ev;S.ev=[];for(const e of E)switch(e.k){
  case'open':noG();volt(pick(R(1),Li.OPEN),'wave');K.sfx('whoosh');ui();lay();break;

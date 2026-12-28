@@ -4,7 +4,7 @@
 //  * Saying one more costs nothing until somebody calls you on it. That's the fun of it.
 //  * If you can't do it, you can still win, by working out who's showing off. The Goose looks away when he is.
 //  * The one trick it teaches, making a story out of the list, has been tested. It helped a lot in one study and not at all in another, and the game says so.
-import{Kit,esc}from'../../core/kit.js';import{Stage}from'../../core/three/gloss3d.js';import{build,LOOKS,hex,pic}from'./view.js';import{P,ALL,the}from'./prizes.js';
+import{Voice}from'../../core/voice.js';import{Kit,esc}from'../../core/kit.js';import{Stage}from'../../core/three/gloss3d.js';import{build,LOOKS,hex,pic}from'./view.js';import{P,ALL,the}from'./prizes.js';
 import{SH,CH,CHN,WHO,KIND,COL,PAY,fresh,begin,step as tickS,bid,press,answer,right,next,ranks,won,mult,bot,sim,left,canCall,lo,least,beltLen}from'./show.js';import{SAY,HONK,word,pick,cap}from'./lines.js';
 const{min,max,abs,floor,round,sin}=Math,$=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],CALM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let K,V,W,S=null,s={ph:'menu'},TT=0,rob=null,MD=null,cur=null,from=null,ct=9;
@@ -14,7 +14,7 @@ const defOf=(i,md)=>md?md.end?EVER:DAY(md.day):SH[i],name=p=>p.name||(p.id==='yo
 function make(i,md,seed,z){s={ph:'on',i,md:md||null,seed,n:1,hi:0};const m=M0();S=fresh(defOf(i,md),seed);if(z){Object.assign(S,{r:z.r,all:z.all,ok:z.ok,cal:z.cal,best:z.best});S.P.forEach((p,j)=>p.score=z.sc[j]);}W.cast(S.P,m.me);W.layout(K.w,K.h,{top:topR(),H:HH()});W.volt.hush();W.volt.rest='explain';W.belt.visible=false;if(z)begin(S);else S.ev.push({k:'open'});cutTo(z?'main':'wide',1);fronts();flush();fit();}
 let SN=null;const snapS=()=>{SN={i:s.i,md:s.md,seed:s.seed,r:S.r,all:S.all,ok:S.ok,cal:S.cal,best:S.best,sc:S.P.map(p=>p.score)};};
 // ---- what's said ----
-const talk=(t,pose)=>{s.line=t;W.volt.say(t,null,pose);s.lt=max(2.2,t.length*.072);const e=$('#gqv');if(e){e.textContent=t;e.hidden=false;}},honk=(t,sec=2.6,i=S.P.findIndex(p=>p.id==='goose'))=>{if(i<0)return;s.hk=sec;s.hw=i;const e=$('#gqg');if(e){e.innerHTML=`<b>${esc(t)}</b>`;e.hidden=false;}const g=W.P[i];if(g&&g.a.goose){g.honk=min(1.4,.3+t.length*.03);K.tone(330,.12,'sawtooth',.05,240);K.tone(300,.16,'sawtooth',.05,210,.14);}else{g&&(g.jump=.22);K.tone(520+i*70,.1,'triangle',.12);}},noh=()=>{s.hk=0;$('#gqg').hidden=true;};
+const talk=(t,pose)=>{s.line=t;W.volt.say(t,null,pose);s.lt=max(2.2,t.length*.072);const e=$('#gqv');if(e){e.textContent=t;e.hidden=false;}},honk=(t,sec=2.6,i=S.P.findIndex(p=>p.id==='goose'))=>{if(i<0)return;Voice.say(t,S?.P?.[i]?.id==='goose'?'goose':'critter');s.hk=sec;s.hw=i;const e=$('#gqg');if(e){e.innerHTML=`<b>${esc(t)}</b>`;e.hidden=false;}const g=W.P[i];if(g&&g.a.goose){g.honk=min(1.4,.3+t.length*.03);K.tone(330,.12,'sawtooth',.05,240);K.tone(300,.16,'sawtooth',.05,210,.14);}else{g&&(g.jump=.22);K.tone(520+i*70,.1,'triangle',.12);}},noh=()=>{s.hk=0;$('#gqg').hidden=true;};
 const cutTo=(k,now)=>{if(!now&&s.shot===k)return;s.shot=k;if(now){cur={...W.shot(k)};from=null;ct=9;}else{from={...cur};ct=0;}},turnAll=v=>W.P.forEach(w=>w.turn=v);
 function flush(){const E=S.ev;S.ev=[];for(const e of E){const y=Y();switch(e.k){
  case'open':talk(SAY.open(R(1),S),'wave');K.sfx('win');break;

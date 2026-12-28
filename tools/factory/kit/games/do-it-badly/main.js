@@ -4,7 +4,7 @@
 //  * Waiting makes it swing less, but it never stops, and the clock does. So the only way to get everybody up is to let some of them be wonky.
 //  * A mouse will stand on anything and a bear won't. It has to be good enough for whoever it's for, and no better.
 //  * The one you put off gets bigger, and goes back to its real size as soon as you drop one thing on it.
-import{Kit,esc}from'../../core/kit.js';import{Stage}from'../../core/three/gloss3d.js';import{build,SP}from'./view.js';
+import{Voice}from'../../core/voice.js';import{Kit,esc}from'../../core/kit.js';import{Stage}from'../../core/three/gloss3d.js';import{build,SP}from'./view.js';
 import{LV,CH,CHN,WHO,PH,fresh,drop,pick as choose,scrap,step as tickS,won,bot,sim,swing,wonky,wonk,limit,base,need}from'./heap.js';import*as Li from'./lines.js';import{Volt}from'../beat-the-goose/volt.js';
 const{pick}=Li,{min,max,abs,floor,round,sin,ceil}=Math,$=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],CALM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let SN=null,K,V,W,S=null,s={ph:'menu'},TT=0,rob=null,MD=null,VO=null;
@@ -16,7 +16,7 @@ const KEEP=['done','falls','miss','score','drops','dread','best','again','cur'];
 const snap=()=>{const z={i:s.i,md:s.md,seed:s.seed,up:S.up.join(''),left:round(S.left*10)/10,nd:S.nd.slice(),heap:S.heap.map(h=>h.map(b=>[b.n,b.x]))};for(const k of KEEP)z[k]=S[k];return z;};
 const BW={crate:[.8,1],tyre:[.86,1],books:[.74,1.1],drum:[.7,.8],cake:[.78,.9],case:[.95,.8],telly:[.84,1.2],cushion:[.9,.5],ice:[.86,1]};
 function make(i,md,seed,z){s={ph:'on',i,md:md||null,seed,sig:0};S=fresh(defOf(i,md),seed);if(z){for(const k of KEEP)S[k]=z[k];S.up=[...z.up].map(Number);S.left=z.left;S.nd=z.nd.slice();S.heap=z.heap.map(h=>h.map(([n,x])=>({n,x,w:BW[n][0],m:BW[n][1]})));}W.set(S);SN=snap();S.ev.push({k:'open'});s.gx=null;flush();ui();lay();cam(0,1);}
-const ins=()=>S&&s.ph==='on',volt=(t,p)=>{VO?.say(t,null,p);s.vs=t;s.vt=2.4;},noG=()=>{const e=$('#flg');if(e)e.hidden=true;s.gt=0;},bub=(t,who,sec=2.2)=>{const e=$('#flg');s.gt=sec;s.gw=who;if(!e)return;e.textContent=t;e.hidden=false;if(who==='g'){W.gh=min(1,.3+t.length*.025);K.tone(330,.12,'sawtooth',.045,240);K.tone(300,.15,'sawtooth',.045,210,.14);}};
+const ins=()=>S&&s.ph==='on',volt=(t,p)=>{VO?.say(t,null,p);s.vs=t;s.vt=2.4;},noG=()=>{const e=$('#flg');if(e)e.hidden=true;s.gt=0;},bub=(t,who,sec=2.2)=>{Voice.say(t,'critter');const e=$('#flg');s.gt=sec;s.gw=who;if(!e)return;e.textContent=t;e.hidden=false;if(who==='g'){W.gh=min(1,.3+t.length*.025);K.tone(330,.12,'sawtooth',.045,240);K.tone(300,.15,'sawtooth',.045,210,.14);}};
 const cap=t=>t[0].toUpperCase()+t.slice(1),nm=i=>WHO[S.def.w[i]].n;
 function flush(){const E=S.ev;S.ev=[];for(const e of E)switch(e.k){
  case'open':noG();volt(pick(R(1),Li.OPEN),'wave');K.sfx('whoosh');break;

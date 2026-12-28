@@ -3,7 +3,7 @@
 //  * You don't choose the letter, he does. So you can't just fill in the easy bit: you've got to have an idea of the whole word before you let go.
 //  * You can see what's in his tummy. That's a clue as well: two Os and an E rules a lot of words out.
 //  * We checked every single word against a big list, so there's no other word the same letters could make in the same holes.
-import{Kit,esc}from'../../core/kit.js';import{Stage}from'../../core/three/gloss3d.js';import{build,colOf}from'./view.js';import{ALL,BY,CAT}from'./words.js';
+import{Voice}from'../../core/voice.js';import{Kit,esc}from'../../core/kit.js';import{Stage}from'../../core/three/gloss3d.js';import{build,colOf}from'./view.js';import{ALL,BY,CAT}from'./words.js';
 import{LV,CH,CHN,POOL,fresh,begin,shape,fire,swap,left,lead,spot,open,next,step as tickS,won,bot,sim,FLY,rows}from'./cough.js';import{OPEN,YES,NO,LATE,TRIES,HON,GY,GN,SW,SHUT,MISS,pick}from'./lines.js';import{Volt}from'../beat-the-goose/volt.js';
 const{min,max,abs,floor,round,sin,hypot,ceil}=Math,$=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],CALM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let SN=null,K,V,W,S=null,s={ph:'menu'},TT=0,rob=null,MD=null,VO=null;
@@ -13,7 +13,7 @@ const defOf=(i,md)=>md?md.end?EVER:DAY(md.day):LV[i],cols=()=>K.w/K.h>1?14:10,R=
 function make(i,md,seed,z){s={ph:'on',i,md:md||null,seed};const m=M0(),D=defOf(i,md);S=fresh(D,seed,{miss:m.miss,seen:m.seen,cols:cols()});W.set([]);W.sad=0;if(z){Object.assign(S,{i:z.at,score:z.score,ok:z.ok,lost:z.lost,miss:z.miss,had:z.had.slice(),force:z.id});begin(S);}else{const q=fresh(D,seed,S.o);begin(q);SN={i,md:s.md,seed,at:0,score:0,ok:0,lost:0,miss:0,had:[],id:q.J.id};S.ev.push({k:'open'});}flush();}
 const snap=()=>{SN={i:s.i,md:s.md,seed:s.seed,at:S.i,score:S.score,ok:S.ok,lost:S.lost,miss:S.miss,had:S.had.slice(0,-1).slice(-160),id:S.J.id};};
 const J=()=>S?.J,on=()=>S&&s.ph==='on'&&S.ph==='job';
-const honk=(t,sec=2.4)=>{const e=$('#flg');s.gt=sec;if(!e)return;e.textContent=t;e.hidden=false;W.gh=min(1,.3+t.length*.025);K.tone(330,.12,'sawtooth',.045,240);K.tone(300,.15,'sawtooth',.045,210,.14);},noG=()=>{const e=$('#flg');if(e)e.hidden=true;s.gt=0;},volt=(t,p)=>{VO?.say(t,null,p);s.vs=t;},NOTE={A:262,E:330,I:392,O:294,U:349};
+const honk=(t,sec=2.4)=>{Voice.say(t,'goose');const e=$('#flg');s.gt=sec;if(!e)return;e.textContent=t;e.hidden=false;W.gh=min(1,.3+t.length*.025);K.tone(330,.12,'sawtooth',.045,240);K.tone(300,.15,'sawtooth',.045,210,.14);},noG=()=>{const e=$('#flg');if(e)e.hidden=true;s.gt=0;},volt=(t,p)=>{VO?.say(t,null,p);s.vs=t;},NOTE={A:262,E:330,I:392,O:294,U:349};
 const vt=t=>W.tiles.find(q=>q.t===t);
 function flush(){const E=S.ev;S.ev=[];for(const e of E)switch(e.k){
  case'open':noG();volt(pick(R(1),OPEN),'wave');K.sfx('whoosh');plaque();lay();break;

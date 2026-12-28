@@ -5,7 +5,7 @@
 //  * Whoever's behind chooses the next round, so nobody's out of it. The golden egg at the end is only worth what you dare put on it.
 //  * When he starts telling you his answer, sometimes it's a fib. He can't look at you when it is. You can learn that.
 //  * It doesn't raise your IQ, and the game says so. It's practice, and it's a laugh.
-import{Kit,esc}from'../../core/kit.js';import{Stage,T}from'../../core/three/gloss3d.js';import{build,LOOKS,hex,PCOL}from'./view.js';import{SH,CH,INTRO,NAMES,WHO,HEAD,KNO,isK,fresh,begin,step as tickS,pickDoor,answer,twice,fifty,stake,next,last,won,place,bot,sim,ask,know,snap}from'./show.js';import{SAY,HONK,pick}from'./lines.js';import{KNOW,PACKS}from'./know.js';import{line,script,define,check,WHOS}from'./episode.js';import{SHOWS}from'./shows.js';
+import{Voice}from'../../core/voice.js';import{Kit,esc}from'../../core/kit.js';import{Stage,T}from'../../core/three/gloss3d.js';import{build,LOOKS,hex,PCOL}from'./view.js';import{SH,CH,INTRO,NAMES,WHO,HEAD,KNO,isK,fresh,begin,step as tickS,pickDoor,answer,twice,fifty,stake,next,last,won,place,bot,sim,ask,know,snap}from'./show.js';import{SAY,HONK,pick}from'./lines.js';import{KNOW,PACKS}from'./know.js';import{line,script,define,check,WHOS}from'./episode.js';import{SHOWS}from'./shows.js';
 const{min,max,abs,floor,round,sin}=Math,$=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],CALM=matchMedia('(prefers-reduced-motion:reduce)').matches,AB='ABCDEF';
 let K,V,W,S=null,s={ph:'menu'},TT=0,rob=null,MD=null,cur=null,from=null,ct=9;
 const M0=()=>{const m=K.meta;for(const k of['miss','seen','kn'])if(!m[k]||typeof m[k]!=='object'||Array.isArray(m[k]))m[k]={};if(!LOOKS[m.me])m.me=0;return m;},today=()=>floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
@@ -17,7 +17,7 @@ function make(i,md,seed,z){s={ph:'on',i,md:md||null,seed};const m=M0();S=fresh(d
 let SN=null;const snapS=()=>{SN=JSON.parse(JSON.stringify({i:s.i,md:s.md,seed:s.seed,r:S.r,picker:S.picker,kind:S.kind,used:S.used.filter(u=>KNOW.some(k=>k.q===u)),tot:S.tot,got:S.got,P:S.P.map(p=>({score:p.score,...(p.id==='you'?{dbl:p.x2?1:p.dbl,fif:p.fif}:{})}))}));};
 // ---- what's said ----
 const talk=(t,pose)=>{s.line=t;W.volt.say(t,null,pose);s.lt=Math.max(2.6,t.length*.075);const e=$('#gqv');if(e){e.textContent=t;e.hidden=false;}};
-const honk=(t,sec=3)=>{s.hk=sec;const e=$('#gqg');if(e){e.innerHTML=`<b>${esc(t)}</b>`;e.hidden=false;}const g=W.P.find(p=>p.a.goose);if(g)g.honk=min(1.4,.3+t.length*.03);if(!s.md?.quiet){K.tone(330,.12,'sawtooth',.05,240);K.tone(300,.16,'sawtooth',.05,210,.14);}};
+const honk=(t,sec=3)=>{Voice.say(t,'goose');s.hk=sec;const e=$('#gqg');if(e){e.innerHTML=`<b>${esc(t)}</b>`;e.hidden=false;}const g=W.P.find(p=>p.a.goose);if(g)g.honk=min(1.4,.3+t.length*.03);if(!s.md?.quiet){K.tone(330,.12,'sawtooth',.05,240);K.tone(300,.16,'sawtooth',.05,210,.14);}};
 // ---- a show that plays itself ----
 let VO={};const said=k=>{const l=line(S,k);if(!l){s.wait=k==='said'?.75:.1;return;}const v=VO[l[0]];s.line=l[0];const d=W.volt.say(l[0],v,l[1]);s.lt=d+.35;s.wait=d+({said:.15,read:.25,lock:.1,show:.7,open:.3,over:1.6}[k]||.2);s.cp=chunks(l[0],W.volt.sp.L);s.log.push({t:+s.clock.toFixed(3),text:l[0],d});caption();};
 const chunks=(t,L)=>{const O=[];let a=[],n=0;for(let i=0;i<L.length;i++){a.push(L[i]);n+=L[i][0].length+1;const e=/[.,?!]$/.test(L[i][0]);if(i===L.length-1||(n>30||e&&n>12)&&L.length-i-1>2){O.push([a.map(q=>q[0]).join(' '),a[0][1],a[a.length-1][2]]);a=[];n=0;}}return O;};
@@ -40,7 +40,7 @@ function flush(){if(S.def.ep){const E=S.ev;S.ev=[];return epEv(E);}const E=S.ev;
  case'said':noh();cutTo('main');if(!S.def.ep)talk(S.r===S.n?`${NAMES[S.kind]}. Good luck.`:SAY.kind(R(3),S,NAMES[S.kind]),'idea');K.sfx('whoosh');W.mood(S.r===S.n?'egg':'on');fronts();break;
  case'x2':K.sfx('coin');if(S.P[0].x2)talk(SAY.twice(),'stop');panel();fronts();break;
  case'stake':snapS();W.mood('egg');cutTo('main');talk(SAY.stake(),'amazed');K.sfx('good',.8);fronts();break;
- case'read':W.mood('ask');cutTo('main');break;case'look':talk(SAY.look(R(4)),'look');K.sfx('ding');break;
+ case'read':W.mood('ask');cutTo('main');if(!q.look)W.volt.say(q.opts?.[0]?.t==='True'?`True or false? ${q.q}`:q.q,null,'present');break;case'look':talk(SAY.look(R(4)),'look');K.sfx('ding');break;
  case'ask':hush();W.volt.rest='listen';W.volt.pose('listen');K.sfx('ding',1.2);s.val=q.m==='num'?snap(q,(q.lo+q.hi)/2):0;s.hi=-1;s.beep=6;for(const w of W.P)w.turn=0;break;
  case'in':W.lamp(e.p,1);K.tone(620+e.p*90,.09,'triangle',.1);W.P[e.p].jump=.18;panel();break;
  case'talk':{honk(pick(R(5),HONK.know).replace('OPT',/^[A-Z][a-z]/.test(q.opts[e.v].t)&&!/^(True|False)$/.test(q.opts[e.v].t)?low(q.opts[e.v].t):q.opts[e.v].t.toLowerCase()).replace(/^./,c=>c.toUpperCase()),4.2);const g=W.P[e.p];g.turn=e.fib?(W.lay.wide?1:1)*1.05:-.75;break;}

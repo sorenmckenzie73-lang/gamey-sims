@@ -14,6 +14,27 @@
  },
  "games": [
   {
+   "slug": "first-day-as-the-boss",
+   "title": "First Day as the Boss",
+   "tagline": "You’re in charge now. There’s a shop, a phone that won’t stop, and four people looking at you. You could do it all yourself, and by Wednesday you’ll wish you hadn’t. Show somebody the phones on Monday, find out who can’t stand them, and see if you can spend Friday having a biscuit.",
+   "category": "Strategy",
+   "tags": [
+    "management",
+    "work",
+    "strategy",
+    "planning",
+    "puzzle",
+    "shop",
+    "jobs",
+    "leadership"
+   ],
+   "file": "first-day-as-the-boss.html",
+   "thumb": "covers/first-day-as-the-boss.jpg",
+   "free": "First minute free",
+   "date": "2026-12-27",
+   "short": "You’re in charge now"
+  },
+  {
    "slug": "too-good-to-be-true",
    "title": "Too Good to Be True",
    "tagline": "There’s a row of tents at the fair, and every one of them says it’ll pay you. Some earn it. Some hand you the next person’s money. One owner’s got a bag packed. Don’t read the sign. Pull a few curtains, read the books, and work out where the money’s coming from.",
@@ -1707,7 +1728,8 @@
   "the-last-page-is-missing": "gloss",
   "would-you-pull-it": "gloss",
   "lemon-street": "gloss",
-  "too-good-to-be-true": "gloss"
+  "too-good-to-be-true": "gloss",
+  "first-day-as-the-boss": "gloss"
  },
  "shelves": [
   {
@@ -1757,6 +1779,7 @@
    "name": "Puzzles",
    "line": "Simple rules, and a new one every day.",
    "games": [
+    "first-day-as-the-boss",
     "too-good-to-be-true",
     "would-you-pull-it",
     "the-last-page-is-missing",
@@ -1834,6 +1857,7 @@
    "name": "Build and grow",
    "line": "Start with not much. Make something of it.",
    "games": [
+    "first-day-as-the-boss",
     "lemon-street",
     "do-it-badly",
     "tiny-town",
@@ -1862,6 +1886,7 @@
    "name": "Learn something",
    "line": "Programming, design, the cloud, scams, chatbots, space, Spanish, money. All true.",
    "games": [
+    "first-day-as-the-boss",
     "too-good-to-be-true",
     "lemon-street",
     "would-you-pull-it",
@@ -1934,6 +1959,7 @@
   }
  ],
  "star": [
+  "first-day-as-the-boss",
   "too-good-to-be-true",
   "lemon-street",
   "would-you-pull-it",
@@ -1977,6 +2003,7 @@
   "near-miss"
  ],
  "flat": [
+  "first-day-as-the-boss",
   "too-good-to-be-true",
   "lemon-street",
   "would-you-pull-it",

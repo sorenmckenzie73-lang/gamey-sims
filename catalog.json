@@ -14,6 +14,27 @@
  },
  "games": [
   {
+   "slug": "would-you-pull-it",
+   "title": "Would You Pull It?",
+   "tagline": "There’s a tram full of custard coming down the hill, a goose at the wheel, and one lever. Would you pull it? There’s no wrong answer to that. The hard bit is working out what the Owl would do, and why, and she’s nothing like the Bear.",
+   "category": "Puzzle",
+   "tags": [
+    "philosophy",
+    "thinking",
+    "logic",
+    "deduction",
+    "trolley problem",
+    "puzzle",
+    "people",
+    "funny"
+   ],
+   "file": "would-you-pull-it.html",
+   "thumb": "covers/would-you-pull-it.jpg",
+   "free": "First minute free",
+   "date": "2026-12-27",
+   "short": "Custard. One lever."
+  },
+  {
    "slug": "the-last-page-is-missing",
    "title": "The Last Page Is Missing",
    "tagline": "The Goose has eaten the endings out of 28 books. You’ve got the first three pages and a handful of things that might happen. Pick the ones that would, put them in order, and read it out to an owl, a bear and a mouse. Then write one of your own.",
@@ -1641,7 +1662,8 @@
   "seven-front-doors": "gloss",
   "one-of-these-is-mine": "gloss",
   "the-band-cant-hear": "gloss",
-  "the-last-page-is-missing": "gloss"
+  "the-last-page-is-missing": "gloss",
+  "would-you-pull-it": "gloss"
  },
  "shelves": [
   {
@@ -1649,6 +1671,7 @@
    "name": "Mysteries",
    "line": "Something’s going on. Work out what.",
    "games": [
+    "would-you-pull-it",
     "nobody-checked",
     "whos-at-the-door",
     "the-numbers-fell-off",
@@ -1689,6 +1712,7 @@
    "name": "Puzzles",
    "line": "Simple rules, and a new one every day.",
    "games": [
+    "would-you-pull-it",
     "the-last-page-is-missing",
     "the-band-cant-hear",
     "one-of-these-is-mine",
@@ -1791,6 +1815,7 @@
    "name": "Learn something",
    "line": "Programming, design, the cloud, scams, chatbots, space, Spanish, money. All true.",
    "games": [
+    "would-you-pull-it",
     "the-last-page-is-missing",
     "the-band-cant-hear",
     "seven-front-doors",
@@ -1860,6 +1885,7 @@
   }
  ],
  "star": [
+  "would-you-pull-it",
   "the-last-page-is-missing",
   "the-band-cant-hear",
   "one-of-these-is-mine",
@@ -1900,6 +1926,7 @@
   "near-miss"
  ],
  "flat": [
+  "would-you-pull-it",
   "the-last-page-is-missing",
   "the-band-cant-hear",
   "one-of-these-is-mine",

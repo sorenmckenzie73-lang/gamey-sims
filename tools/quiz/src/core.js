@@ -30,8 +30,8 @@ export function quiz(G){
  // ---- Volt
  const pose=p=>{const s=`img/volt/${p}.webp`;if(vi.getAttribute('src')!==s)vi.src=s;};pose('wave');for(const p of['talk','cheer','sad','think','shocked','thumbsup','point'])new Image().src=`img/volt/${p}.webp`;
  const V=Volt({dir:'snd/voice/',packdir:'snd/volt/',show:G.show||'board',quiet:.35,words:t=>{if(mum)t='';said=t;vp.textContent=t?curl(t):'';vb.classList.remove('hush');clearTimeout(V.t);},music:l=>{S.lvl=l;vb.classList.toggle('on',l<1);if(l===1){clearTimeout(V.t);V.t=setTimeout(()=>vb.classList.add('hush'),2600);}},make:src=>{const a=new Audio(src);a.volume=1;return a;},sleep:s=>until(s)});
- let mum=false;const heard=new Set(G.voiced||[]),say=(k,p)=>{mum=false;const L=G.lines[k]?.[0]??k;if(p)pose(p);else pose('talk');return D.hush||heard.has(Volt.id(L))||!heard.size?V.say(L):(vp.textContent=curl(L),until(1));};
- const read=k=>{if(!heard.has(Volt.id(k)))return until(0);mum=true;pose('talk');const q=V.say(k);q.then(()=>mum=false);return q;},react=(k,p)=>{mum=false;pose(p||{right:'thumbsup',streak:'cheer',wrong:'sad',close:'shocked',again:'think',fast:'shocked',won:'cheer',lost:'sad',start:'wave',last:'point'}[k]||'talk');return V.react(k);};
+ let mum=false;const heard=new Set(G.voiced||[]),say=(k,p)=>{mum=false;const L=G.lines[k]?.[0]??k;if(p)pose(p);else pose('talk');return D.hush||heard.has(Volt.id(L))||!heard.size?V.say(L,()=>{mum=false;}):(vp.textContent=curl(L),until(1));};
+ const read=(...L)=>{if(run)run.ask=L;L=L.filter(k=>heard.has(Volt.id(k)));if(!L.length||D.hush)return until(0);let q;for(const k of L){const w=()=>{mum=true;pose('talk');};q=V.say(k,w);}return q.then(()=>{mum=false;});},react=(k,p)=>{mum=false;pose(p||{right:'thumbsup',streak:'cheer',wrong:'sad',close:'shocked',again:'think',fast:'shocked',won:'cheer',lost:'sad',start:'wave',last:'point'}[k]||'talk');return V.react(k);};
  V.mute(!!D.hush);S.on=D.snd!==0;
  // ---- the clock only runs while somebody's playing
  const waits=new Set();function until(s){return new Promise(y=>waits.add({at:clock+s,y}));}
@@ -51,10 +51,12 @@ export function quiz(G){
  document.addEventListener('visibilitychange',()=>{if(document.hidden){V.stop();if(live())pause();}});
  // ---- a run
  const slots=$('.q-slots');
- function start(i,daily){V.stop();waits.clear();const N=++runN,L=daily?G.daily(daily):G.levels[i];hold.menu=false;hold.user=false;stage.style.visibility='';menu.hidden=true;menu.innerHTML='';$('.q-top').hidden=false;vb.hidden=false;stage.innerHTML='';stage.scrollTop=0;
+ function start(i,daily){V.drop();waits.clear();const N=++runN,L=daily?G.daily(daily):G.levels[i];hold.menu=false;hold.user=false;stage.style.visibility='';menu.hidden=true;menu.innerHTML='';$('.q-top').hidden=false;vb.hidden=false;stage.innerHTML='';stage.scrollTop=0;
   const old=!daily&&D.run&&D.run.i===i&&D.run.s&&typeof D.run.s==='object'?D.run.s:null,never=new Promise(()=>{}),ok=()=>N===runN;
   const g=run={i,level:L,daily,s:old||{},ticks:new Set(),over:false,resumed:!!old,missed:old?.missed||[],D,say:(k,p)=>say(k,p).then(()=>ok()?0:never),react:(k,p)=>react(k,p),read,result:(ok,o={})=>{mum=false;pose(ok?'thumbsup':'sad');return V.result(ok,o);},V,sfx,stage,pose,
    wait:s=>until(s).then(()=>ok()?0:never),
+   // wait till he's finished what he's saying
+   async quiet(){for(let i=0;i<120&&V.busy&&!D.hush;i++)await until(.1).then(()=>ok()?0:never);},
    lets:p=>Promise.resolve(p).then(x=>ok()?x:never),
    keep(){if(daily||!ok())return;g.s.missed=g.missed.slice(-12);D.run={i,s:g.s};B.put();},save:()=>B.put(),
    slots(h){slots.innerHTML=h;},
@@ -66,7 +68,7 @@ export function quiz(G){
    saw(id){const k=D.seen.indexOf(id);if(k>=0)D.seen.splice(k,1);D.seen.push(id);if(D.seen.length>900)D.seen.splice(0,D.seen.length-900);},
    miss(q,a,w=''){if(!g.missed.some(m=>m[0]===q))g.missed.push([q,a,w]);},
    // choose one of some buttons. T seconds if there's a clock; -1 when it runs out
-   choose(btns,{secs=0,tick=()=>{},key}={}){return g.lets(new Promise(y=>{let left=secs,done=false,ls=99;const end=v=>{if(done)return;done=true;g.ticks.delete(f);btns.forEach(b=>b.onclick=null);y({i:v,left,secs:clock-t0});},t0=clock,f=dt=>{if(!secs)return;left=max(0,left-dt);tick(left,left/secs);const s=ceil(left);if(s<ls&&s<=5&&s>0){ls=s;s%2?sfx.tick():sfx.tock();}if(!left)end(-1);};g.ticks.add(f);btns.forEach((b,i)=>b.onclick=()=>{if(held())return;sfx.pick();end(i);});g.abort=()=>end(-2);}));},
+   choose(btns,{secs=0,tick=()=>{},key}={}){return g.lets(new Promise(y=>{let left=secs,done=false,ls=99;const end=v=>{if(done)return;done=true;g.ask=null;g.ticks.delete(f);btns.forEach(b=>b.onclick=null);y({i:v,left,secs:clock-t0});},t0=clock,f=dt=>{if(!secs||V.busy&&!D.hush)return;left=max(0,left-dt);tick(left,left/secs);const s=ceil(left);if(s<ls&&s<=5&&s>0){ls=s;s%2?sfx.tick():sfx.tock();}if(!left)end(-1);};g.ticks.add(f);btns.forEach((b,i)=>b.onclick=()=>{if(held())return;sfx.pick();end(i);});g.abort=()=>end(-2);}));},
    count(k,n=1){D.n[k]=(D.n[k]||0)+n;},won(id){if(!D.ch[id]){D.ch[id]=1;toast('Challenge done: '+(G.challenges.find(c=>c[0]===id)?.[1]||''));sfx.ring();}},
    bestOf(k,v){if(!(D.best[k]>=v)){D.best[k]=v;return true;}return false;},
    finish(o){if(!ok()||g.over)return;g.over=true;end(g,o);},teach:false};
@@ -81,11 +83,11 @@ export function quiz(G){
  function panel(h,btns){hold.menu=true;stage.style.visibility='hidden';menu.hidden=false;$('.q-top').hidden=true;vb.hidden=false;menu.innerHTML=`<div class="q-box">${h}<div class="q-btns"></div></div>`;const w=$('.q-btns',menu);btns.forEach(([t,f,c],i)=>{const b=el('button',c||'',T(t));b.onclick=()=>{audio();sfx.tap();f();};w.append(b);});const b=$('.q-box',menu);b.scrollTop=0;$('button',w)?.focus({preventScroll:true});return b;}
  function pause(){if(!run||run.over||hold.user)return;hold.user=true;V.stop();S.lvl=1;run.keep();const o=el('div','q-over',`<div class="q-box"><h2>Paused</h2><p>${T(run.level.name||'')}</p><div class="q-btns"></div></div>`),w=$('.q-btns',o);for(const[t,f,c]of[['Carry on',unpause,'go'],['How to play',()=>help(o)],[sound(),e=>{D.snd=S.on?0:1;S.on=!S.on;B.put();e.target.textContent=sound();}],[voice(),e=>{D.hush=D.hush?0:1;V.mute(!!D.hush);B.put();e.target.textContent=voice();}],['Leave this one',()=>{o.remove();hold.user=false;home();}]]){const b=el('button',c||'',T(t));b.onclick=e=>{sfx.tap();f(e);};w.append(b);}app.append(o);$('button',w).focus();}
  const sound=()=>S.on?'Sound: on':'Sound: off',voice=()=>D.hush?'Volt: off':'Volt: on';
- function unpause(){$$('.q-over').forEach(e=>e.remove());hold.user=false;lastT=performance.now();run?.back?.();}
+ function unpause(){$$('.q-over').forEach(e=>e.remove());hold.user=false;lastT=performance.now();if(run?.ask&&live()){const a=run.ask;read(...a);}run?.back?.();}
  const HOW=()=>`<ol>${G.how.map(h=>`<li>${h}</li>`).join('')}</ol><p class="q-keys">${G.keys||'<b>Keyboard:</b> 1 to 4 to answer, arrows and Enter for everything else, P to pause. <b>Gamepad:</b> stick and A.'}</p>`;
  function help(over){const o=el('div','q-over',`<div class="q-box"><h2>How to play</h2>${HOW()}<div class="q-btns"><button type="button" class="go">Got it</button></div></div>`);$('button',o).onclick=()=>{o.remove();(over&&$('button',over)||$('button',menu))?.focus();};app.append(o);$('button',o).focus();}
  // ---- the front page of the game
- function home(){runN++;V.stop();waits.clear();run=null;hold.menu=true;hold.user=false;stage.innerHTML='';$('.q-top').hidden=true;vb.hidden=true;menu.hidden=false;S.lvl=1;music(G.song);const done=Object.keys(D.star).filter(k=>D.star[k]>0).length,nxt=min(G.levels.length-1,G.levels.findIndex((_,i)=>!D.star[i])<0?0:G.levels.findIndex((_,i)=>!D.star[i])),r=D.run&&G.levels[D.run.i]?D.run.i:null,today=new Date().toISOString().slice(0,10);
+ function home(){runN++;V.drop();waits.clear();run=null;hold.menu=true;hold.user=false;stage.innerHTML='';$('.q-top').hidden=true;vb.hidden=true;menu.hidden=false;S.lvl=1;music(G.song);const done=Object.keys(D.star).filter(k=>D.star[k]>0).length,nxt=min(G.levels.length-1,G.levels.findIndex((_,i)=>!D.star[i])<0?0:G.levels.findIndex((_,i)=>!D.star[i])),r=D.run&&G.levels[D.run.i]?D.run.i:null,today=new Date().toISOString().slice(0,10);
   menu.innerHTML=`<div class="q-home"><div class="q-title"><h1>${G.logo||T(G.title)}</h1><p>${G.sub}</p></div><div class="q-front"><p class="q-goal"><b>${G.goal}</b><span class="q-bar"><i style="width:${done/G.levels.length*100}%"></i></span><small>${done} of ${G.levels.length} ${G.units||G.unit+"s"} done</small></p><div class="q-btns"></div></div></div>`;const w=$('.q-btns',menu),b=(t,f,c)=>{const e=el('button',c||'',T(t));e.onclick=()=>{audio();sfx.tap();f();};w.append(e);return e;};
   b(r!=null?`Carry on: ${G.levels[r].name}`:done?`Play: ${G.levels[nxt].name}`:'Play',()=>start(r??nxt),'go play');if(r!=null)b('Start it again',()=>{D.run=null;start(r);});
   b(`Pick a ${G.unit}`,levels);b(D.day===today?'Today’s: done':'Today’s',()=>start(-1,today));b('Challenges',chal);b('How to play',()=>help());b(sound(),()=>{}).onclick=e=>{D.snd=S.on?0:1;S.on=!S.on;B.put();e.target.textContent=sound();audio();sfx.tap();};b(voice(),()=>{}).onclick=e=>{D.hush=D.hush?0:1;V.mute(!!D.hush);B.put();e.target.textContent=voice();};$('button',w).focus({preventScroll:true});}

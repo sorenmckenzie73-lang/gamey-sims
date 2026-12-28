@@ -17,6 +17,15 @@ J+=[(r[1],'host') for r in rows('truth.txt')]
 J+=[(r[0],'ask') for r in rows('near.txt')]
 J+=[(r[5],'host') for r in rows('places.txt')]
 J+=[(c,'tease') for r in rows('whatami.txt') for c in r[2:7]]
+# everything a player has to answer gets read, so these go first
+K=[(r[0],'ask') for r in rows('quick.txt')]
+K+=[(x,'ask') for x in json.load(open(Q+'data/say.json'))]
+K+=[(r[2],'host') for r in rows('lands.txt')]
+seen=set();N=[]
+for k in range(max(len(J),len(K))):
+    for L_ in (K,J):
+        if k<len(L_) and L_[k][0] not in seen: seen.add(L_[k][0]); N.append(L_[k])
+J=N
 if __name__=='__main__':
     L=Q+'voice/log.json'; R=json.load(open(L)) if os.path.exists(L) else {}; print(len(J),'lines',flush=True); t0=time.time()
     for k,(t,m) in enumerate(J):

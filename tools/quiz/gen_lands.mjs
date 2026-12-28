@@ -1,0 +1,7 @@
+// The statements about countries in Pull the Other One, worked out from the Factbook's numbers. Fixed, so Volt can record them. t|tier|statement|why
+import fs from'fs';import{rng,shuf}from'./src/util.js';import{C}from'./src/world.js';
+const th=n=>(/^(United|Netherlands|Philippines|Bahamas|Gambia|Maldives|Comoros|Seychelles|Solomon|Marshall|Central|Democratic|Dominican Rep)/.test(n)?'the ':'')+n,cap=s=>s[0].toUpperCase()+s.slice(1),r=rng(77),P=shuf(C.filter(c=>c.c&&c.t<=3&&c.ar>0&&!c.odd),r).sort((a,b)=>a.t-b.t),out=[];
+const near=(a,b)=>{const q=a.ar/b.ar;return q<1.9&&q>1/1.9||q>9||q<1/9;};let k=0;
+for(const a of P.slice(0,56)){const t=k++%2===0;if(t)out.push(['T',a.t,`The capital of ${th(a.n)} is ${a.c}.`,a.p]);else{const b=shuf(P.filter(c=>c.r===a.r&&c!==a),r)[0];if(!b)continue;out.push(['F',a.t,`The capital of ${th(a.n)} is ${b.c}.`,`It's ${a.c}. ${b.c}'s the capital of ${th(b.n)}.`]);}}
+const Q=shuf(P.slice(0,80),r);for(let i=0,n=0;n<46&&i<Q.length;i++){const a=Q[i],b=shuf(P.filter(c=>c.t<=a.t+1&&c!==a&&!near(a,c)),r)[0];if(!b)continue;const big=a.ar>b.ar,q=big?a.ar/b.ar:b.ar/a.ar;out.push([big?'T':'F',Math.max(a.t,b.t),`${cap(th(a.n))} is bigger than ${th(b.n)}.`,`${cap(th(big?a.n:b.n))}'s about ${q.toFixed(1).replace('.0','')} times as big.`]);n++;}
+fs.writeFileSync('data/lands.txt',out.map(o=>o.join('|')).join('\n')+'\n');console.log(out.length,out.filter(o=>o[0]==='T').length);console.log(out.slice(0,6).concat(out.slice(-6)).map(o=>o.join('|')).join('\n'));

@@ -14,6 +14,27 @@
  },
  "games": [
   {
+   "slug": "lemon-street",
+   "title": "Lemon Street",
+   "tagline": "You’ve got a table, a jug and a goose on the till, and everybody’s walking straight past. Ask them why. The runners want something cold, the office lot want a real lemon, and somebody’s gran has only got three coins. Find out, change one thing, and open up again tomorrow.",
+   "category": "Strategy",
+   "tags": [
+    "business",
+    "shop",
+    "money",
+    "strategy",
+    "tycoon",
+    "puzzle",
+    "selling",
+    "cosy"
+   ],
+   "file": "lemon-street.html",
+   "thumb": "covers/lemon-street.jpg",
+   "free": "First minute free",
+   "date": "2026-12-27",
+   "short": "Nobody’s buying. Why?"
+  },
+  {
    "slug": "would-you-pull-it",
    "title": "Would You Pull It?",
    "tagline": "There’s a tram full of custard coming down the hill, a goose at the wheel, and one lever. Would you pull it? There’s no wrong answer to that. The hard bit is working out what the Owl would do, and why, and she’s nothing like the Bear.",
@@ -1663,7 +1684,8 @@
   "one-of-these-is-mine": "gloss",
   "the-band-cant-hear": "gloss",
   "the-last-page-is-missing": "gloss",
-  "would-you-pull-it": "gloss"
+  "would-you-pull-it": "gloss",
+  "lemon-street": "gloss"
  },
  "shelves": [
   {
@@ -1788,6 +1810,7 @@
    "name": "Build and grow",
    "line": "Start with not much. Make something of it.",
    "games": [
+    "lemon-street",
     "do-it-badly",
     "tiny-town",
     "dino-valley",
@@ -1815,6 +1838,7 @@
    "name": "Learn something",
    "line": "Programming, design, the cloud, scams, chatbots, space, Spanish, money. All true.",
    "games": [
+    "lemon-street",
     "would-you-pull-it",
     "the-last-page-is-missing",
     "the-band-cant-hear",
@@ -1885,6 +1909,7 @@
   }
  ],
  "star": [
+  "lemon-street",
   "would-you-pull-it",
   "the-last-page-is-missing",
   "the-band-cant-hear",
@@ -1926,6 +1951,7 @@
   "near-miss"
  ],
  "flat": [
+  "lemon-street",
   "would-you-pull-it",
   "the-last-page-is-missing",
   "the-band-cant-hear",

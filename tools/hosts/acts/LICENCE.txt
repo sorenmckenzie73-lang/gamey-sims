@@ -1,0 +1,1 @@
+Kokoro-82M voice files by hexgrad, Apache-2.0: https://huggingface.co/hexgrad/Kokoro-82M (from the npm package kokoro-js)

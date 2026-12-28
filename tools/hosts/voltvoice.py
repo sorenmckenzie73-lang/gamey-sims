@@ -8,7 +8,7 @@ KIT=os.environ.get('VOLT_KIT','/root/aa/kit'); sys.path.insert(0,KIT)
 # ---- names and words the dictionary gets wrong or doesn't know. Sounds in Misaki's alphabet: A=ay O=oh I=eye W=ow Y=oy
 LEX={'volt':'vˈOlt','gamey':'ɡˈAmi','gamey sims':'ɡˈAmi sˈɪmz','gumroad':'ɡˈʌmɹˌOd','codex':'kˈOdˌɛks',
  # Jamaica and the Caribbean
- 'jamaica':'ʤəmˈAkə','jamaican':'ʤəmˈAkən','jamaicans':'ʤəmˈAkənz','ocho rios':'ˌOʧO ɹˈiOz','negril':'nɛɡɹˈɪl','montego':'mɑntˈiɡO','mandeville':'mˈændəvˌɪl','port-au-prince':'pˌɔɹtOpɹˈɪns','ackee':'ˈæki','callaloo':'kˌæləlˈu','patois':'pˈætwˌɑ','patwa':'pˈætwˌɑ','bammy':'bˈæmi','escovitch':'ˌɛskəvˈiʧ','sorrel':'sˈɔɹəl','reggae':'ɹˈɛɡA','dancehall':'dˈænshˌɔl','soursop':'sˈWəɹsˌɑp','guinep':'ɡɪnˈɛp','maroon':'məɹˈun','maroons':'məɹˈunz','nanny':'nˈæni','garvey':'ɡˈɑɹvi','bolt':'bˈOlt','curaçao':'kjˈʊɹəsˌW','antigua':'æntˈiɡə','grenada':'ɡɹənˈAdə','dominica':'dˌɑmənˈikə','st. lucia':'sˌAnt lˈuʃə','saint lucia':'sˌAnt lˈuʃə','st. kitts':'sˌAnt kˈɪts','anguilla':'æŋɡwˈɪlə','guyana':'ɡIˈænə','tobago':'təbˈAɡO','caribbean':'kˌæɹəbˈiən','basseterre':'bˌæstˈɛɹ','bridgetown':'bɹˈɪʤtˌWn','nassau':'nˈæsˌɔ',
+ 'jamaica':'ʤəmˈAkə','jamaican':'ʤəmˈAkən','jamaicans':'ʤəmˈAkənz','ocho rios':'ˈOʧO ɹˈiOs','negril':'nɛɡɹˈɪl','montego':'mɑntˈiɡO','mandeville':'mˈændəvˌɪl','port-au-prince':'pˌɔɹtOpɹˈɪns','ackee':'ˈæki','callaloo':'kˌæləlˈu','patois':'pˈætwˌɑ','patwa':'pˈætwˌɑ','bammy':'bˈæmi','escovitch':'ˌɛskəvˈiʧ','sorrel':'sˈɔɹəl','reggae':'ɹˈɛɡA','dancehall':'dˈænshˌɔl','soursop':'sˈWəɹsˌɑp','guinep':'ɡɪnˈɛp','maroon':'məɹˈun','maroons':'məɹˈunz','nanny':'nˈæni','garvey':'ɡˈɑɹvi','bolt':'bˈOlt','curaçao':'kjˈʊɹəsˌW','antigua':'æntˈiɡə','grenada':'ɡɹənˈAdə','dominica':'dˌɑmənˈikə','st. lucia':'sˌAnt lˈuʃə','saint lucia':'sˌAnt lˈuʃə','st. kitts':'sˌAnt kˈɪts','anguilla':'æŋɡwˈɪlə','guyana':'ɡIˈænə','tobago':'təbˈAɡO','caribbean':'kˌæɹəbˈiən','basseterre':'bˌæstˈɛɹ','bridgetown':'bɹˈɪʤtˌWn','nassau':'nˈæsˌɔ',
  # capitals and countries, the English way of saying them
  'buenos aires':'bwˌAnəs ˈIɹiz','andorra la vella':'ændˌɔɹə lɑ vˈAjə','brasília':'bɹəzˈɪliə','brasilia':'bɹəzˈɪliə','diego garcia':'diˌAɡO ɡɑɹsˈiə','brunei':'bɹunˈI','darussalam':'dˌɑɹusəlˈɑm','bandar seri begawan':'bˌændəɹ sˌɛɹi bəɡˈɑwən','cabo verde':'kˌɑbO vˈɜɹdA','yaoundé':'jˌWndˈA','yaounde':'jˌWndˈA','n’djamena':'ənʤəmˈAnə','bogotá':'bˌOɡətˈɑ','avarua':'ˌɑvəɹˈuə','costa rica':'kˌOstə ɹˈikə','costa rican':'kˌOstə ɹˈikən','san josé':'sˌæn hOzˈA','côte d’ivoire':'kˌOt divwˈɑɹ','santo domingo':'sˌæntO dəmˈɪŋɡO','mbabane':'ˌɛmbəbˈɑn','addis ababa':'ˌædəs ˈæbəbə','hagåtña':'həɡˈɑtnjə','malé':'mˈɑlA','mamoudzou':'mɑmˈudzu','chișinău':'kˌiʃinˈW','nouméa':'numˈAə','ngerulmud':'əŋɡˈɛɹəlmˌʊd','asunción':'ɑsˌunsiˈOn','san juan':'sˌæn wˈɑn','saint helena':'sˌAnt həlˈinə','miquelon':'mˈikəlˌɑn','marigot':'mˈæɹiɡˌO','são tomé':'sˌW təmˈA','sao tome':'sˌW təmˈA','principe':'pɹˈɪnsəpə','jayawardenepura':'ʤˌIəwˌɔɹdənəpˈʊɹə','kotte':'kˈOtA','svalbard':'svˈɑlbˌɑɹd','jan mayen':'jˌɑn mˈIən','longyearbyen':'lˈɔŋjɪɹbjˌuən','nukunonu':'nˌukunˈOnu','lomé':'lOmˈA','nukuʻalofa':'nˌukuəlˈOfə','caicos':'kˈAkəs','cockburn':'kˈObəɹn','türkiye':'tˈʊɹkijˌA','abu dhabi':'ˌɑbu dˈɑbi','futuna':'futˈunə','basse-terre':'bˌɑstˈɛɹ','fort-de-france':'fˌɔɹdəfɹˈɑns','mariehamn':'mˌɑɹiəhˈɑmən','aland':'ˈOlənd','curacao':'kjˈʊɹəsˌW','laos':'lˈWs','lao':'lˈW','réunion':'ɹijˈunjən','barthélemy':'bɑɹtˈAləmi','kingstown':'kˈɪŋztˌWn','san marino':'sˌæn məɹˈinO','bahamas':'bəhˈɑməz','haiti':'hˈAɾi','barbados':'bɑɹbˈAdOs','martinique':'mˌɑɹtᵊnˈik','guadeloupe':'ɡwˌɑdəlˈup','nevis':'nˈivəs','trinidad':'tɹˈɪnədˌæd','kingston':'kˈɪŋstən','jerk':'ʤˈɜɹk','cassava':'kəsˈɑvə','plantain':'plˈæntən','mango':'mˈæŋɡO',
  # places, people and things quizzes love
@@ -69,8 +69,23 @@ def sounds(t):
 # ---- speaking
 FX="highpass=f=70,equalizer=f=140:t=q:w=1:g=1.5,equalizer=f=380:t=q:w=1:g=-2,equalizer=f=3000:t=q:w=1.2:g=2,deesser=i=0.35,acompressor=threshold=0.1:ratio=2.5:attack=10:release=140:makeup=1.6"
 PITCH=.955
-def raw(ph,speed,style=None):
-    import sound; k,tok,v=sound.engine(); a,sr=k.create(ph,voice=v if style is None else np.repeat(v[style:style+1],len(v),0),speed=speed,lang='en-us',is_phonemes=True); return np.asarray(a).reshape(-1).astype(np.float32),sr
+# ---- acting. A voice file has two halves: how somebody sounds and how they perform. Volt keeps his own sound and borrows the performing from livelier voices of the same free set (Kokoro, Apache-2.0)
+MOOD={'host':('am_liam+am_fenrir',1.2,4.15),'win':('am_liam+am_fenrir',1.6,4.5),'oops':('am_liam',1.1,4.0),'tease':('am_puck',1.1,3.9),'tense':('am_echo',1.3,3.7),'calm':('bm_fable',1.,3.5),'plain':('am_liam',0.,3.9)}      # who, how much, syllables a second
+ACTS=os.path.join(os.path.dirname(os.path.abspath(__file__)),'acts')
+@functools.lru_cache(None)
+def actor(mood):
+    import sound; v=sound.engine()[2]; who,much,_=MOOD[mood]; d=np.mean([np.fromfile(f'{ACTS}/{w}.bin',dtype=np.float32).reshape(-1,1,256)[:len(v)] for w in who.split('+')],0); x=v.copy(); x[...,128:]=v[...,128:]+much*(d[...,128:]-v[...,128:]); return x
+def feel(t):
+    """the mood a line asks for, when nobody says which"""
+    l=t.lower()
+    if re.search(r'^(wrong|nope|not quite|not that one|so close|nearly|oops|unlucky|afraid not|uh-oh|no[.,!]|ooh)\b|^no[.,!]|\bso close\b',l): return 'oops'
+    if re.search(r'\b(final|last (question|one|chance)|seconds left|no pressure|are you ready|lights|for the lot|one more)\b',l): return 'tense'
+    if re.search(r'\b(breathe|slowly|rest|quiet|goodnight|close your eyes|gently|let it go)\b',l): return 'calm'
+    if re.search(r'^(yes|correct|right!|brilliant|got it|you did it|perfect|well done|that.s it)\b|\b(you.ve won|winner|new record)\b',l): return 'win'
+    if re.search(r'\b(are you sure|really\?|just brave|i saw that|sandwich|goose|quickly|all day)\b',l): return 'tease'
+    return 'host'
+def raw(ph,speed,style=None,mood='host'):
+    import sound; k,tok,v=sound.engine(); v=actor(mood); a,sr=k.create(ph,voice=v if style is None else np.repeat(v[style:style+1],len(v),0),speed=speed,lang='en-us',is_phonemes=True); return np.asarray(a).reshape(-1).astype(np.float32),sr
 def breathe(a,sr,ph):
     """a proper stop between sentences and a small one at commas: the quiet spots are found and made longer"""
     k=len(re.findall(r'[.!?…](?= )',ph)); c=len(re.findall(r'[,;:](?= )',ph))
@@ -95,25 +110,29 @@ def score(want,a):
     h=hear(a); g=bare(sounds(h)[0]) if h.strip() else ''; w=bare(want); return difflib.SequenceMatcher(None,w,g,autojunk=False).ratio(),h
 VOW=re.compile('[AIOWYæɑɔəɛɜɪiʊuʌᵊᵻ]')
 RATE=4.15      # syllables a second while he's talking: clear, still lively
-def even(ph,sp,st):
+def even(ph,sp,st,mood='host'):
     """the voice speeds up on some lines and drags on others, so its own speed is measured and put right"""
     n=len(VOW.findall(ph))
     if n<6: return sp
-    a,sr=raw(ph,sp,st); w=int(.02*sr); e=np.sqrt(np.convolve(a*a,np.ones(w)/w,'same')); return float(np.clip(sp*RATE/(n/((e>e.max()*.03).sum()/sr)),sp*.74,sp*1.12))
-def say(text,pace=1.,check=True,pitch=PITCH,fx=FX):
+    a,sr=raw(ph,sp,st,mood); w=int(.02*sr); e=np.sqrt(np.convolve(a*a,np.ones(w)/w,'same')); return float(np.clip(sp*MOOD[mood][2]/(n/((e>e.max()*.03).sum()/sr)),sp*.74,sp*1.12))
+def say(text,pace=1.,check=True,pitch=PITCH,fx=FX,mood=None):
     """-> samples at 24000, score 0..1, what the listener heard"""
-    ph,spoken=sounds(text); n=len(ph); best=None; st=None
-    base=pace*(.93 if n<30 else .96); tries=[(base,None),(base*.94,None),(base*1.04,None)] if n>=30 else [(base,60),(base,None),(base*.93,60),(base*.97,100),(base*1.05,40)]
-    parts=[ph] if n<=330 else split(ph); base2=even(parts[0],base,None); tries=[(a/base*base2,b) for a,b in tries]
+    mood=mood or feel(text); ph,spoken=sounds(text); n=len(ph); best=None; st=None
+    base=(.93 if n<30 else .96); tries=[(base,None),(base*.94,None),(base*1.04,None)] if n>=30 else [(base,60),(base,None),(base*.93,60),(base*.97,100),(base*1.05,40)]
+    parts=[ph] if n<=330 else split(ph); base2=even(parts[0],base,None,mood)*pace; tries=[(a/base*base2,b) for a,b in tries]
     for sp,st in tries:
         au=[]
         for q in parts:
-            a,sr=raw(q,sp,st); a=breathe(a,sr,q); nz=np.where(np.abs(a)>.006)[0]; au+=[a[max(0,nz[0]-400):nz[-1]+1200],np.zeros(int(.22*sr),np.float32)]
+            a,sr=raw(q,sp,st,mood); a=breathe(a,sr,q); nz=np.where(np.abs(a)>.006)[0]; au+=[a[max(0,nz[0]-400):nz[-1]+1200],np.zeros(int(.22*sr),np.float32)]
         a=tidy(np.concatenate(au[:-1]) if len(parts)>1 else a,sr,pitch,fx)
         if not check: return a,1.,''
         s,h=score(ph,a)
         if best is None or s>best[1]+.004: best=(a,s,h)
         if s>=.97: break
+    if best[1]<.95 and mood!='plain':      # hard names: steadier acting and a little slower
+        for p in(1.,.9):
+            b=say(text,pace*p,True,pitch,fx,'plain')
+            if b[1]>best[1]+.01: best=b
     return best
 def split(ph):
     o=['']
@@ -132,7 +151,7 @@ def for_videos():
     """call once at the top of a video script: every sound.say(...) in the animate-anything kit then speaks with this voice"""
     import sound,hashlib,json,soundfile as sf
     def new(text,work,pace=1.,voice='classic'):
-        os.makedirs(f'{work}/vo',exist_ok=True); f=f'{work}/vo/n'+hashlib.md5(f'{text}|{pace}|volt2'.encode()).hexdigest()[:12]
+        os.makedirs(f'{work}/vo',exist_ok=True); f=f'{work}/vo/n'+hashlib.md5(f'{text}|{pace}|volt3'.encode()).hexdigest()[:12]
         if not os.path.exists(f+'.json'):
             a,s,h=say(text,pace); w=words_at(text,a)
             try:

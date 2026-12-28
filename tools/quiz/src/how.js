@@ -1,1 +1,1 @@
-export const HOWV=["gone-missing","goose-on-the-loose","hurry-up","name-the-lot","near-enough","on-the-line","pull-the-other-one","six-down","top-floor","whose-shadow","wish-you-were-here"];
+export const HOWV=["flag-day","gone-missing","goose-on-the-loose","how-many","hurry-up-wide","hurry-up","name-the-lot","near-enough","odd-duck","odd-socks","on-the-line","pull-the-other-one","put-it-together","six-down","this-or-that","top-floor-wide","top-floor","what-am-i","whose-shadow","wish-you-were-here","zoomed-in"];

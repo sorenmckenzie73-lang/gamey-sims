@@ -13,7 +13,7 @@ def dur(f): return float(subprocess.run(['ffprobe','-v','error','-show_entries',
 async def make(b,s):
     h=H[s];sil=s in SIL;t0=time.time();v=OUT+'v/'
     c=await b.new_context(viewport=dict(width=1280,height=720) if WIDE else dict(width=540,height=960) if sil else dict(width=450,height=800),device_scale_factor=1.5 if WIDE else 2 if sil else 2.4,has_touch=False);g=await c.new_page();g.er=[];g.on('pageerror',lambda e:g.er.append(str(e)[:200]))
-    await g.add_init_script("window.qSlow=.1;try{if(!sessionStorage.x){localStorage.clear();sessionStorage.x=1}}catch{}");await g.add_init_script(path='tut.js')
+    await g.add_init_script("window.qSlow=.12;window.qR=1.1;try{if(!sessionStorage.x){localStorage.clear();sessionStorage.x=1}}catch{}");await g.add_init_script(path='tut.js')
     await g.route('**/js/pass.js*',lambda r:r.fulfill(body=qt.STUB,content_type='text/javascript'));await g.goto(f'http://localhost:8155/{s}.html')
     for i in range(80):
         await g.evaluate('__step(50)')

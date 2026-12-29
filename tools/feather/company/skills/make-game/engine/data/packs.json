@@ -1,0 +1,2272 @@
+[
+ {
+  "pack": "Kenney Animated Characters Protagonists",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/animated-characters-protagonists",
+  "kind": "3D model",
+  "count": 5,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Animated Characters Retro",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/animated-characters-retro",
+  "kind": "3D model",
+  "count": 4,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Animated Characters Survivors",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/animated-characters-survivors",
+  "kind": "3D model",
+  "count": 4,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Blaster Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/blaster-kit",
+  "kind": "3D model",
+  "count": 40,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Blocky Characters",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/blocky-characters",
+  "kind": "3D model",
+  "count": 18,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Brick Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/brick-kit",
+  "kind": "3D model",
+  "count": 296,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Building Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/building-kit",
+  "kind": "3D model",
+  "count": 79,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Car Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/car-kit",
+  "kind": "3D model",
+  "count": 50,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Castle Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/castle-kit",
+  "kind": "3D model",
+  "count": 76,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney City Kit Commercial",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/city-kit-commercial",
+  "kind": "3D model",
+  "count": 41,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney City Kit Industrial",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/city-kit-industrial",
+  "kind": "3D model",
+  "count": 37,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney City Kit Roads",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/city-kit-roads",
+  "kind": "3D model",
+  "count": 95,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney City Kit Suburban",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/city-kit-suburban",
+  "kind": "3D model",
+  "count": 40,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Coaster Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/coaster-kit",
+  "kind": "3D model",
+  "count": 183,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Cube Pets",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/cube-pets",
+  "kind": "3D model",
+  "count": 24,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Factory Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/factory-kit",
+  "kind": "3D model",
+  "count": 143,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Fantasy Town Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/fantasy-town-kit",
+  "kind": "3D model",
+  "count": 167,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Food Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/food-kit",
+  "kind": "3D model",
+  "count": 200,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Furniture Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/furniture-kit",
+  "kind": "3D model",
+  "count": 140,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Graveyard Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/graveyard-kit",
+  "kind": "3D model",
+  "count": 91,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Hexagon Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/hexagon-kit",
+  "kind": "3D model",
+  "count": 72,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Holiday Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/holiday-kit",
+  "kind": "3D model",
+  "count": 99,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Marble Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/marble-kit",
+  "kind": "3D model",
+  "count": 162,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Mini Arcade",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/mini-arcade",
+  "kind": "3D model",
+  "count": 20,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Mini Arena",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/mini-arena",
+  "kind": "3D model",
+  "count": 22,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Mini Characters",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/mini-characters",
+  "kind": "3D model",
+  "count": 26,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Mini Dungeon",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/mini-dungeon",
+  "kind": "3D model",
+  "count": 30,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Mini Forest",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/mini-forest",
+  "kind": "3D model",
+  "count": 22,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Mini Shop",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/mini-shop",
+  "kind": "3D model",
+  "count": 30,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Mini Skate",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/mini-skate",
+  "kind": "3D model",
+  "count": 42,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Minigolf Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/minigolf-kit",
+  "kind": "3D model",
+  "count": 126,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Modular Buildings",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/modular-buildings",
+  "kind": "3D model",
+  "count": 108,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Modular Cave Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/modular-cave-kit",
+  "kind": "3D model",
+  "count": 40,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Modular Dungeon Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/modular-dungeon-kit",
+  "kind": "3D model",
+  "count": 39,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Modular Space Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/modular-space-kit",
+  "kind": "3D model",
+  "count": 40,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Nature Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/nature-kit",
+  "kind": "3D model",
+  "count": 329,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Pirate Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/pirate-kit",
+  "kind": "3D model",
+  "count": 72,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Platformer Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/platformer-kit",
+  "kind": "3D model",
+  "count": 153,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Prototype Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/prototype-kit",
+  "kind": "3D model",
+  "count": 145,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Racing Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/racing-kit",
+  "kind": "3D model",
+  "count": 112,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Retro Fantasy Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/retro-fantasy-kit",
+  "kind": "3D model",
+  "count": 105,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Retro Urban Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/retro-urban-kit",
+  "kind": "3D model",
+  "count": 124,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Road Block Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/road-block-kit",
+  "kind": "3D model",
+  "count": 317,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Space Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/space-kit",
+  "kind": "3D model",
+  "count": 153,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Space Station Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/space-station-kit",
+  "kind": "3D model",
+  "count": 97,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Survival Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/survival-kit",
+  "kind": "3D model",
+  "count": 80,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Tower Defense Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/tower-defense-kit",
+  "kind": "3D model",
+  "count": 160,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Toy Car Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/toy-car-kit",
+  "kind": "3D model",
+  "count": 157,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Train Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/train-kit",
+  "kind": "3D model",
+  "count": 103,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Watercraft Kit",
+  "repo": "Hidencod/tge-assets",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/watercraft-kit",
+  "kind": "3D model",
+  "count": 46,
+  "evidence": "LICENSE file: CC0 1.0"
+ },
+ {
+  "pack": "Kenney 1-Bit Platformer Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 800,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Abstract Platformer",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 371,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Alien UFO Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 46,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Animal Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 80,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Animal Pack Remastered",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 240,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Axonometric Blocks",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 135,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Background Elements",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 110,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Background Elements Remastered",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 158,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Block Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 200,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Block Pack (Pixel)",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 100,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Boardgame Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 523,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Brick Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 472,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Cartography Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 171,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Character Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 429,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Character Pack Facial Hair",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 128,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Desert Shooter Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 504,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Development Essentials",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 18,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Donuts",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 22,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Emote Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 240,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Explosion Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 62,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Fish Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 252,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Flag Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 464,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Foliage Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 212,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Foliage Sprites",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 100,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Generic Items",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 326,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Googly Eyes",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 8,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Hexagon Base Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 93,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Hexagon Buildings Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 84,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Hexagon Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 312,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Holiday Pack 2016",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 238,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Isometric Blocks",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 135,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Isometric Medieval Town",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 268,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Isometric Miniature Bases",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 321,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Isometric Minigolf",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 192,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Isometric Modular Buildings",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 404,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Isometric Modular Roads",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 1208,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Isometric Nature",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 752,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Isometric Space Interior",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 320,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Isometric Tiles Base",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 128,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Isometric Tiles Buildings",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 129,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Isometric Tiles City",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 139,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Isometric Tiles Vehicles",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 544,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Isometric Tower Defense",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 472,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Isometric Watercraft",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 232,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Jumper Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 121,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Letter Tiles",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 216,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Letter Tiles Redux",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 600,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Light Masks",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 456,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Map Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 188,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Medals",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 27,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Micro Roguelike",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 320,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Minimap Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 150,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Monochrome Pirates",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 408,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Monochrome RPG Tileset",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 419,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Monster Builder Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 356,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney New Platformer Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 866,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Particle Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 192,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Pattern Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 168,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Pattern Pack Lines",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 120,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Pattern Pack Pixel",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 128,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Physics Assets",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 334,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Pico-8 City",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 360,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Pico-8 Platformer",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 300,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Pirate Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 396,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Pixel Line Platformer",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 60,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Pixel Platformer",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 231,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Pixel Platformer Blocks",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 324,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Pixel Platformer Farm Expansion",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 112,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Pixel Platformer Food Expansion",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 112,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Pixel Platformer Industrial Expansion",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 112,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Pixel Shmup",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 144,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Pixel Vehicle Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 75,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Planets",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 52,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Platformer Assets Base",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 332,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Platformer Assets Buildings",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 98,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Platformer Assets Candy",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 95,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Platformer Assets Extra Animations & Enemies",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 165,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Platformer Assets Holiday",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 74,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Platformer Assets Ice",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 96,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Platformer Assets Mushroom",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 51,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Platformer Assets Pixel",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 862,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Platformer Assets Requests",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 98,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Platformer Assets Tile Extensions",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 363,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Platformer Bricks",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 152,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Platformer Characters 1",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 165,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Platformer Pack Industrial",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 224,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Platformer Pack Medieval",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 268,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Platformer Pack Nautical",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 240,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Platformer Pack Remastered",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 419,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Playing Cards Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 276,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Prototype Textures",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 78,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Puzzle Pack 1",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 172,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Puzzle Pack 2",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 795,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney RPG Urban Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 576,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney RTS Medieval",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 252,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney RTS Medieval (Pixel)",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 207,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney RTS Sci-fi",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 252,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Racing Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 423,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Ranks Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 624,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Retro Textures Fantasy",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 117,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Road Textures",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 192,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Road Textures (Classic)",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 79,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Robot Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 52,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Roguelike City Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 1036,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Rolling Ball Assets",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 118,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Rune Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 648,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Scribble Dungeons",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 272,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Scribble Platformer",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 208,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Shape Characters",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 208,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Shooting Gallery",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 110,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Simple Space",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 96,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Simplified Platformer Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 91,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Sketch Desert",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 244,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Sketch Town",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 348,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Sketch Town Expansion",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 236,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Skyboxes",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 5,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Smilies",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 26,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Smoke Particles",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 77,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Sokoban Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 204,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Space Shooter Extension",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 556,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Space Shooter Remastered",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 298,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Splat Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 72,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Sports Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 187,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Tank Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 176,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Tappy Plane",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 79,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Tiny Battle",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 198,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Tiny Dungeon",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 132,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Tiny Farm",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 132,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Tiny Ski",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 132,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Tiny Town",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 132,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Toon Characters",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 664,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Topdown Shooter",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 623,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Topdown Tanks",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 86,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Topdown Tanks Remastered",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 374,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Tower Defense",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 598,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Voxel Expansion Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 130,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Voxel Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 190,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Yellow Paint Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "2D image",
+  "count": 26,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Cursor Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "UI and icons",
+  "count": 728,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Cursor Pixel Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "UI and icons",
+  "count": 220,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Fantasy UI Borders",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "UI and icons",
+  "count": 280,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Mobile Controls",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "UI and icons",
+  "count": 924,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney UI Adventure Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "UI and icons",
+  "count": 87,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney UI Pack",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "UI and icons",
+  "count": 868,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney UI Pack - Adventure",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "UI and icons",
+  "count": 256,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney UI Pack - Pixel Adventure",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "UI and icons",
+  "count": 504,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney UI Pack - Sci-fi",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "UI and icons",
+  "count": 819,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Board Game Icons",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "UI and icons",
+  "count": 510,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Board Game Info",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "UI and icons",
+  "count": 576,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Game Icons",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "UI and icons",
+  "count": 420,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Game Icons Expansion",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "UI and icons",
+  "count": 358,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Game Icons Fighter Expansion",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "UI and icons",
+  "count": 154,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Input Prompts",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "UI and icons",
+  "count": 3042,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Input Prompts Pixel",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "UI and icons",
+  "count": 816,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Kenney Input Prompts Pixel 1-Bit",
+  "repo": "shorepine/kenney",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets",
+  "kind": "UI and icons",
+  "count": 1632,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "KayKit Character Pack Adventures",
+  "repo": "KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0",
+  "licence": "CC0",
+  "maker": "Kay Lousberg",
+  "page": "https://kaylousberg.com",
+  "kind": "3D model",
+  "count": 32,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "KayKit Character Pack Skeletons",
+  "repo": "KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0",
+  "licence": "CC0",
+  "maker": "Kay Lousberg",
+  "page": "https://kaylousberg.com",
+  "kind": "3D model",
+  "count": 17,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "KayKit City Builder Bits",
+  "repo": "KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0",
+  "licence": "CC0",
+  "maker": "Kay Lousberg",
+  "page": "https://kaylousberg.com",
+  "kind": "3D model",
+  "count": 41,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "KayKit Dungeon Remastered",
+  "repo": "KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+  "licence": "CC0",
+  "maker": "Kay Lousberg",
+  "page": "https://kaylousberg.com",
+  "kind": "3D model",
+  "count": 203,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "KayKit Furniture Bits",
+  "repo": "KayKit-Game-Assets/KayKit-Furniture-Bits-1.0",
+  "licence": "CC0",
+  "maker": "Kay Lousberg",
+  "page": "https://kaylousberg.com",
+  "kind": "3D model",
+  "count": 53,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "KayKit Halloween Bits",
+  "repo": "KayKit-Game-Assets/KayKit-Halloween-Bits-1.0",
+  "licence": "CC0",
+  "maker": "Kay Lousberg",
+  "page": "https://kaylousberg.com",
+  "kind": "3D model",
+  "count": 63,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "KayKit Medieval Hexagon Pack",
+  "repo": "KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+  "licence": "CC0",
+  "maker": "Kay Lousberg",
+  "page": "https://kaylousberg.com",
+  "kind": "3D model",
+  "count": 221,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "KayKit Prototype Bits",
+  "repo": "KayKit-Game-Assets/KayKit-Prototype-Bits-1.0",
+  "licence": "CC0",
+  "maker": "Kay Lousberg",
+  "page": "https://kaylousberg.com",
+  "kind": "3D model",
+  "count": 72,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "KayKit Restaurant Bits",
+  "repo": "KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0",
+  "licence": "CC0",
+  "maker": "Kay Lousberg",
+  "page": "https://kaylousberg.com",
+  "kind": "3D model",
+  "count": 144,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "KayKit Space Base Bits",
+  "repo": "KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0",
+  "licence": "CC0",
+  "maker": "Kay Lousberg",
+  "page": "https://kaylousberg.com",
+  "kind": "3D model",
+  "count": 57,
+  "evidence": "LICENSE.txt: CC0"
+ },
+ {
+  "pack": "Low Poly City Kit",
+  "repo": "kayquer/kit-cidade-lowpoly",
+  "licence": "CC0",
+  "maker": "kayquer",
+  "page": "https://github.com/kayquer/kit-cidade-lowpoly",
+  "kind": "3D model",
+  "count": 207,
+  "evidence": "LICENSE: CC0 1.0"
+ },
+ {
+  "pack": "Vuena Blocky Characters",
+  "repo": "Vuena/free-low-poly-characters-cc0",
+  "licence": "CC0",
+  "maker": "Vuena",
+  "page": "https://github.com/Vuena/free-low-poly-characters-cc0",
+  "kind": "Animated character",
+  "count": 16,
+  "evidence": "LICENSE: CC0 1.0"
+ },
+ {
+  "pack": "Shooter Library (Quaternius part)",
+  "repo": "Touhid-HZ/shooter-asset-library",
+  "licence": "CC0",
+  "maker": "Quaternius, Kenney",
+  "page": "https://quaternius.com",
+  "kind": "3D model",
+  "count": 3309,
+  "evidence": "LICENSE: models CC0, see ATTRIBUTION.md"
+ },
+ {
+  "pack": "Quaternius Stylized Nature Megakit",
+  "repo": "zuujis-cc0/opengameart-quaternius-3d-art-2",
+  "licence": "CC0",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com",
+  "kind": "3D model",
+  "count": 204,
+  "evidence": "LICENSE: CC0 1.0"
+ },
+ {
+  "pack": "Quaternius Textured Cute Monster Pack",
+  "repo": "zuujis-cc0/opengameart-quaternius-3d-art-2",
+  "licence": "CC0",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com",
+  "kind": "3D model",
+  "count": 21,
+  "evidence": "LICENSE: CC0 1.0"
+ },
+ {
+  "pack": "Quaternius Universal Animation Library",
+  "repo": "zuujis-cc0/opengameart-quaternius-3d-art-2",
+  "licence": "CC0",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com",
+  "kind": "3D model",
+  "count": 3,
+  "evidence": "LICENSE: CC0 1.0"
+ },
+ {
+  "pack": "Quaternius Universal Animation Library 2",
+  "repo": "zuujis-cc0/opengameart-quaternius-3d-art-2",
+  "licence": "CC0",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com",
+  "kind": "3D model",
+  "count": 4,
+  "evidence": "LICENSE: CC0 1.0"
+ },
+ {
+  "pack": "Kenney Digital Audio",
+  "repo": "mge372585-png/kenney-audio-packs",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/digital-audio",
+  "kind": "Sound",
+  "count": 63,
+  "evidence": "License.txt inside the zip: CC0"
+ },
+ {
+  "pack": "Kenney Impact Sounds",
+  "repo": "mge372585-png/kenney-audio-packs",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/impact-sounds",
+  "kind": "Sound",
+  "count": 130,
+  "evidence": "License.txt inside the zip: CC0"
+ },
+ {
+  "pack": "Kenney Interface Sounds",
+  "repo": "mge372585-png/kenney-audio-packs",
+  "licence": "CC0",
+  "maker": "Kenney",
+  "page": "https://kenney.nl/assets/interface-sounds",
+  "kind": "Sound",
+  "count": 100,
+  "evidence": "License.txt inside the zip: CC0"
+ },
+ {
+  "pack": "Meta Open Sound",
+  "repo": "facebookincubator/Meta-open-sound",
+  "licence": "CC0",
+  "maker": "Meta",
+  "page": "https://github.com/facebookincubator/Meta-open-sound",
+  "kind": "Sound",
+  "count": 1739,
+  "evidence": "LICENSE: CC0 1.0"
+ },
+ {
+  "pack": "OpenGameArt sound effects",
+  "repo": "zuujis-cc0/opengameart-sound-effect",
+  "licence": "CC0",
+  "maker": "Various, see MANIFEST.tsv",
+  "page": "https://opengameart.org",
+  "kind": "Sound",
+  "count": 212,
+  "evidence": "LICENSE: CC0 1.0, sources in MANIFEST.tsv"
+ }
+]

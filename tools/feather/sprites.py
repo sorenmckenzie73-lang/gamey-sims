@@ -25,7 +25,7 @@ if KIND=='cars':
     LIST=[('red',L['carro'],None,.95),('blue',L['carro'],('vermelho',hx('2a6fd6')),.95),('green',L['carro'],('vermelho',hx('2f9e52')),.95),('white',L['carro_eletrico'],None,.95),('purple',L['carro'],('vermelho',hx('7a43c9')),.95),('hatch',K+'car_hatchback.gltf',None,.84),('wagon',K+'car_stationwagon.gltf',None,.96),('taxi',L['taxi'],None,.97),('police',K+'car_police.gltf',None,.96),('ambulance',L['ambulancia'],None,1.12),('bus',L['onibus'],None,1.83),('truck',L['caminhao'],None,1.4),('fire',L['caminhao_bombeiros'],None,1.55),('sport',C+'sedan-sports.glb',None,1.0),('racer',C+'race-future.glb',None,1.08)]
     for n,f,fx,ln in LIST:
         c,l,lo=grab(f,n,fx);k=ln/l
-        flip=math.pi if n in('sport','racer') else 0
+        flip=0 if n in('sport','racer') or f.startswith(K) else math.pi  # this kit's cars point the other way: always look at face.py's sheet
         for d in range(D):items.append((c,math.pi/2-d*2*math.pi/D+flip,k,-lo*k))
     names=[x[0] for x in LIST];fr=1
 else:

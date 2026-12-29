@@ -1,0 +1,4 @@
+{"name":"Sunny Side","size":28,"seed":7,
+"roads":[[5,5,22,5],[5,10,22,10],[5,16,22,16],[5,22,22,22],[5,5,5,22],[10,5,10,22],[16,5,16,22],[22,5,22,22]],
+"places":[["estadio",17,6],["parque",6,11],["parque_diversoes",17,17],["shopping",17,11],["feira_livre",20,14],["hospital",11,17],["escola",6,17],["igreja_matriz",8,20],["prefeitura",12,12],["policia",15,17],["bombeiros",15,19],["praca",14,12],["praca",14,13],["posto_combustivel",9,15],["condominio_guarita",8,6],["biblioteca",15,21],["conjunto_habitacional",6,3]],
+"zones":[[11,6,15,9,"tall"],[11,11,15,15,"tall"],[17,11,21,15,"shop"],[21,6,21,9,"shop"],[6,15,9,15,"shop"],[6,6,9,9,"home"],[6,17,9,21,"home"],[11,17,15,21,"shop"],[17,17,21,21,"color"],[5,4,22,4,"home"],[3,5,4,22,"beach"],[23,5,23,22,"home"],[4,23,23,24,"beach"]]}

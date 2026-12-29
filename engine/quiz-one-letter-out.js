@@ -1,4 +1,4 @@
-import{d as u,e as P,g as N,h as H,i as d}from"./quiz-chunk-FK4BXM5G.js";import{a as C,b as s,g as l}from"./quiz-chunk-5WRATQ2O.js";import{h}from"./quiz-chunk-TVFSWTAM.js";import"./quiz-chunk-POX3QLSM.js";var D=`BOAT|GOAT|It's got horns and it'll eat your hat|BOOT|BEAT|BOUT
+import{d as u,e as P,g as N,h as H,i as d}from"./quiz-chunk-QUH2X3D4.js";import{a as C,b as s,g as l}from"./quiz-chunk-7UXPEU3G.js";import{h}from"./quiz-chunk-V2JG2LYG.js";import"./quiz-chunk-AARCIXDG.js";var D=`BOAT|GOAT|It's got horns and it'll eat your hat|BOOT|BEAT|BOUT
 HOUSE|MOUSE|It likes cheese, or so they say|HORSE|ROUSE|LOUSE
 CAKE|LAKE|You can swim in it|COKE|BAKE|CARE
 BALL|BELL|It rings|BALD|TALL|WALL

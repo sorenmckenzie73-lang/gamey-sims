@@ -1,4 +1,4 @@
-import{d as h,e as c,i as y}from"./quiz-chunk-FK4BXM5G.js";import"./quiz-chunk-5WRATQ2O.js";import"./quiz-chunk-TVFSWTAM.js";import"./quiz-chunk-POX3QLSM.js";var m=`It's raining on your day out. What do you do?|Go out and get soaked|Check the forecast|Share my umbrella|Jump in every puddle
+import{d as h,e as c,i as y}from"./quiz-chunk-QUH2X3D4.js";import"./quiz-chunk-7UXPEU3G.js";import"./quiz-chunk-V2JG2LYG.js";import"./quiz-chunk-AARCIXDG.js";var m=`It's raining on your day out. What do you do?|Go out and get soaked|Check the forecast|Share my umbrella|Jump in every puddle
 Pick a snack.|Something spicy|One I've read the label on|Whatever everyone wants|Pudding, before dinner
 Somebody's lost their cat. You\u2026|Climb the nearest tree|Make a map and search|Sit with them till it's back|Meow really loudly
 Pick a way to travel.|Motorbike|A train, on time|A bus full of friends|A shopping trolley

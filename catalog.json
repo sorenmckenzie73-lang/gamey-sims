@@ -11,7 +11,8 @@
   "old_urls": [
    "https://sorenmckenzie73-lang.github.io/gamey-sims/"
   ],
-  "board": true
+  "board": true,
+  "nogpu": true
  },
  "games": [
   {
@@ -871,6 +872,49 @@
    "free": "First minute free",
    "date": "2026-12-28",
    "short": "Two pictures. Spell the word"
+  },
+  {
+   "slug": "sunny-side",
+   "title": "Sunny Side",
+   "tagline": "One small island, and you can drive anything on it. Taxi jobs, pizza, buses, fire engines, races, and 30 hidden stars.",
+   "category": "Driving",
+   "tags": [
+    "open world",
+    "driving",
+    "city",
+    "sandbox",
+    "jobs",
+    "cars",
+    "taxi",
+    "racing",
+    "exploring"
+   ],
+   "file": "sunny-side.html",
+   "thumb": "covers/sunny-side.jpg",
+   "free": "First minute free",
+   "date": "2026-12-29",
+   "short": "An island town. Drive anything"
+  },
+  {
+   "slug": "bone-idle",
+   "title": "Bone Idle",
+   "tagline": "The skeletons won’t go to bed. Knock them out with pillows, find the keys, and get to your own bed. 40 floors.",
+   "category": "Adventure",
+   "tags": [
+    "first person",
+    "castle",
+    "maze",
+    "dungeon",
+    "pillow fight",
+    "skeletons",
+    "retro",
+    "keys"
+   ],
+   "file": "bone-idle.html",
+   "thumb": "covers/bone-idle.jpg",
+   "free": "First minute free",
+   "date": "2026-12-29",
+   "short": "A pillow fight with skeletons. 40 floors"
   }
  ],
  "next": null,
@@ -965,9 +1009,12 @@
  "shelves": [
   {
    "id": "mysteries",
-   "name": "Mysteries",
-   "line": "Something’s going on. Work out what.",
-   "games": []
+   "name": "Adventures",
+   "line": "Go somewhere. Get into trouble.",
+   "games": [
+    "bone-idle",
+    "sunny-side"
+   ]
   },
   {
    "id": "notalk",
@@ -1062,6 +1109,8 @@
    "name": "Quick thinking",
    "line": "Something’s behind you, or somebody’s about to buzz.",
    "games": [
+    "bone-idle",
+    "sunny-side",
     "goose-on-the-loose",
     "six-down",
     "top-floor",
@@ -1134,6 +1183,8 @@
   }
  ],
  "star": [
+  "sunny-side",
+  "bone-idle",
   "top-floor",
   "fact-or-fib",
   "save-the-sandwich",
@@ -1144,6 +1195,7 @@
   "flip-side"
  ],
  "flat": [
+  "bone-idle",
   "capital-city",
   "crack-the-code",
   "fact-or-fib",
@@ -1158,6 +1210,7 @@
   "say-the-colour",
   "spot-the-swap",
   "stuck-in-the-middle",
+  "sunny-side",
   "two-truths",
   "up-or-down",
   "what-comes-next",

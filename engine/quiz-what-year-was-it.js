@@ -1,4 +1,4 @@
-import{d as l,e as h,g as d,i as c}from"./quiz-chunk-FK4BXM5G.js";import"./quiz-chunk-5WRATQ2O.js";import"./quiz-chunk-TVFSWTAM.js";import"./quiz-chunk-POX3QLSM.js";var u=`1492|Columbus reached the Caribbean
+import{d as l,e as h,g as d,i as c}from"./quiz-chunk-QUH2X3D4.js";import"./quiz-chunk-7UXPEU3G.js";import"./quiz-chunk-V2JG2LYG.js";import"./quiz-chunk-AARCIXDG.js";var u=`1492|Columbus reached the Caribbean
 1605|The Gunpowder Plot failed in London
 1666|The Great Fire of London
 1769|Captain Cook reached New Zealand

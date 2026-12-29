@@ -1,4 +1,4 @@
-import{d as s,e as n,g as i,i as h}from"./quiz-chunk-FK4BXM5G.js";import"./quiz-chunk-5WRATQ2O.js";import"./quiz-chunk-TVFSWTAM.js";import"./quiz-chunk-POX3QLSM.js";var r=`A bird in the hand is worth|two in the bush|a feather in your cap|three in the nest|one in the tree
+import{d as s,e as n,g as i,i as h}from"./quiz-chunk-QUH2X3D4.js";import"./quiz-chunk-7UXPEU3G.js";import"./quiz-chunk-V2JG2LYG.js";import"./quiz-chunk-AARCIXDG.js";var r=`A bird in the hand is worth|two in the bush|a feather in your cap|three in the nest|one in the tree
 Don't count your chickens|before they hatch|before breakfast|after dark|in front of the fox
 The early bird|catches the worm|gets the seed|sings the loudest|sleeps by noon
 Too many cooks|spoil the broth|burn the toast|fill the kitchen|break the plates

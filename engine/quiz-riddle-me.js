@@ -1,4 +1,4 @@
-import{d as n,e as s,g as h,i as r}from"./quiz-chunk-FK4BXM5G.js";import"./quiz-chunk-5WRATQ2O.js";import"./quiz-chunk-TVFSWTAM.js";import"./quiz-chunk-POX3QLSM.js";var i=`What has hands but can't clap?|A clock|A glove|A statue|A tree
+import{d as n,e as s,g as h,i as r}from"./quiz-chunk-QUH2X3D4.js";import"./quiz-chunk-7UXPEU3G.js";import"./quiz-chunk-V2JG2LYG.js";import"./quiz-chunk-AARCIXDG.js";var i=`What has hands but can't clap?|A clock|A glove|A statue|A tree
 What gets wetter the more it dries?|A towel|A sponge|The Sun|A river
 What has a neck but no head?|A bottle|A giraffe|A snail|A shirt button
 What has teeth but can't bite?|A comb|A shark|A key ring|A sandwich

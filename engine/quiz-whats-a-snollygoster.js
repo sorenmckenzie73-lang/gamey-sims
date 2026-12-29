@@ -1,4 +1,4 @@
-import{d as i,e as l,g as t,i as s}from"./quiz-chunk-FK4BXM5G.js";import"./quiz-chunk-5WRATQ2O.js";import"./quiz-chunk-TVFSWTAM.js";import"./quiz-chunk-POX3QLSM.js";var r=`Bumfuzzle|To confuse someone|To trip over a rug|A fluffy hat
+import{d as i,e as l,g as t,i as s}from"./quiz-chunk-QUH2X3D4.js";import"./quiz-chunk-7UXPEU3G.js";import"./quiz-chunk-V2JG2LYG.js";import"./quiz-chunk-AARCIXDG.js";var r=`Bumfuzzle|To confuse someone|To trip over a rug|A fluffy hat
 Lollygag|To waste time|To choke on a sweet|A long tongue
 Snollygoster|A clever, crooked person|A melting icicle|A type of trifle
 Gobbledygook|Language nobody can understand|A turkey's nest|Lumpy gravy

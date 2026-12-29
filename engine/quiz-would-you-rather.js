@@ -1,4 +1,4 @@
-import{a as P,b as q,d as S,e as D,f as x,g as G,h as A,i as I,j as R,k as _}from"./quiz-chunk-5WRATQ2O.js";import{e as H,i as b}from"./quiz-chunk-TVFSWTAM.js";import{D as w,E as j,F as C,m as V,x as m,y as E,z as B}from"./quiz-chunk-POX3QLSM.js";var K=`live in a castle|castle|f|live on your own island|desert-island|n
+import{a as P,b as q,d as S,e as D,f as x,g as G,h as A,i as I,j as R,k as _}from"./quiz-chunk-7UXPEU3G.js";import{e as H,i as b}from"./quiz-chunk-V2JG2LYG.js";import{D as w,E as j,F as C,m as V,x as m,y as E,z as B}from"./quiz-chunk-AARCIXDG.js";var K=`live in a castle|castle|f|live on your own island|desert-island|n
 live in a tent|tent|n|live in a houseboat|sailboat|w
 sleep in a cloud|cloud-with-rain|s|sleep in a bath|bathtub|s
 have a slide instead of stairs|roller-coaster|w|have a cinema in your bedroom|movie-camera|c

@@ -1,4 +1,4 @@
-import{a as E,b as q,c as R,d as L,e as G,f as W,g as P,h as I,k as K}from"./quiz-chunk-5WRATQ2O.js";import{h as D,i as C}from"./quiz-chunk-TVFSWTAM.js";import{A,D as T,m as F,x as k,y as H}from"./quiz-chunk-POX3QLSM.js";var z=`Sunflower|Sun|Tulip|1
+import{a as E,b as q,c as R,d as L,e as G,f as W,g as P,h as I,k as K}from"./quiz-chunk-7UXPEU3G.js";import{h as D,i as C}from"./quiz-chunk-V2JG2LYG.js";import{A,D as T,m as F,x as k,y as H}from"./quiz-chunk-AARCIXDG.js";var z=`Sunflower|Sun|Tulip|1
 Football|Foot|Soccer ball|1
 Snowman|Snowflake|Man|1
 Butterfly|Butter|Fly|1

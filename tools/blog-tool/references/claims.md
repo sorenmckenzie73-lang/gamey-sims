@@ -12,7 +12,7 @@ In 2016 the makers of Lumosity paid $2 million to settle US government charges t
 | Write a worry down and fly it away | Treats anxiety |
 | Learn Spanish words with a parrot | Become fluent |
 | Practise remembering a list with a memory palace | Improves your memory, raises IQ |
-| First minute free, then the price from the site | "Free game", with the price left out |
+| First minute free, then Game Pass (no figure) | "Free game", with the price left out |
 
 The words cure, treat, heal, therapy, prevent, proven, clinically, guaranteed, and "reduces / improves / boosts" next to a condition, IQ, memory, focus, sleep or mood must not describe our games. They may describe what a named study measured, with its size and limits.
 
@@ -27,7 +27,7 @@ Say who took part, how many, what they did, what was measured, how big the diffe
 
 ## Being straight about selling
 - We own the games. Say so in the post, near the first link to one, in ordinary words. In the US, the FTC wants a connection like that to be hard to miss.
-- If a price is close by, use today's from the site, and say what's free and what isn't.
+- The owner wants no prices in posts, stories or pins (29 December 2026). Say the first minute is free and that Game Pass comes after, and send people to the site.
 - No invented reviews, scores, player counts, "as seen in", countdowns or "only today".
 - If anybody is ever paid or given something for a post, the post says so.
 - "Best X games" lists: only if other people's games are judged fairly, and ours is marked as ours. Never score rivals you haven't played.

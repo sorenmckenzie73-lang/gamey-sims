@@ -1,7 +1,7 @@
 # Files
 
 `post.md`: the post in Markdown, without its title. `## ` headings, `![alt](picture.png)` on a line of its own, `[words](https://…)`, `**bold**`, `*italic*`, `- ` or `1. ` lists, `> ` for a set-apart line.
-Two lines are swapped by the tool, each alone on its line: `{{honest}}` (we own the games, AI tools, free minute, price) and `{{sources}}` (the list of sources).
+Two lines are swapped by the tool, each alone on its line: `{{honest}}` (we own the games, AI tools, free minute, no price) and `{{sources}}` (the list of sources).
 
 `post.json`:
 {"slug":"draw-the-house-in-one-line","title":"","desc":"","date":"2026-12-26","kind":"The puzzle, explained","reader":"Puzzle people","question":"what they'd type in a search box","answer":"one sentence","games":["crack-the-code"],"opens":"","ends":"",

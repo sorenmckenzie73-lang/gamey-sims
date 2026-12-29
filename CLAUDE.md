@@ -143,6 +143,8 @@ Ten more are pictures and music: hurry-up, zoomed-in, whose-shadow, odd-duck, fl
 ## Volt Voice (voice/)
 Our own voice-over generator, running in the browser: `voice/index.html`, engine `volt-voice.js`, voices in `voices.bin`, model in `voice/model/` (Kokoro-82M, Apache-2.0, our 8-bit copy with full sums; the usual 8-bit copy goes silent on about a third of lines, so don't swap it in). The Volt Voice skill downloads the model from here, so don't move or rename those files.
 
+**He must never stick in the middle of a word.** Until 29 December 2026 both recorders (`voice/volt-voice.js` and `tools/hosts/voltvoice.py`) put pauses in the quietest spots they could find, and some were inside words. The model now reports how long it holds each sound, and pauses go only at the full stop or comma itself. Never go back to looking for quiet spots, never stretch or cut a finished line, and record again anything those two made before that date. The command-line version is in `tools/volt-voice` (`cp -r tools/volt-voice ~/volt-voice && cp -r voice/{volt-voice.js,words.js,words.json,vocab.json,voices.json,voices.bin,air.onnx,g2p} ~/volt-voice/engine/`, then `node setup.mjs --ears`).
+
 ## If you take a game off the site, or change the price
 Run `python3 -I tools/check_posts.py`. Blog posts, Medium stories and pins point at games. `tools/BLOG-UPKEEP.md` says how to fix them.
 

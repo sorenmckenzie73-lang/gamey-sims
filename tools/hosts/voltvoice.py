@@ -104,14 +104,44 @@ def feel(t):
     return 'host'
 def raw(ph,speed,style=None,mood='host'):
     import sound; k,tok,v=sound.engine(); v=actor(mood); a,sr=k.create(ph,voice=v if style is None else np.repeat(v[style:style+1],len(v),0),speed=speed,lang='en-us',is_phonemes=True); return np.asarray(a).reshape(-1).astype(np.float32),sr
-def breathe(a,sr,ph):
-    """a proper stop between sentences and a small one at commas: the quiet spots are found and made longer"""
-    k=len(re.findall(r'[.!?…](?= )',ph)); c=len(re.findall(r'[,;:](?= )',ph))
-    if not k+c: return a
-    w=int(.012*sr); e=np.sqrt(np.convolve(a*a,np.ones(w)/w,'same')); q=e<max(.004,e.max()*.022); d=np.flatnonzero(np.diff(np.r_[0,q.astype(int),0])); R=[(x,y) for x,y in zip(d[::2],d[1::2]) if y-x>.05*sr and x>.15*sr and y<len(a)-.15*sr]; R=sorted(R,key=lambda r:r[0]-r[1])
-    add={r:max(0,int(.42*sr)-(r[1]-r[0])) for r in R[:k]}; add.update({r:max(0,int(.2*sr)-(r[1]-r[0])) for r in R[k:k+c]}); o=[]; p=0
-    for r in sorted(add): m=(r[0]+r[1])//2; k=a[p:m].copy(); f=min(120,len(k)); k[-f:]*=np.linspace(1,0,f); o+=[k,np.zeros(add[r],np.float32)]; p=m
-    return np.concatenate(o+[a[p:]])
+HELD='/encoder/Round_output_0'
+@functools.lru_cache(1)
+def _timed():
+    """the same model, asked for one more thing: how long it held every sound. A few bytes on the end of the file do it"""
+    import sound,onnxruntime as o; k,_,_=sound.engine(); f=getattr(k.sess,'_model_path',None) or os.environ.get('KOKORO_MODEL'); n=HELD.encode(); v=bytes([10,len(n)])+n+bytes([18,4,10,2,8,1]); q=o.SessionOptions(); q.log_severity_level=3
+    return o.InferenceSession(open(f,'rb').read()+bytes([58,len(v)+2,98,len(v)])+v,q),k
+def timed(ph,speed,style=None,mood='host'):
+    """the sound, and for every letter of the sounds: [letter, first sample, last sample]"""
+    s,k=_timed(); v=actor(mood); keep=[c in k.tokenizer.vocab for c in ph]; ids=k.tokenizer.tokenize(ph)[:508]; st=v[min(len(ids),len(v)-1) if style is None else style].reshape(1,-1).astype(np.float32); names=[i.name for i in s.get_inputs()]; ty={i.name:i.type for i in s.get_inputs()}
+    feed={names[0]:np.array([[0,*ids,0]],np.int64),'style':st,'speed':np.array([speed],np.int32 if 'int32' in ty['speed'] else np.float32)}; a,d=s.run([s.get_outputs()[0].name,HELD],feed); a=np.nan_to_num(np.asarray(a).reshape(-1).astype(np.float32)); d=np.maximum(1,np.round(np.asarray(d).reshape(-1))); u=len(a)/d.sum(); at=d[0]*u; j=1; G=[]
+    for c,ok in zip(ph,keep):
+        if ok and j>=len(d)-1: break
+        n=d[j]*u if ok else 0; j+=ok; G.append((c,at,at+n)); at+=n
+    return a,24000,G
+def breathe(a,sr,G):
+    """a proper stop between sentences and a small one at commas. The model says when it reached each full stop and comma, so the extra quiet goes exactly there.
+    It used to go to the quietest spots, which were sometimes in the middle of a word: that was the voice sticking. Never go back to that"""
+    w=int(.012*sr); e=np.sqrt(np.convolve(a*a,np.ones(w)/w,'same')); lim=max(.004,e.max()*.022); add=[]; i=0
+    while i<len(G)-1:
+        c=G[i][0]
+        if c not in '.!?…,;:—': i+=1; continue
+        j=i
+        while j+1<len(G) and not re.match(r'[^\W\d_]|[ˈˌ]',G[j+1][0]): j+=1
+        if j>=len(G)-1: break
+        x,y=max(0,int(G[i][1])),min(len(a)-1,int(G[j][2])); i=j+1
+        if y-x<24: continue
+        m=x+int(np.argmin(e[x:y+1])); f=t=m
+        while f>0 and e[f-1]<lim: f-=1
+        while t<len(a)-1 and e[t+1]<lim: t+=1
+        n=int((.36 if c in '.!?…' else .13)*sr)-(t-f)
+        if n>0: add.append((m,n))
+    o=[]; p=0
+    for m,n in add+[(len(a),0)]:
+        k=a[p:m].copy(); f=min(120,len(k))
+        if f and p: k[:f]*=np.linspace(0,1,f)
+        if f and n: k[-f:]*=np.linspace(1,0,f)
+        o+=[k,np.zeros(n,np.float32)]; p=m
+    return np.concatenate(o)
 @functools.lru_cache(1)
 def _air():
     import onnxruntime as o; q=o.SessionOptions(); q.log_severity_level=3; return o.InferenceSession(os.path.join(os.path.dirname(os.path.abspath(__file__)),'finish','air.onnx'),q)
@@ -166,7 +196,7 @@ def one(text,pace=1.,check=True,pitch=PITCH,fx=FX,mood=None):
     for sp,st in tries:
         au=[]
         for q in parts:
-            a,sr=raw(q,sp,st,mood); a=a if mood=='quick' else breathe(a,sr,q); nz=np.where(np.abs(a)>.006)[0]; au+=[a[max(0,nz[0]-400):nz[-1]+1200],np.zeros(int(.22*sr),np.float32)]
+            a,sr,G=timed(q,sp,st,mood); a=a if mood=='quick' else breathe(a,sr,G); nz=np.where(np.abs(a)>.006)[0]; au+=[a[max(0,nz[0]-400):nz[-1]+1200],np.zeros(int(.22*sr),np.float32)]
         a=tidy(np.concatenate(au[:-1]) if len(parts)>1 else a,sr,pitch,fx)
         if not check: return a,1.,''
         s,h=score(ph,a)
@@ -194,7 +224,7 @@ def for_videos():
     """call once at the top of a video script: every sound.say(...) in the animate-anything kit then speaks with this voice"""
     import sound,hashlib,json,soundfile as sf
     def new(text,work,pace=1.,voice='classic'):
-        os.makedirs(f'{work}/vo',exist_ok=True); f=f'{work}/vo/n'+hashlib.md5(f'{text}|{pace}|volt5'.encode()).hexdigest()[:12]
+        os.makedirs(f'{work}/vo',exist_ok=True); f=f'{work}/vo/n'+hashlib.md5(f'{text}|{pace}|volt6'.encode()).hexdigest()[:12]
         if not os.path.exists(f+'.json'):
             a,s,h=say(text,pace); w=words_at(text,a)
             try:

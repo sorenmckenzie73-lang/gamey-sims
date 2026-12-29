@@ -89,7 +89,7 @@ const TITLES=[0,['stars',10],['stars',50],['stars',150],['stars',400],['stars',1
 BGS=[0,['total',200],['total',500],['total',1000],['total',2000],['total',4000],['total',8000],['days',14],['medals',1],['club',1],['club',4],['club',13],['club',26]],
 earned=(L,m)=>L.map((q,i)=>!q||(m.count[q[0]]||0)>=q[1]?i:-1).filter(i=>i>=0);
 // what members are asked to choose between. Change the round's name when the choices change
-const VOTE={round:'2027-01',of:['True or False','Higher or Lower','Memory Match','Finish the Saying','Spot the Difference','Guess the Year']};
+const VOTE={round:'2027-01',of:['Word Search','Mini Crossword','Picture Jigsaw','Bingo Night','Spelling Bee','Maze Race']};
 const votes=async(db,p)=>{const n=VOTE.of.map(()=>0);let my=-1;for(const r of(await db.prepare('SELECT pick,COUNT(*) n,MAX(pid=?) me FROM votes WHERE round=? GROUP BY pick').bind(p?.id||'',VOTE.round).all()).results){n[r.pick]=r.n;if(r.me)my=r.pick;}return{of:VOTE.of,n,my};};
 // days in a row. One day off in every seven doesn't break it
 const runOf=days=>{const S=new Set(days),D=i=>today(i);let n=0,since=9,i=S.has(D(0))?0:1;for(;i<2000;i++,since++){if(S.has(D(i)))n++;else if(since>6&&S.has(D(i+1)))since=-1;else break;}return n;};

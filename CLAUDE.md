@@ -114,6 +114,9 @@ Ten more have **no talking**: hurry-up, zoomed-in, whose-shadow, odd-duck, flag-
 - Pictures: `gen_pics.py` (Fluent emoji, MIT) to `img/big` and `img/svg`. Flags: flag-icons (MIT) in `img/flags`. Tunes in `data/tunes.txt` are all old enough to be free.
 - **Every game has a how to play video**: `howto.json` has the words, `tut_voice.py` records Volt for the talking ones, `tut.py SLUG` films the real game with a robot and a hand. They live in `vid/how` and show in How to play and on `how-to-play.html`. A new game needs one.
 
+- **The 25 quick games** (fact-or-fib to guess-the-word) are flat 2D on `src/flat.js`. 23 of them are one file each on `src/deck.js`, which has the kinds of round (`pick`, `many`, `spell`, `guess`, `pairs`): a game says its look, what's on the table and how a round is made. Facts are in `data/*.txt`. Volt reads every question and answer in the channel's first voice (`deck_voice.py`, with `lines.py` to collect what he says).
+  - After any change: `python3 lines.py SLUG` deals thousands of rounds and lists anything broken, `python3 test/deck.py SLUG 2` plays them on four screens, right and wrong. `deck_cover.py` draws the cover, `howfilm.py` the how to play video.
+
 - `cd tools/quiz && npm i && node build.mjs` writes `engine/quiz-*.js`, the ten pages, `css/quiz.css` and the voices, then runs `tools/build.mjs`. Never edit those by hand.
 - `src/core.js`: clock, saves, sound, Volt, controls, menus. `src/games/*.js`: the rules. `src/places/*.js`: the 3D place for each game. `src/toy.js`: the toy box (houses, trees, badger, hen, goose, camera). `src/three/`: the lit look, with a fallback for machines with no graphics chip. `src/gloss.css`: moulded buttons and boards.
 - The look the owner asked for is lacquered 3D toys, soft shadows, thick coloured edges. No flat drawings.
@@ -128,3 +131,8 @@ Ten more have **no talking**: hurry-up, zoomed-in, whose-shadow, odd-duck, flag-
 - Characters: `img/pals/pals.json` has the order they're won in. Add new ones to the end of `stars`, or `club` for the members' ones (one a week, 52 so far, so add more before December 2027).
 - The vote: change `VOTE` in `server/worker.js` (a new round name and the choices), then deploy.
 - Tests: `server/tests/board.mjs` (rules), `board_srv.mjs` with `board_ui.py` (the pages). Paths at the top of each need setting for your machine.
+
+- **It's switched off until the server is deployed.** `site.board` in `catalog.json` is `false`, which leaves out the page, the links and `js/board.js`. Paste `server/worker.js` into the Cloudflare worker, press Deploy, check it with `server/tests`, then take that line out and build.
+
+## Volt Voice (voice/)
+Our own voice-over generator, running in the browser: `voice/index.html`, engine `volt-voice.js`, voices in `voices.bin`, model in `voice/model/` (Kokoro-82M, Apache-2.0, our 8-bit copy with full sums; the usual 8-bit copy goes silent on about a third of lines, so don't swap it in). The Volt Voice skill downloads the model from here, so don't move or rename those files.

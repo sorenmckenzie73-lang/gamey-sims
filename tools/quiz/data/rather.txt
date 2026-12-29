@@ -1,0 +1,74 @@
+live in a castle|castle|f|live on your own island|desert-island|n
+live in a tent|tent|n|live in a houseboat|sailboat|w
+sleep in a cloud|cloud-with-rain|s|sleep in a bath|bathtub|s
+have a slide instead of stairs|roller-coaster|w|have a cinema in your bedroom|movie-camera|c
+have a robot cook|cook|f|have a robot cleaner|broom|c
+have a house made of chocolate|chocolate-bar|s|have a house made of cheese|cheese-wedge|s
+have a garden full of roses|rose|f|have a garden full of cactuses|cactus|w
+have a bed that floats|bed|s|have a chair that flies|chair|w
+live next to a volcano|volcano|w|live next to a big wheel|ferris-wheel|c
+live on a snowy mountain|snow-capped-mountain|w|live in a hot desert|desert|n
+have a pet tiger|tiger|w|have a pet elephant|elephant|a
+have a talking parrot|parrot|s|have a dancing penguin|penguin|s
+have a tiny giraffe|giraffe|a|have a giant hamster|hamster|s
+ride a horse to school|horse|a|ride a dolphin to school|dolphin|w
+have a pet dragon|dragon-face|w|have a pet unicorn|unicorn|f
+be a cat for a day|cat|c|be a dog for a day|dog|a
+be as fast as a leopard|leopard|w|be as strong as a gorilla|gorilla|w
+have ten kittens|black-cat|c|have one baby panda|panda|a
+swim with sharks|shark|w|walk with lions|lion|w
+have a snail that does your homework|snail|s|have an owl that brings your post|owl|f
+have a frog in your shoe|frog|s|have a crab in your bed|crab|s
+have a pet snake|snake|w|have a pet spider|spider|w
+eat only pizza for a week|pizza|c|eat only burgers for a week|hamburger|c
+give up ice cream|ice-cream|c|give up chocolate|chocolate-bar|c
+drink a glass of lemon juice|lemon|w|eat a whole raw onion|onion|w
+have free doughnuts for life|doughnut|c|have free tacos for life|taco|c
+eat pancakes every morning|pancakes|c|eat waffles every morning|waffle|c
+put ketchup on ice cream|ice-cream|s|put custard on chips|french-fries|s
+eat a very hot chilli|hot-pepper|w|eat a very old egg|egg|w
+have a birthday cake every day|birthday-cake|s|have a cinema full of popcorn|popcorn|s
+eat sushi on a boat|sushi|f|eat a sandwich in a treehouse|sandwich|n
+eat with only a spoon|spoon|c|eat with only your hands|raised-hand|w
+have endless strawberries|strawberry|n|have endless watermelon|watermelon|n
+go to space for a week|rocket|w|go under the sea for a week|squid|w
+travel by helicopter|helicopter|f|travel by racing car|racing-car|w
+go on holiday in the snow|snowman|c|go on holiday in the sun|palm-tree|c
+sail round the world|sailboat|n|fly round the world|airplane|f
+ride the biggest roller coaster|roller-coaster|w|ride the slowest donkey|donkey|s
+drive a tractor to work|tractor|s|drive a fire engine to work|fire-engine|w
+have your own train|locomotive|f|have your own speedboat|speedboat|w
+visit the dinosaurs|t-rex|w|visit the year three thousand|flying-saucer|w
+camp on the Moon|full-moon|w|camp in a rainforest|evergreen-tree|n
+cross a desert by camel|two-hump-camel|n|cross an ocean by canoe|canoe|w
+be able to fly|parachute|w|be able to breathe underwater|goggles|n
+be invisible|glasses|s|be able to read minds|magnifying-glass-tilted-left|f
+talk to animals|parrot|a|speak every language|globe-showing-europe-africa|f
+stop time|stopwatch|f|go back in time|hourglass-not-done|w
+never need to sleep|alarm-clock|w|never need to eat|fork-and-knife|w
+always be ten minutes late|alarm-clock|s|always be an hour early|stopwatch|s
+have a magic umbrella|umbrella|f|have a magic backpack|backpack|w
+control the weather|cloud-with-rain|w|control all the televisions|television|s
+be very tall|giraffe|w|be very small|mouse|s
+have super hearing|ear|f|have super eyesight|eye|f
+find a chest of gold|money-bag|f|find a real dinosaur egg|egg|w
+win a gold trophy|trophy|f|win a giant diamond|gem-stone|f
+be a famous singer|studio-microphone|f|be a famous footballer|soccer-ball|w
+be a film star|movie-camera|f|be a famous painter|artist-palette|n
+play the drums|drum|w|play the violin|violin|f
+play the trumpet at midnight|trumpet|s|play the accordion at breakfast|accordion|s
+be amazing at basketball|basketball|w|be amazing at tennis|tennis|f
+skate everywhere|roller-skate|s|scoot everywhere|kick-scooter|c
+wear a top hat every day|top-hat|f|wear odd socks every day|socks|s
+wear a crown to school|crown|f|wear goggles to school|goggles|s
+wear a coat in summer|coat|s|wear shorts in winter|shorts|w
+have rainbow hair|rainbow|s|have a tail|monkey|a
+sneeze confetti|collision|s|burp bubbles|soap|s
+lose your phone for a month|mobile-phone|w|lose your television for a month|television|n
+have no internet for a week|laptop|n|have no music for a week|musical-note|c
+get one huge present|wrapped-gift|f|get a hundred small ones|shopping-bags|s
+open a mystery box|wrapped-gift|w|take a bag of money|money-bag|c
+have a bouncy castle at home|castle|s|have a bowling alley at home|bowling|f
+have a swimming pool of jelly|custard|s|have a sandpit of popcorn|popcorn|s
+live with a goose|goose|s|live with a badger|badger|a
+race a rabbit|rabbit|w|race a tortoise|turtle|c

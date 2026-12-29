@@ -10,7 +10,8 @@
   "google_client_id": "730282442311-p50fm0su76ern490ivu1j7v332rh9mp7.apps.googleusercontent.com",
   "old_urls": [
    "https://sorenmckenzie73-lang.github.io/gamey-sims/"
-  ]
+  ],
+  "board": false
  },
  "games": [
   {
@@ -386,6 +387,490 @@
    "free": "First minute free",
    "date": "2026-12-28",
    "short": "Count them before they go"
+  },
+  {
+   "slug": "fact-or-fib",
+   "title": "Fact or Fib",
+   "tagline": "Volt says it with a straight face. Is it a fact, or a fib?",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "true or false",
+    "facts",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "fact-or-fib.html",
+   "thumb": "covers/fact-or-fib.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Is it true, or did Volt make it up?"
+  },
+  {
+   "slug": "two-truths",
+   "title": "Two Truths and a Fib",
+   "tagline": "Three things that sound about as likely as each other. Catch the fib.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "true or false",
+    "lies",
+    "facts",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "two-truths.html",
+   "thumb": "covers/two-truths.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Two are true, one’s a fib"
+  },
+  {
+   "slug": "up-or-down",
+   "title": "Up or Down",
+   "tagline": "Which is taller, longer, heavier, older? Call it higher or lower.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "higher or lower",
+    "numbers",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "up-or-down.html",
+   "thumb": "covers/up-or-down.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Is the next number higher or lower?"
+  },
+  {
+   "slug": "hands-off",
+   "title": "Hands Off!",
+   "tagline": "Clear the table, but touch the wrong thing and it’s all over.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "tap",
+    "lists",
+    "quick",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "hands-off.html",
+   "thumb": "covers/hands-off.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Tap what fits, not what doesn’t"
+  },
+  {
+   "slug": "word-salad",
+   "title": "Word Salad",
+   "tagline": "The letters have been tossed. Put them back in order.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "words",
+    "anagram",
+    "spelling",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "word-salad.html",
+   "thumb": "covers/word-salad.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Unscramble the word"
+  },
+  {
+   "slug": "stuck-in-the-middle",
+   "title": "Stuck in the Middle",
+   "tagline": "Sun, something, pot. One word goes with both.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "words",
+    "missing link",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "stuck-in-the-middle.html",
+   "thumb": "covers/stuck-in-the-middle.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Find the word that joins two others"
+  },
+  {
+   "slug": "one-letter-out",
+   "title": "One Letter Out",
+   "tagline": "A boat’s one letter away from a goat. Follow the clue and swap it.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "words",
+    "spelling",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "one-letter-out.html",
+   "thumb": "covers/one-letter-out.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Change one letter, make a new word"
+  },
+  {
+   "slug": "wheres-the-vowels",
+   "title": "Where’s the Vowels?",
+   "tagline": "Smbdy’s pnchd th vwls. Can you still read it?",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "words",
+    "missing vowels",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "wheres-the-vowels.html",
+   "thumb": "covers/wheres-the-vowels.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Read it without the vowels"
+  },
+  {
+   "slug": "flip-side",
+   "title": "Flip Side",
+   "tagline": "Turn them over, remember where they were, and find the pairs.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "memory",
+    "pairs",
+    "matching",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "flip-side.html",
+   "thumb": "covers/flip-side.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Turn over two that go together"
+  },
+  {
+   "slug": "what-comes-next",
+   "title": "What Comes Next?",
+   "tagline": "Numbers, letters and shapes in a row. What’s the next one?",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "patterns",
+    "sequences",
+    "logic",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "what-comes-next.html",
+   "thumb": "covers/what-comes-next.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Find the pattern, pick the next one"
+  },
+  {
+   "slug": "finish-the-saying",
+   "title": "Finish the Saying",
+   "tagline": "A bird in the hand is worth what? Finish the old sayings.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "sayings",
+    "words",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "finish-the-saying.html",
+   "thumb": "covers/finish-the-saying.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Volt starts it, you finish it"
+  },
+  {
+   "slug": "what-do-they-share",
+   "title": "What Do They Share?",
+   "tagline": "Four words that belong together. What’s the link?",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "words",
+    "connections",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "what-do-they-share.html",
+   "thumb": "covers/what-do-they-share.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Four things, one link"
+  },
+  {
+   "slug": "whats-a-snollygoster",
+   "title": "What’s a Snollygoster?",
+   "tagline": "Real words that sound made up. Pick the real meaning.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "words",
+    "meanings",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "whats-a-snollygoster.html",
+   "thumb": "covers/whats-a-snollygoster.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Silly words, real meanings"
+  },
+  {
+   "slug": "quick-sums",
+   "title": "Quick Sums",
+   "tagline": "A sum, four answers, and hardly any time.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "maths",
+    "sums",
+    "quick",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "quick-sums.html",
+   "thumb": "covers/quick-sums.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Beat the clock at sums"
+  },
+  {
+   "slug": "riddle-me",
+   "title": "Riddle Me",
+   "tagline": "What has hands but can’t clap? Volt’s got plenty more of those.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "riddles",
+    "puzzles",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "riddle-me.html",
+   "thumb": "covers/riddle-me.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Can you solve the riddle?"
+  },
+  {
+   "slug": "what-year-was-it",
+   "title": "What Year Was It?",
+   "tagline": "Something really happened. Pick the year it did.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "history",
+    "dates",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "what-year-was-it.html",
+   "thumb": "covers/what-year-was-it.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "When did it happen?"
+  },
+  {
+   "slug": "which-bucket",
+   "title": "Which Bucket?",
+   "tagline": "Animal or food? Planet or moon? Drop it in the right bucket, quick.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "sorting",
+    "quick",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "which-bucket.html",
+   "thumb": "covers/which-bucket.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Two buckets, sort it fast"
+  },
+  {
+   "slug": "say-the-colour",
+   "title": "Say the Colour",
+   "tagline": "It says red, but it’s painted blue. Don’t let it catch you.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "colours",
+    "quick",
+    "brain",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "say-the-colour.html",
+   "thumb": "covers/say-the-colour.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Read the paint, not the word"
+  },
+  {
+   "slug": "crack-the-code",
+   "title": "Crack the Code",
+   "tagline": "Every picture hides a number. Work them out and open the safe.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "maths",
+    "logic",
+    "codes",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "crack-the-code.html",
+   "thumb": "covers/crack-the-code.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Work out what each picture’s worth"
+  },
+  {
+   "slug": "spot-the-swap",
+   "title": "Spot the Swap",
+   "tagline": "Look, look away, look back. Somebody swapped one.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "memory",
+    "spot the difference",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "spot-the-swap.html",
+   "thumb": "covers/spot-the-swap.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "One picture’s been changed. Which?"
+  },
+  {
+   "slug": "capital-city",
+   "title": "Capital City",
+   "tagline": "148 countries. How many capitals do you know?",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "geography",
+    "countries",
+    "capitals",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "capital-city.html",
+   "thumb": "covers/capital-city.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Name the capital"
+  },
+  {
+   "slug": "save-the-sandwich",
+   "title": "Save the Sandwich",
+   "tagline": "Guess the letters. Every wrong one, the goose takes a bite.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "words",
+    "letters",
+    "spelling",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "save-the-sandwich.html",
+   "thumb": "covers/save-the-sandwich.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Guess the word before lunch is eaten"
+  },
+  {
+   "slug": "which-one-are-you",
+   "title": "Which One Are You?",
+   "tagline": "Silly questions, no wrong answers. Which of the crew are you?",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "personality",
+    "just for fun",
+    "volt",
+    "2d",
+    "make a video"
+   ],
+   "file": "which-one-are-you.html",
+   "thumb": "covers/which-one-are-you.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Eight questions, then meet yourself"
+  },
+  {
+   "slug": "would-you-rather",
+   "title": "Would You Rather",
+   "tagline": "A castle or an island? Pick one, and see if Volt guessed it.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "would you rather",
+    "make a video",
+    "volt",
+    "2d"
+   ],
+   "file": "would-you-rather.html",
+   "thumb": "covers/would-you-rather.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Pick one, and fool Volt"
+  },
+  {
+   "slug": "guess-the-word",
+   "title": "Guess the Word",
+   "tagline": "Two pictures make one word. Tap the letters to spell it before time runs out.",
+   "category": "Quiz",
+   "tags": [
+    "quiz",
+    "emoji",
+    "word game",
+    "spelling",
+    "make a video",
+    "2d"
+   ],
+   "file": "guess-the-word.html",
+   "thumb": "covers/guess-the-word.jpg",
+   "free": "First minute free",
+   "date": "2026-12-28",
+   "short": "Two pictures. Spell the word"
   }
  ],
  "next": null,
@@ -507,9 +992,9 @@
    "line": "Things to know, and lots of ways to be asked.",
    "games": [
     "top-floor",
+    "fact-or-fib",
+    "up-or-down",
     "wish-you-were-here",
-    "odd-socks",
-    "goose-on-the-loose",
     "six-down",
     "near-enough",
     "what-am-i",
@@ -519,7 +1004,38 @@
     "hurry-up",
     "flag-day",
     "name-that-tune",
-    "this-or-that"
+    "this-or-that",
+    "two-truths",
+    "what-year-was-it",
+    "capital-city",
+    "riddle-me",
+    "finish-the-saying",
+    "whats-a-snollygoster",
+    "which-bucket",
+    "hands-off",
+    "what-do-they-share",
+    "which-one-are-you",
+    "would-you-rather",
+    "odd-socks",
+    "goose-on-the-loose"
+   ]
+  },
+  {
+   "id": "words",
+   "name": "Word games",
+   "line": "Letters, sayings, and one very hungry goose.",
+   "games": [
+    "word-salad",
+    "guess-the-word",
+    "save-the-sandwich",
+    "stuck-in-the-middle",
+    "wheres-the-vowels",
+    "one-letter-out",
+    "finish-the-saying",
+    "whats-a-snollygoster",
+    "what-do-they-share",
+    "odd-socks",
+    "put-it-together"
    ]
   },
   {
@@ -532,7 +1048,13 @@
     "on-the-line",
     "put-it-together",
     "zoomed-in",
-    "whose-shadow"
+    "whose-shadow",
+    "what-comes-next",
+    "crack-the-code",
+    "riddle-me",
+    "what-do-they-share",
+    "stuck-in-the-middle",
+    "word-salad"
    ]
   },
   {
@@ -545,7 +1067,11 @@
     "top-floor",
     "hurry-up",
     "how-many",
-    "odd-duck"
+    "odd-duck",
+    "which-bucket",
+    "say-the-colour",
+    "quick-sums",
+    "hands-off"
    ]
   },
   {
@@ -578,7 +1104,13 @@
     "pull-the-other-one",
     "flag-day",
     "this-or-that",
-    "name-that-tune"
+    "name-that-tune",
+    "fact-or-fib",
+    "capital-city",
+    "what-year-was-it",
+    "up-or-down",
+    "quick-sums",
+    "two-truths"
    ]
   },
   {
@@ -588,7 +1120,10 @@
    "games": [
     "gone-missing",
     "how-many",
-    "odd-duck"
+    "odd-duck",
+    "flip-side",
+    "spot-the-swap",
+    "say-the-colour"
    ]
   },
   {
@@ -600,13 +1135,13 @@
  ],
  "star": [
   "top-floor",
-  "hurry-up",
-  "wish-you-were-here",
-  "zoomed-in",
+  "fact-or-fib",
+  "save-the-sandwich",
+  "up-or-down",
   "odd-socks",
-  "flag-day",
-  "goose-on-the-loose",
-  "this-or-that"
+  "crack-the-code",
+  "wish-you-were-here",
+  "flip-side"
  ],
  "flat": [],
  "testers": [

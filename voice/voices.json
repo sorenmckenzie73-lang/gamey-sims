@@ -1,0 +1,136 @@
+{
+ "parts": 4,
+ "rows": 510,
+ "size": 82862291,
+ "voices": [
+  {
+   "id": "volt",
+   "name": "Volt",
+   "sex": "m",
+   "about": "The channel’s own voice. Warm, clear, friendly.",
+   "speed": 0.9975,
+   "pitch": 1,
+   "eq": [
+    [
+     140,
+     1,
+     2
+    ],
+    [
+     400,
+     1,
+     -2
+    ],
+    [
+     2500,
+     1.2,
+     2
+    ]
+   ],
+   "squash": 2.2
+  },
+  {
+   "id": "nova",
+   "name": "Nova",
+   "sex": "w",
+   "about": "Bright and sure of herself. A natural host.",
+   "speed": 1.0,
+   "pitch": 1
+  },
+  {
+   "id": "rex",
+   "name": "Rex",
+   "sex": "m",
+   "about": "Very deep. Trailers and big reveals.",
+   "speed": 0.92,
+   "pitch": 1
+  },
+  {
+   "id": "dash",
+   "name": "Dash",
+   "sex": "m",
+   "about": "Fast and excitable.",
+   "speed": 1.08,
+   "pitch": 1
+  },
+  {
+   "id": "pearl",
+   "name": "Pearl",
+   "sex": "w",
+   "about": "British and a bit grand.",
+   "speed": 0.97,
+   "pitch": 1
+  },
+  {
+   "id": "winston",
+   "name": "Winston",
+   "sex": "m",
+   "about": "British, like a museum guide.",
+   "speed": 0.95,
+   "pitch": 1
+  },
+  {
+   "id": "luna",
+   "name": "Luna",
+   "sex": "w",
+   "about": "Soft and slow. Bedtime stories.",
+   "speed": 0.9,
+   "pitch": 1
+  },
+  {
+   "id": "zip",
+   "name": "Zip",
+   "sex": "w",
+   "about": "High, bouncy, full of beans.",
+   "speed": 1.1,
+   "pitch": 1
+  },
+  {
+   "id": "juno",
+   "name": "Juno",
+   "sex": "w",
+   "about": "Low and cool. Good for facts.",
+   "speed": 1.0,
+   "pitch": 1
+  },
+  {
+   "id": "otis",
+   "name": "Otis",
+   "sex": "m",
+   "about": "Easy-going uncle.",
+   "speed": 0.94,
+   "pitch": 1
+  },
+  {
+   "id": "maple",
+   "name": "Maple",
+   "sex": "w",
+   "about": "Kind and patient. Good for lessons.",
+   "speed": 0.96,
+   "pitch": 1
+  },
+  {
+   "id": "flint",
+   "name": "Flint",
+   "sex": "m",
+   "about": "Gruff. Pirates and villains.",
+   "speed": 1.02,
+   "pitch": 1
+  }
+ ],
+ "acts": [
+  "liam",
+  "fenrir",
+  "puck",
+  "echo",
+  "fable",
+  "kore",
+  "sarah",
+  "sky",
+  "jessica",
+  "river",
+  "heart",
+  "mid_m",
+  "mid_w"
+ ]
+}

@@ -32,3 +32,5 @@ details{margin:0 0 14px}summary{font-weight:700;cursor:pointer;min-height:34px}d
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .low .q-front{padding:12px 14px}.low .q-goal{margin-bottom:10px;font-size:15px}.low .q-btns{gap:8px}.low .q-btns button{min-height:42px;padding:5px 12px;font-size:15px}.low .q-btns .play{min-height:46px;font-size:20px}.low .q-box{padding:14px 18px}.low .q-title p{font-size:16px}
 .q-q{overflow-wrap:anywhere;min-width:0;max-width:100%}.q-stage>*{min-width:0}
+
+.q-days{grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:9px}.q-days .q-cell{justify-items:center;padding:8px 4px}

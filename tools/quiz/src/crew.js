@@ -1,5 +1,6 @@
 // The crew: twenty characters who turn up in the games. All ours, made here out of simple shapes. Each one is about 3 tall and stands on y = 0.
 import{T}from'./three/gloss3d.js';const{PI,sin,cos,min,max,abs}=Math;
+import{crew2}from'./crew2.js';import{crew3}from'./crew3.js';
 export function crew(K,V){const floor2=i=>i>>1;const{C,B,N,R,P,G,L}=K,big=V.soft?null:new T.SphereGeometry(1,V.low?40:56,V.low?28:40),S=(p,r,m,x=0,y=0,z=0,a=1,b=1,c=1)=>{if(!big||r<.45)return K.S(p,r,m,x,y,z,a,b,c);const q=K.M(big,m,x,y,z,p);q.scale.set(r*a,r*b,r*c);return q;},W=0xffffff,INK=0x17122c,br=V.brass;
  const eyes=(H,ex,ey,ez,r=.11)=>{H.eyes=[];for(const d of[-1,1]){const e=S(H,r,L(INK,.08),d*ex,ey,ez,1,1.2,.6);H.eyes.push(e);const h=S(H,r*.34,K.hi2??=new T.MeshBasicMaterial({color:W}),d*ex+r*.33,ey+r*.45,ez+r*.6);h.castShadow=false;H.eyes.push(h);}};
  const pop=(H,c,ex,ey,ez,r,pr=.55)=>{for(const d of[-1,1]){const e=S(H,r,c,d*ex,ey,ez);e.castShadow=false;}eyes(H,ex,ey,ez+r*.82,r*pr);};
@@ -69,6 +70,7 @@ export function crew(K,V){const floor2=i=>i>>1;const{C,B,N,R,P,G,L}=K,big=V.soft
  bins(g){const c=0x2a2648;S(g,.78,c,0,.92,0,1,1.15,.85);S(g,.4,W,0,1.22,.44,.9,1.05,.6);feet(g,W,.34,.24);for(const d of[-1,1])arm(g,d,.74,1.42,c,W,.45,.15);const pts=[[0,.5,-.6],[.5,.35,-.95],[1.05,.7,-.85],[1.1,1.35,-.7],[.85,1.75,-.65]].map(v=>new T.Vector3(...v));K.M(new T.TubeGeometry(new T.CatmullRomCurve3(pts),24,.14,10),L(c,.22),0,0,0,g);S(g,.15,W,.85,1.77,-.65);R(g,.5,.09,0xe0303c,0,1.66,.05).rotation.x=PI/2-.12;S(g,.14,br,0,1.52,.56);
   const H=g.head=G(0,2.22,.05,g);S(H,.76,c,0,0,0,1.1,.92,.92);for(const d of[-1,1]){const e=N(H,.27,.55,c,d*.5,.66,0,4);e.rotation.set(0,PI/4,0);const e2=N(H,.14,.32,0xf5a8c0,d*.5,.62,.13,4);e2.rotation.y=PI/4;S(H,.23,0xf5e04a,d*.33,.06,.6,1,1.08,.55);for(let i=0;i<2;i++){const w=C(H,.013,.013,.55,W,d*.68,-.2-i*.1,.6,6);w.rotation.z=PI/2+d*(.12-i*.28);}}eyes(H,.33,.06,.7,.1);for(const i of[0,2])H.eyes[i].scale.x*=.62;S(H,.08,0xf5a8c0,0,-.16,.74,1.3,.8,.7);const m1=R(H,.09,.02,W,-.09,-.24,.72,PI),m2=R(H,.09,.02,W,.09,-.24,.72,PI);m1.rotation.z=m2.rotation.z=PI;}};
  
+ Object.assign(who,crew2(K,V,{S,eyes,pop,smile,arm,feet,tie}));Object.assign(who,crew3(K,V));
  // on phones and laptops each part's melted into one piece, so a crowd costs next to nothing
  const melt=q=>{const keep=q.eyes||[],L0=q.children.filter(o=>o.isMesh&&!keep.includes(o)&&!o.material.transparent&&!o.material.isMeshBasicMaterial&&!o.material.map);if(L0.length<3)return;const t=new T.Group();for(const o of L0)t.add(o);const m=new T.Mesh(K.fold(t),K.vm);m.castShadow=m.receiveShadow=true;q.add(m);};
  K.crew=(n,x=0,z=0,s=1,ry=0,y=0,p)=>{const g=G(x,y,z,p||V.s,ry,s);who[n](g);if(V.low&&!K.whole){const A=[];g.traverse(o=>o.isGroup&&A.push(o));A.forEach(melt);}g.y0=y;g.r0=ry;g.home=(g.arms||[]).map(a=>[a.rotation.x,a.rotation.z]);g.n=n;for(const e of g.head.eyes||[])e.sy=e.scale.y;return g;};K.crewList=Object.keys(who);

@@ -2,5 +2,5 @@
 <div id="hud" hidden><div id="top"><span id="hp"></span><span class="nn"><b id="left"></b><small>still up</small></span><span class="nn"><b id="gold"></b><small>gold</small></span></div><button id="pz" type="button" aria-label="Pause"><i></i><i></i></button></div>
 <div id="toast" role="status"></div><div id="ban" role="status"></div><div id="perf" hidden></div><div id="menu"></div><div id="load"><h1>Bone Idle</h1><div id="bar"><i></i></div></div>
 <noscript><p>Bone Idle needs JavaScript.</p></noscript>
-<script>window.FEATHER_BASE="play/bone-idle/";document.getElementById('pz').onclick=()=>dispatchEvent(new KeyboardEvent('keydown',{code:'Escape'}))||setTimeout(()=>dispatchEvent(new KeyboardEvent('keyup',{code:'Escape'})),60);if(/perf/.test(location.search))document.getElementById('perf').hidden=false;</script>
+<script>window.FEATHER_BASE="play/bone-idle/";if(/perf/.test(location.search))document.getElementById('perf').hidden=false;</script>
 <script type="module">if(!GSPass.blocked)try{await import("./play/bone-idle/fp.js");}catch(e){console.error(e);document.getElementById("load")?.insertAdjacentHTML("beforeend","<p>The game didn’t load. Check your connection and refresh.</p>");}</script><!--goal--><script src="js/goal.js?v=f5bed20d" defer></script><script src="js/board.js?v=78026144" defer></script><!--/goal--></body></html>

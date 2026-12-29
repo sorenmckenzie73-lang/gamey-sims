@@ -2,6 +2,8 @@ Hang fifteen weights in a row on strings of slightly different lengths. Pull the
 
 Nothing connects them. Each weight only knows its own string.
 
+There's a small one swinging on our [labs page](https://sorenmckenzie73-lang.github.io/gamey-sims/labs.html?from=blog), if you'd like to see what you're building.
+
 ## The one rule
 
 A pendulum's timing depends on the length of its string. How heavy the weight is makes no difference, and for small swings neither does how far you pull it.
@@ -40,7 +42,7 @@ This isn't new. The page says Harvard's was built from a design by Richard Berg 
 
 ## See it before you cut any string
 
-Our [Pendulum Wave Lab](https://sorenmckenzie3.gumroad.com/l/pendulum-wave-lab) is a free simulator, so you can see what you're aiming for first. If you teach this, the [Motion & Forces Simulation Pack](https://sorenmckenzie3.gumroad.com/l/motion-forces-pack) has five labs with a teacher guide and worksheets.
+Our [Pendulum Wave Lab](https://sorenmckenzie73-lang.github.io/gamey-sims/labs.html?from=blog) is a free simulator, so you can see what you're aiming for first. If you teach this, the [Motion & Forces Simulation Pack](https://sorenmckenzie73-lang.github.io/gamey-sims/labs.html?from=blog) has five labs with a teacher guide and worksheets.
 
 {{honest}}
 

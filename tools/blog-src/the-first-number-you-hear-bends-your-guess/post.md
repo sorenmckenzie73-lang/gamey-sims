@@ -6,6 +6,8 @@ Ask the second: "Is Mount Everest taller or shorter than 20,000 metres?" Then th
 
 Both starting numbers are silly. Unless one of them happens to know the answer, the second person's guess will probably be a good deal bigger. (It's 8,849 metres, if they ask.)
 
+Rather catch yourself doing it? [Near Enough](https://sorenmckenzie73-lang.github.io/gamey-sims/near-enough.html?from=blog) has you guessing against a badger, and the first minute's free.
+
 ## A wheel did it first
 
 The trick is called anchoring, and the famous test of it is from 1974. Amos Tversky and Daniel Kahneman spun a wheel of fortune in front of people. It was rigged to stop on 10 or 65. They asked if the share of African countries in the United Nations was higher or lower than the wheel's number, and then asked for a proper guess.

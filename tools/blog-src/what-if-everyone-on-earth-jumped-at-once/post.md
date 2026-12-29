@@ -2,6 +2,8 @@ Nothing much. The Earth wouldn't wobble, the day wouldn't change and no wave wou
 
 But the Earth does move, a little. Here's the sum.
 
+If you'd like questions like this with a wrong answer costing you something, that's [Top Floor](https://sorenmckenzie73-lang.github.io/gamey-sims/top-floor.html?from=blog). The first minute's free.
+
 ## Everybody up
 
 There are [about 8.3 billion of us](https://www.scienceabc.com/pure-sciences/what-if-everyone-on-earth-jumped-at-the-same-time.html). Call it 60 kilograms each, babies and all, and that's 500 billion kilograms of people. The Earth weighs about 12 trillion times as much.

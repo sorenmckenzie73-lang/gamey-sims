@@ -4,6 +4,8 @@ Now draw it again without lifting the pen and without going over any line twice.
 
 If you got stuck, you probably started at the tip of the roof or at the bottom of a wall. Neither can work, however clever you are after that. Start where a wall meets the roof, on either side, and it's hard to get wrong.
 
+If you like this sort of thing, our picture puzzle [Crack the Code](https://sorenmckenzie73-lang.github.io/gamey-sims/crack-the-code.html?from=blog) is worked out the same way, and the first minute's free.
+
 ## Count the lines at each corner
 
 Think about what the pen does at a corner. It comes in along one line and leaves along another, so passing through uses up two lines. A corner with two lines gets one visit. A corner with four gets two.

@@ -2,8 +2,8 @@
 
 The site changes most days. On 27 December 2026 every game was taken off it, and four of five posts were left pointing at games that had gone. This is the daily check that stops that.
 
-1. **What changed.** Pull, then `git log --since='26 hours ago' --format='%h %s'`. Look for games added or removed, a new price, a new address.
-2. **Links and price.** `python3 -I tools/check_posts.py`. For each FIX: edit `tools/blog-src/SLUG/post.md` and the `games` line in its `post.json`, naming a game that is on the site now and truly fits (read its `how` lines in `tools/quiz/src/games`). Don't invent anything about a game. Then
+1. **What changed.** Pull, then `git log --since='26 hours ago' --format='%h %s'`. Look for games added or removed, a new address. Posts, stories and pins never mention our prices (the owner, 29 December 2026); the check looks for them.
+2. **Links.** `python3 -I tools/check_posts.py`. For each FIX: edit `tools/blog-src/SLUG/post.md` and the `games` line in its `post.json`, naming a game that is on the site now and truly fits (read its `how` lines in `tools/quiz/src/games`). Don't invent anything about a game. Then
    `python3 -I tools/blog-tool/scripts/blogtool.py --games .` and `python3 -I tools/blog-tool/scripts/blogtool.py tools/blog-src/SLUG tools/blog-src/shelf.jsonl`.
    - Live post: `python3 -I tools/add_to_site.py . tools/blog-src/SLUG`, then `node tools/build.mjs`.
    - Waiting post: copy `out/img`, `out/post.json` and `out/blog-SLUG.html` over the ones in its `tools/blog-queue` folder.

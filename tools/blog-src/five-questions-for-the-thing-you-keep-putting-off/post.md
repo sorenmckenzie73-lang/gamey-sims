@@ -12,6 +12,8 @@ Now get a pen and answer five short questions about it. They're close to the one
 
 Then do number 4, and nothing else.
 
+There's a goose to run away from when you've done it: [Goose on the Loose](https://sorenmckenzie73-lang.github.io/gamey-sims/goose-on-the-loose.html?from=blog), first minute free.
+
 ## Why these questions
 
 The people who ran the study think we put a job off when starting it feels worse than finishing it feels good. So the questions work on both ends. Saying why you're avoiding it, in words, is meant to take some of the sting out of starting. The easy bit and the treat make the good part come sooner.

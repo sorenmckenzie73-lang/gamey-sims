@@ -11,7 +11,7 @@ def ident(t):
     return b36(a)+b36(b%1296).rjust(2,'0')
 def rows(f): return [l.rstrip('\n').split('|') for l in open(Q+'data/'+f) if l.strip() and l[0]!='#']
 J=[(t,m) for g in json.load(open(Q+'data/lines.json')).values() for t,m in g.values()]
-J+=[(r[2],'ask') for r in rows('bank1.txt')+rows('bank2.txt')]
+J+=[(r[2],'ask') for r in rows('bank1.txt')+rows('bank2.txt')+rows('bank3.txt')]
 J+=[(r[1],'host') for r in rows('board.txt')]
 J+=[(r[1],'host') for r in rows('truth.txt')]
 J+=[(r[0],'ask') for r in rows('near.txt')]

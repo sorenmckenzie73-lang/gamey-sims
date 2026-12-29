@@ -36,7 +36,7 @@
   {
    "slug": "wish-you-were-here",
    "title": "Wish You Were Here",
-   "tagline": "Volt’s been away, and he’s sent you 80 postcards. Read what he wrote, and stick a pin in the map where he was.",
+   "tagline": "Volt’s been away, and he’s sent you 140 postcards. Read what he wrote, and stick a pin in the map where he was.",
    "category": "Quiz",
    "tags": [
     "map",
@@ -200,11 +200,11 @@
   {
    "slug": "hurry-up",
    "title": "Hurry Up!",
-   "tagline": "Ten seconds a question, then six. No talking, just the clock. Play it, or turn it into a Short.",
+   "tagline": "Ten seconds a question, then six. Volt reads it, the clock runs. Play it, or turn it into a Short.",
    "category": "Quiz",
    "tags": [
     "quiz",
-    "no talking",
+    "pictures",
     "make a video",
     "quick",
     "trivia",
@@ -224,7 +224,7 @@
    "category": "Quiz",
    "tags": [
     "quiz",
-    "no talking",
+    "pictures",
     "make a video",
     "pictures",
     "close up",
@@ -243,7 +243,7 @@
    "category": "Quiz",
    "tags": [
     "quiz",
-    "no talking",
+    "pictures",
     "make a video",
     "shadows",
     "pictures",
@@ -262,7 +262,7 @@
    "category": "Quiz",
    "tags": [
     "quiz",
-    "no talking",
+    "pictures",
     "make a video",
     "spot the difference",
     "odd one out",
@@ -281,7 +281,7 @@
    "category": "Quiz",
    "tags": [
     "quiz",
-    "no talking",
+    "pictures",
     "make a video",
     "flags",
     "countries",
@@ -300,7 +300,7 @@
    "category": "Quiz",
    "tags": [
     "quiz",
-    "no talking",
+    "pictures",
     "make a video",
     "words",
     "pictures",
@@ -319,7 +319,7 @@
    "category": "Quiz",
    "tags": [
     "quiz",
-    "no talking",
+    "pictures",
     "make a video",
     "memory",
     "remember",
@@ -338,7 +338,7 @@
    "category": "Quiz",
    "tags": [
     "quiz",
-    "no talking",
+    "pictures",
     "make a video",
     "compare",
     "facts",
@@ -357,7 +357,7 @@
    "category": "Quiz",
    "tags": [
     "quiz",
-    "no talking",
+    "pictures",
     "make a video",
     "music",
     "songs",
@@ -376,7 +376,7 @@
    "category": "Quiz",
    "tags": [
     "quiz",
-    "no talking",
+    "pictures",
     "make a video",
     "counting",
     "numbers",
@@ -779,7 +779,7 @@
   {
    "slug": "capital-city",
    "title": "Capital City",
-   "tagline": "148 countries. How many capitals do you know?",
+   "tagline": "167 countries. How many capitals do you know?",
    "category": "Quiz",
    "tags": [
     "quiz",
@@ -971,8 +971,8 @@
   },
   {
    "id": "notalk",
-   "name": "No talking",
-   "line": "Music, pictures and big bold words. Play them with the sound off, or turn them into videos.",
+   "name": "Pictures and music",
+   "line": "Big pictures, a good tune, and words you can read from across the room. Turn them into videos, too.",
    "games": [
     "hurry-up",
     "zoomed-in",

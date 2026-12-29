@@ -154,3 +154,91 @@ F|Zebras' stripes are all the same.|Every zebra's pattern is different.
 F|The Titanic sank on its tenth trip.|It was the very first one.
 F|The longest bone in your body is in your arm.|It's the thigh bone.
 F|Coffee beans are beans.|They're the seeds of a fruit a bit like a cherry.
+T|A blue whale's tongue can weigh as much as an elephant.|And its calls carry for hundreds of kilometres.
+T|The shortest place name in the world is one letter long.|There's a village called Å in Norway, and one called Y in France.
+T|Your brain uses about a fifth of your energy.|Not bad for something that weighs about as much as a bag of sugar and a half.
+T|There's a spot in the ocean where the nearest people are often on the Space Station.|It's called Point Nemo. The nearest land is about 2,700 kilometres away.
+T|Strawberries wear their seeds on the outside.|Each of those dots is really a tiny fruit of its own.
+T|Some cats are allergic to people.|It's rare, but it happens.
+T|The Moon is slowly moving away from us.|About 3.8 centimetres a year. That's as fast as fingernails grow.
+T|Bananas are slightly radioactive.|It's the potassium. You'd need to eat millions at once to be in trouble.
+T|Alaska is the most northern, western and eastern state of the USA.|A few of its islands go past the line where east turns into west.
+T|A cockroach can live for days without its head.|It breathes through its sides. In the end it dies of thirst.
+T|The unicorn isn't the only odd national animal. North Korea's is a flying horse.|It's called Chollima.
+T|An ostrich's eye is bigger than its brain.|It's the biggest eye of any land animal.
+T|Hot water can sometimes freeze faster than cold.|It's called the Mpemba effect, after a schoolboy from Tanzania. Scientists still argue about it.
+T|Fingernails grow faster than toenails.|About two or three times faster.
+T|There are more public libraries than McDonald's restaurants in the USA.|About 17,000 against about 13,500.
+T|The hashtag sign has an old name: octothorpe.|People at a phone company used it in the 1960s.
+T|A single strand of spider silk is stronger than steel of the same weight.|About five times stronger.
+T|Sloths only come down to the ground to go to the toilet.|About once a week.
+T|Cashews grow on the bottom of a fruit.|It's called a cashew apple, and it hangs upside down with one nut each.
+T|Antarctica is the biggest desert in the world.|A desert's anywhere that hardly gets any rain or snow.
+T|The smell of rain has a name.|It's petrichor. It comes from soil and plant oils.
+T|A crocodile can't chew.|It swallows chunks whole, and stones in its tummy help grind them up.
+T|Some fish can climb trees.|The mangrove killifish can live in a damp log for weeks.
+T|The first oranges weren't orange.|They were green. In hot countries, plenty still are when they're ripe.
+T|A snail can have thousands of teeth.|They're tiny, and they're on its tongue.
+T|The Leaning Tower of Pisa was never straight.|It started to lean while they were still building it.
+T|Mars has the tallest volcano we know of.|Olympus Mons is about two and a half times as high as Everest.
+T|Ravens can remember a person who was mean to them.|And they tell the other ravens.
+T|A cubic inch of bone can hold more weight than concrete of the same size.|Weight for weight, bone's stronger than steel.
+T|Rubber bands last longer in the fridge.|The cold slows down whatever makes them crack.
+T|Elephants are scared of bees.|Some farmers put up fences made of beehives to keep them out.
+T|The inside of a cucumber can be much cooler than the air outside.|That's where cool as a cucumber comes from.
+T|Vatican City has its own football team.|It's made of guards, priests and museum workers.
+T|A day on Mars is only about 40 minutes longer than ours.|You'd get used to it.
+T|Penguins have a gland that lets them drink sea water.|The salt drips out of their beaks.
+T|Pluto is smaller than Russia, if you go by surface.|It's about 17.6 million square kilometres to Russia's 17.1. Very nearly the same, but Pluto just wins.
+F|The Great Wall of China is one single wall.|It's lots of walls, built over about 2,000 years.
+F|Bats can't see at all.|They all see. Some see better than you do in the dark.
+F|You swallow eight spiders a year in your sleep.|Spiders don't want to go in there. Nobody's ever found any proof.
+F|Cracking your knuckles gives you arthritis.|One doctor cracked one hand for 60 years to find out. Both hands were fine.
+F|Bulls can see the colour red better than any other.|They can't see red properly at all. It's the waving they mind.
+F|The Amazon is the longest river in Europe.|It's in South America. The Volga's the longest in Europe.
+F|An ant can't survive being dropped from a tall building.|It can. It's so light that the air holds it up.
+F|A camel's hump is full of water.|It's fat. Handy when there's no lunch about.
+F|Earth is the only planet with a moon.|Only Mercury and Venus haven't got one.
+F|Sushi means raw fish.|It's about the rice, and the vinegar in it.
+F|Fortune cookies were invented in China.|They came from Japan by way of California.
+F|French fries were invented in France, for certain.|Belgium says it was them, and they're still cross about it.
+F|A baby has no kneecaps at all.|They've got them. They're just made of soft cartilage.
+F|The Sun goes round the Earth.|It's the other way about. It took people a long time to agree.
+F|Dogs can only see in black and white.|They see blues and yellows. It's red and green they mix up.
+F|Hair and nails are made of bone.|They're keratin, the same stuff as horns and hooves.
+F|Christopher Columbus landed in New York.|He got to the Caribbean. He called at Jamaica in 1494.
+F|All birds can fly.|Not penguins, ostriches, emus, kiwis or a few dozen others.
+F|Frogs drink water with their tongues.|They soak it in through their skin.
+F|Mountains stop growing once they're made.|The Himalayas are still going up, by about a centimetre a year.
+F|A tortoise can climb out of its shell.|It's joined on. Its backbone's part of it.
+F|The equator goes through Spain.|It goes through 13 countries, and Spain's a long way north of it.
+F|The human body has four lungs.|Two. The left one's a bit smaller, to make room for your heart.
+F|The Olympic Games are held every two years, summer and winter, since ancient Greece.|The ancient ones were every four years, and there weren't any winter ones.
+F|Seahorses are a kind of tiny horse.|They're fish. The dads carry the babies.
+F|The Arctic is a continent.|It's mostly frozen sea. Antarctica's the one with land.
+F|Lemons have more sugar than strawberries.|Strawberries have about twice as much, weight for weight.
+F|Neptune is the closest planet to the Sun.|It's the furthest away. The closest is Mercury.
+F|The first aeroplane flight lasted an hour.|It was 12 seconds, in 1903.
+F|Volts are a kind of weight.|They measure electricity. I should know.
+F|Cows sleep standing up all night.|They doze standing, but they lie down to sleep properly.
+F|There are 100 centimetres in a kilometre.|That's a metre. A kilometre has 100,000.
+F|A tomato has more bones than a fish.|I just wanted to see if you'd say yes.
+F|Lightning only comes from the sky down.|Some of it goes up from tall buildings.
+F|The Mona Lisa is painted on canvas.|It's on a plank of poplar wood.
+F|Rome is older than the Great Pyramid.|The pyramid's older by about 1,800 years.
+T|Bananas grow pointing upwards.|They start down, then curl up towards the light.
+T|Honey can last for thousands of years.|Pots of it were found in old tombs.
+F|We only use ten percent of our brains.|You use all of it, even asleep.
+F|Chameleons change colour only to hide.|Mostly it's to show their mood, or to warm up.
+F|The capital of Australia is Sydney.|It's Canberra.
+F|Sound travels faster than light.|You see the lightning before you hear the thunder.
+F|Dolphins are fish.|They're mammals, and they breathe air.
+F|Napoleon was tiny.|He was about average for his time.
+F|If you touch a baby bird, its mother won't take it back.|Most birds don't mind at all.
+F|Frankenstein is the name of the monster.|It's the man who made him.
+F|Humans and dinosaurs lived at the same time.|There's a gap of about 66 million years, birds aside.
+F|A penny dropped from a skyscraper could kill you.|It falls too slowly. It would only sting.
+F|Seasons happen because we get nearer the Sun.|It's the tilt of the Earth.
+F|The Moon has no gravity.|It has about a sixth of ours.
+F|Peanuts are nuts.|They're related to peas and beans.
+F|Octopuses have ten arms.|They have eight. Squid have ten, counting the long ones.

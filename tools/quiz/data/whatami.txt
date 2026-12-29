@@ -46,3 +46,58 @@ food|A potato|I was the first vegetable grown in space.|I came from the Andes.|I
 food|Popcorn|I've been found in caves, thousands of years old.|I'm a drop of water in a hard coat.|I turn inside out.|I go to the cinema.|I go pop.|popcorn|pop corn
 food|Ackee|I came over from West Africa in the 1700s.|I'm related to the lychee.|You must wait until I open by myself.|I look like scrambled egg when I'm cooked.|I go with saltfish.|ackee
 food|An egg|The colour of my outside depends on my mum.|I'm stronger than I look, end to end.|If I float, throw me out.|I have a yolk.|A hen made me.|egg
+animal|A lion|I sleep for up to 20 hours a day.|I was on kings' flags long before anybody'd met me.|My wife does most of the hunting.|I live in a pride.|I've got a mane.|lion
+animal|A tiger|My skin's got the same pattern as my fur.|No two of us match.|I'm the biggest cat there is.|I love a swim.|I'm orange, with black stripes.|tiger
+animal|A shark|I've been around longer than trees have.|I haven't got a single bone.|I get new teeth all my life.|I can smell very faint things in the water.|People hum two notes when they see my fin.|shark
+animal|A snail|I've got thousands of teeth, all tiny.|I'm a he and a she.|I can sleep for months if it's too dry.|I leave a silver trail.|I carry my house on my back.|snail
+animal|A butterfly|I taste things with my feet.|I can't fly if I'm too cold.|I wasn't born looking like this.|I drink through a curly straw.|I used to be a caterpillar.|butterfly
+animal|A frog|I drink through my skin.|I shut my eyes to swallow.|I had a tail when I was little.|I catch flies with my tongue.|I say ribbit, in films at least.|frog
+animal|A cow|I have best friends, and I miss them.|I've got one stomach with four parts.|I chew my dinner twice.|I say moo.|I make milk.|cow
+animal|A horse|I can sleep standing up.|I can't be sick, even if I want to.|My height's measured in hands.|I wear metal shoes.|You can ride me.|horse
+animal|A cat|I can't taste sweet things.|I use my whiskers to see if I'll fit.|I was a god once, in Egypt.|I spend a lot of the day asleep.|I purr.|cat
+animal|A dog|My nose print's one of a kind, like your fingerprint.|My great-great-grandad was a wolf.|I sweat through my paws.|I'll bring it back if you throw it.|I say woof.|dog
+animal|A flamingo|I was born grey.|I eat with my head upside down.|I'm the colour I am because of my dinner.|I stand on one leg.|I'm a big pink bird.|flamingo
+animal|An owl|My eyes can't move in their sockets.|One of my ears is higher than the other, if I'm the right sort.|I can fly without a sound.|I can turn my head almost all the way round.|I say twit twoo.|owl
+animal|A hippo|My sweat's red.|I can't really swim. I walk along the bottom.|I spend all day in the river.|My name's Greek for river horse.|I'm huge, and I've got an enormous mouth.|hippo
+animal|A seahorse|I swim standing up.|I'm a very bad swimmer.|I hold on with my tail.|It's the dads who have the babies.|I'm a fish, but I look like something in a stable.|seahorse
+animal|A polar bear|My skin's black.|My fur isn't really white. It's see-through.|I can smell a seal from miles off.|I've never met a penguin.|I'm the big white one in the Arctic.|polar bear
+animal|A turtle|I can feel it if you touch my shell.|I go back to the beach where I was born.|If the sand's warm, more of my babies are girls.|I can't climb out of my shell.|I've got flippers, and a shell on my back.|turtle
+animal|A pig|I can't sweat much, so I roll in the mud.|I'm cleverer than a lot of dogs.|I've got a very good nose.|I find truffles.|I've got a curly tail.|pig
+animal|A parrot|I've got two toes at the front and two at the back.|I can live as long as a person.|I crack nuts with my beak.|Pirates like me on their shoulders.|I can copy what you say.|parrot
+animal|A snake|I haven't got eyelids.|I smell with my tongue.|I can swallow things bigger than my head.|I take my skin off when it's too tight.|I haven't got any legs.|snake
+animal|A crab|My teeth are in my stomach.|I've got ten legs.|I wave to my friends.|I walk sideways.|I've got pincers.|crab
+animal|An ant|I can lift many times my own weight.|I haven't got ears.|I leave a smelly trail for my friends.|I've got a queen.|I'm on your picnic.|ant
+animal|A whale|My heart's as heavy as a small piano, if I'm the big blue sort.|I breathe through the top of my head.|My songs can go on for hours.|I'm not a fish.|I'm the biggest animal there's ever been.|whale
+place|The Sahara|I used to be green, with lakes and hippos.|I'm about as big as China.|It does snow here, now and then.|I send my dust across the ocean.|I'm the biggest hot desert.|sahara
+place|London|I've had a Great Fire and a Great Stink.|My underground trains are the oldest in the world.|A river called the Thames goes through me.|The King's got a palace here.|I've got Big Ben.|london
+place|Rome|I was built on seven hills, they say.|People throw coins into one of my fountains.|There's another country inside me.|Gladiators fought here.|I'm the capital of Italy.|rome
+place|Brazil|I'm named after a tree.|I touch nearly every country in South America.|People speak Portuguese here.|I've won the most football World Cups.|I've got the Amazon, and a carnival.|brazil
+place|Greenland|I'm the biggest island that isn't a continent.|Hardly any roads here join two towns.|I belong with Denmark.|I'm nearly all ice.|My name makes me sound like a lawn.|greenland
+place|Hawaii|I've got a telescope on top of a mountain that starts under the sea.|I'm still growing, thanks to the lava.|My alphabet's got 13 letters.|I'm the 50th state.|I'm where surfing comes from.|hawaii
+place|Canada|I've got more lakes than anybody.|I share the longest border in the world.|My cereal boxes are in English and French.|I put syrup on things.|I've got a red leaf on my flag.|canada
+place|Mars|I've got the tallest volcano anybody knows about.|I have two little moons shaped like potatoes.|My sunsets are blue.|Only robots live here.|I'm called the red planet.|mars
+place|The North Pole|Every way you go from me is south.|There's no land under me.|I get one sunrise a year.|A submarine popped up here once.|Children post letters to somebody here in December.|north pole
+place|Kingston|I'm by one of the biggest natural harbours in the world.|I took over when an earthquake sank Port Royal.|I've got mountains behind me with coffee on them.|Bob Marley lived here.|I'm the capital of Jamaica.|kingston
+place|China|I've only got one time zone, and I'm enormous.|I invented paper, and fireworks.|I lend people my pandas.|My new year's got an animal in it.|I've got a very long wall.|china
+thing|A book|There's a very old copy of me made of clay.|I've got a spine, but no bones.|I've got a jacket, but I'm never cold.|You'll find me in a library.|You read me.|book
+thing|A key|I've got teeth, but I never bite.|There's one of me on a map, and one on a piano.|I hang about in bunches.|You've lost me, and you're late.|I open a lock.|key
+thing|A kite|I'm named after a bird.|I've been used to send messages in wars.|I dance, but I haven't got feet.|I'm on the end of a string.|I need a windy day.|kite
+thing|A balloon|The first ones were made from bits of animal.|I'm bigger at the top of a mountain.|I squeak if you rub me.|I turn up at parties.|I go bang if you stick a pin in me.|balloon
+thing|A toothbrush|Before me, people chewed twigs.|I was made with pig hair, long ago.|I've got bristles.|You're meant to use me for two minutes.|I go in your mouth, twice a day.|toothbrush
+thing|A clothes peg|I've got a spring, usually.|I'm good at holding on.|You could put me on your nose.|I hang about on a line.|I keep your washing from blowing away.|peg
+thing|A ladder|I'm very old. There's a cave painting of somebody using me to get honey.|I've got rungs.|A hole in your tights has the same name as me.|Some people won't walk under me.|You climb me.|ladder
+thing|A stamp|I started in 1840, and I was black.|People put me in albums.|I travel the world, and I stay in one corner.|I've often got a king or a queen on me.|I go on a letter.|stamp
+thing|A pair of glasses|I've got two arms and no hands.|I was invented about 700 years ago, in Italy.|I sit on your nose.|People look for me while they're wearing me.|I help you see.|glasses
+thing|A pillow|People used to make me out of stone.|I might have feathers in me.|I've got a case, but I'm not a lawyer.|People fight with me.|You put your head on me at night.|pillow
+thing|A fridge|I make a room warmer, if you leave my door open.|I hum all night.|I've got a light, and you've wondered if it goes off.|I've got pictures stuck on me.|I keep your milk cold.|fridge
+thing|A kettle|I've got a spout.|I whistle, if I'm the old sort.|I get furry inside if your water's hard.|I click when I'm done.|I boil water for the tea.|kettle
+thing|A torch|I'm on fire if I'm from the olden days.|I'm called something else in America.|You hold me under your chin to tell ghost stories.|I need batteries.|I shine a light where you point me.|torch flashlight
+food|A banana|I'm a berry. Strawberries aren't.|I'm a tiny bit radioactive.|I grow pointing up.|I've got a skin people slip on, in cartoons.|I'm yellow and bendy.|banana
+food|A carrot|I used to be purple.|I'm a root.|I won't help you see in the dark, whatever they say.|I've been a snowman's nose.|I'm orange, and rabbits get offered me.|carrot
+food|An onion|I've got layers.|I've got a smell that stays on your fingers.|I go sweet if you cook me slowly.|I'm in nearly every stew.|I make you cry.|onion
+food|Cheese|There's a hill in England where people chase me down it.|I start off as milk.|Some of me's blue on purpose.|Some of me's got holes in.|I go in a toasted sandwich.|cheese
+food|Bread|My oldest crumbs are about 14,000 years old.|I'm alive before I'm cooked, thanks to yeast.|I'm a slang word for money.|I've got a crust.|You make toast out of me.|bread
+food|A coconut|I can float across the sea and grow where I land.|I've got three little eyes.|I'm not really a nut.|I've got water inside me.|I fall off palm trees.|coconut
+food|Ice cream|Before freezers, I was made with ice and salt.|Vanilla's the one people have most.|I can give you a headache in ten seconds.|I come in a cone.|I melt down your arm.|ice cream
+food|Pizza|One sort of me's named after a queen, they say.|I'm from Naples.|People argue about pineapple because of me.|I come in a flat box.|I'm round, with cheese on top.|pizza
+food|Spaghetti|My name means little strings.|In 1957, the BBC said I grew on trees, for a joke.|I start off hard and end up wobbly.|I'm Italian.|You twirl me round a fork.|spaghetti

@@ -72,3 +72,48 @@ have a bouncy castle at home|castle|s|have a bowling alley at home|bowling|f
 have a swimming pool of jelly|custard|s|have a sandpit of popcorn|popcorn|s
 live with a goose|goose|s|live with a badger|badger|a
 race a rabbit|rabbit|w|race a tortoise|turtle|c
+have a lion for a pillow|lion|a|have a penguin for an alarm clock|penguin|s
+sleep in a tree with a sloth|sloth|a|sleep in a pond with a frog|frog|s
+ride a giraffe|giraffe|a|ride a kangaroo|kangaroo|s
+have a dog that can talk|dog|a|have a cat that can cook|cat|s
+be followed by a goose all day|goose|s|be followed by a goat all day|goat|a
+share your bath with an octopus|octopus|s|share your bed with a hedgehog|hedgehog|a
+swim like a dolphin|dolphin|c|climb like a monkey|monkey|a
+see like an owl|owl|c|hear like a bat|bat|a
+have a rhino in the garden|rhinoceros|s|have a hippo in the bath|hippopotamus|a
+have a raccoon do your shopping|raccoon|s|have an otter do your washing|otter|a
+only eat bananas|banana|s|only eat broccoli|broccoli|n
+have a nose like a carrot|carrot|s|have ears like croissants|croissant|f
+eat a spoonful of hot pepper|hot-pepper|w|eat a whole lemon|lemon|s
+have pizza for breakfast|pizza|f|have pancakes for dinner|pancakes|s
+never eat cheese again|cheese-wedge|n|never eat bread again|bread|s
+have a tap that gives you honey|honey-pot|f|have a tap that gives you popcorn|popcorn|s
+find a coconut on your head|coconut|s|find a fish in your pocket|tropical-fish|a
+have a birthday every month|birthday-cake|f|have Christmas twice a year|evergreen-tree|n
+have a door that goes anywhere|door|c|have a key that opens anything|key|w
+have a pencil that's always right|pencil|c|have a clock that can stop time|alarm-clock|w
+own a real crown|crown|f|own a real treasure map|compass|w
+look through a telescope all night|telescope|n|look through a microscope all day|microscope|c
+only write with a crayon|crayon|s|only write with a feather|feather|f
+have a mirror that tells jokes|mirror|s|have a radio that tells the future|radio|c
+clean a castle with a toothbrush|toothbrush|s|cut a field with scissors|scissors|w
+keep a volcano in your garden|volcano|w|keep a tornado in a jar|tornado|c
+have a rainbow over your house|rainbow|n|have your own star in the sky|star|f
+live inside a snow globe|snowman|s|live inside a seashell|spiral-shell|n
+own a fairground|ferris-wheel|f|own a zoo|zebra|a
+walk on the seabed|coral|w|walk on a comet|comet|c
+ski to school|sled|w|parachute to school|parachute|c
+be the best at chess|chess-pawn|c|be the best at darts|bullseye|f
+play the banjo on the Moon|banjo|s|play the piano under the sea|musical-keyboard|c
+have a slide from your window|roller-coaster|f|have a ladder to the clouds|ladder|w
+only wear pyjamas|bed|s|only wear a suit and tie|necktie|f
+wear shoes on your hands|running-shoe|s|wear gloves on your feet|gloves|a
+have a flying saucer|flying-saucer|c|have a time machine|hourglass-not-done|w
+drive a taxi in New York|taxi|w|drive a bus in London|bus|f
+be a detective|magnifying-glass-tilted-left|w|be a doctor|stethoscope|n
+have a robot teacher|laptop|c|have a dinosaur teacher|t-rex|s
+get a present you can't open|wrapped-gift|s|get a letter you can't read|envelope|n
+have a teapot that never runs out|teapot|f|have a money bag with one coin in it every day|money-bag|w
+laugh like a donkey|donkey|s|sneeze like an elephant|elephant|a
+have hair made of spaghetti|spaghetti|s|have hair made of wool|yarn|f
+sleep under the stars|crescent-moon|n|sleep on a train|locomotive|w

@@ -9,6 +9,15 @@ Steam engine by Newcomen~1712|First hot air balloon with people in~1783|First pu
 Romeo and Juliet~1590s|Gulliver's Travels~1726|Frankenstein~1818|Alice in Wonderland~1865|Peter Pan on stage~1904
 Dinosaurs appear~over 230 million years ago|T. rex turns up~about 68 million|The dinosaurs' bad day~66 million|First people like us~about 300,000|Farming begins~about 12,000
 The printing press in Europe~about 1450|Galileo points a telescope at the sky~1609|The first television pictures by Baird~1926|The first message on the internet's grandparent~1969|The World Wide Web is thought up~1989
+Stonehenge is built~about 2500 BC|The first ancient Olympics we know of~776 BC|Julius Caesar is killed~44 BC|The Battle of Hastings~1066|The Magna Carta~1215
+The bicycle with pedals~1860s|The motor car~1886|The aeroplane~1903|The jet airliner~1949|The Space Shuttle~1981
+The gramophone~1887|The cassette tape~1963|The compact disc~1982|The iPod~2001|The iPhone~2007
+Port Royal sinks~1692|The Haitian Revolution begins~1791|Slavery is ended in Jamaica~1834 to 1838|Jamaica's independence~1962|Usain Bolt's first Olympic gold~2008
+Mozart is born~1756|Queen Victoria is born~1819|Einstein is born~1879|Bob Marley is born~1945|Usain Bolt is born~1986
+Sputnik~1957|Laika goes up~November 1957|Yuri Gagarin~1961|The Moon landing~1969|Voyager 1 sets off~1977
+The Stone Age|The Bronze Age|The Iron Age|Roman Britain|The Tudors
+The telescope~1608|The steam locomotive~1804|The telephone~1876|Television~1926|The World Wide Web~1989
+Henry the Eighth is king~1509|Elizabeth the First is queen~1558|Victoria is queen~1837|Elizabeth the Second is queen~1952|Charles the Third is king~2022
 #Smallest to biggest
 An ant|A mouse|A cat|A horse|An elephant
 A flea~2 mm|A ladybird~7 mm|A hummingbird~5 to 20 cm|A goose~nearly 1 m|An ostrich~over 2 m
@@ -21,28 +30,44 @@ Barbados~430 square km|Trinidad and Tobago~5,100|Cuba~111,000|France~552,000|Bra
 A second|A minute|An hour|A day|A fortnight
 A millimetre|A centimetre|An inch~2.54 cm|A foot~30 cm|A yard~91 cm
 A duet~2|A quartet~4|A football team~11|A jury in England~12|A rugby union team~15
+Mercury|Mars|Venus|Neptune|Jupiter
+A strawberry|An orange|A melon|A big pumpkin|A hot air balloon
+Malta~316 square km|Jamaica~11,000|Ireland~70,000|Japan~378,000|Australia~7.7 million
+A village|A town|A city|A country|A continent
+A byte|A kilobyte|A megabyte|A gigabyte|A terabyte
 #Shortest to tallest
 A penguin (emperor)~1.1 m|An ostrich~2.5 m|A double-decker bus~4.4 m|A giraffe~5.5 m|A house with two floors~about 8 m
 Big Ben's tower~96 m|The Eiffel Tower~330 m|Angel Falls~979 m|Ben Nevis~1,345 m|Everest~8,849 m
 Statue of Liberty with its base~93 m|The Great Pyramid~139 m|Empire State Building~443 m to its tip|Burj Khalifa~828 m|Blue Mountain Peak~2,256 m
 Ben Nevis~1,345 m|Blue Mountain Peak, Jamaica~2,256 m|Mount Fuji~3,776 m|Mont Blanc~about 4,806 m|Kilimanjaro~5,895 m
+A daffodil|A kitchen table|A grown-up|A double-decker bus|An oak tree
+A penguin (emperor)~1.1 m|A cow~1.5 m|A camel~about 2.1 m|An elephant~over 3 m|A giraffe~5.5 m
 #Slowest to fastest
 A snail|A tortoise|A person walking|A horse galloping|A jet
 A garden snail~under 0.1 km/h|A sloth~about 0.3 km/h|A swimmer~up to 8 km/h|Usain Bolt~44 km/h|A cheetah~about 100 km/h
 A bicycle|A car on a motorway|A high-speed train~300 km/h|A jumbo jet~900 km/h|A space rocket~28,000 km/h
 Your hair growing~1 cm a month|Bamboo at its quickest~nearly 1 m a day|A tortoise|A greyhound|A diving peregrine falcon~over 300 km/h
 A breeze|A gale|A hurricane|Sound|Light
+A house mouse~13 km/h|An elephant~25 km/h|A rabbit~45 km/h|A racehorse~70 km/h|A cheetah~about 100 km/h
+A rowing boat|A bicycle race|A racing car~over 300 km/h|A jet fighter~over 2,000 km/h|The Earth going round the Sun~107,000 km/h
+Walking|Jogging|Sprinting|Riding a motorbike|Flying in a jet
 #Lightest to heaviest
 A feather|An egg~60 g|A bag of sugar~1 kg|A brick~about 3 kg|A bicycle~about 12 kg
 A mouse~20 g|A guinea pig~1 kg|A goose~4 kg|A grown-up~70 kg|A cow~700 kg
 A golf ball~46 g|A tennis ball~58 g|A cricket ball~160 g|A football~430 g|A bowling ball~up to 7 kg
 A lion~190 kg|A small car~1 tonne|An elephant~6 tonnes|A blue whale~150 tonnes|The Eiffel Tower~10,000 tonnes
 A bee~0.1 g|A paperclip~1 g|A sheet of paper~5 g|A pencil~7 g|An AA battery~23 g
+A ping-pong ball~2.7 g|A golf ball~46 g|A baseball~145 g|A basketball~620 g|A big bowling ball~7 kg
+A grape|An apple|A pineapple|A watermelon|A piano
+A gram|An ounce~28 g|A pound~454 g|A kilogram|A stone~6.35 kg
+A sparrow~30 g|A pigeon~300 g|A chicken~2.5 kg|A swan~10 kg|An ostrich~120 kg
 #Coldest to hottest
 Antarctica's coldest day~-89 °C|A home freezer~-18 °C|Ice melting~0 °C|You~37 °C|A boiling kettle~100 °C
 A fridge~4 °C|A swimming pool~28 °C|A hot bath~40 °C|Baking a cake~180 °C|Melting gold~1,064 °C
 Dry ice~-78 °C|A snowball~0 °C or just under|A nice day~22 °C|Death Valley's hottest day~about 56 °C|A pizza oven~about 450 °C
 Lead melts~327 °C|Lava~about 1,100 °C|Iron melts~1,538 °C|The outside of the Sun~5,500 °C|A bolt of lightning~about 30,000 °C
+The dark side of Mercury~-180 °C|The South Pole in winter~-60 °C|A fridge~4 °C|A tropical beach~30 °C|A sauna~80 °C
+A freezer~-18 °C|A cold bath~12 °C|You~37 °C|A cup of hot tea~60 °C|A pizza oven~over 400 °C
 #Fewest to most
 Wheels on a unicycle~1|Legs on a hen~2|Legs on a dog~4|Legs on a beetle~6|Legs on a crab~10
 Planets going round the Sun~8|Months in a year~12|Letters in the alphabet~26|Cards in a pack~52|Squares on a chessboard~64
@@ -51,18 +76,40 @@ Hearts in an octopus~3|Bones in your neck~7|Ribs in you~24|Weeks in a year~52|Bo
 Sides on a triangle~3|Sides on a stop sign~8|Hours in a day~24|Days in a leap year~366|Minutes in a day~1,440
 Players in a netball team~7|Events in a decathlon~10|Holes on a golf course~18|Miles in a marathon~26.2|Balls in a full innings of 20 overs~120
 Sides on a square~4|Stripes on the American flag~13|Dots on one die~21|Stars on the American flag~50|Degrees in a triangle~180
+Wheels on a bicycle~2|Wheels on a tricycle~3|Wheels on a car~4|Legs on a spider~8|Legs on a woodlouse~14
+Players in tennis doubles~4|Players in a netball team~7|Players in a baseball team~9|Players in a cricket team~11|Players in a rugby union team~15
+Sides on a square~4|Sides on a pentagon~5|Sides on a hexagon~6|Sides on an octagon~8|Sides on a decagon~10
+Countries in the UK~4|Parishes in Jamaica~14|States in the USA~50|Countries in Africa~54|Countries in the United Nations~193
+Seconds in a minute~60|Days in a leap year~366|Minutes in a day~1,440|Seconds in an hour~3,600|Metres in a marathon~42,195
 #Shortest to longest (how long they take)
 Boiling an egg~about 5 minutes|A football match~90 minutes|A flight across the Atlantic~about 7 hours|A flight to the Moon~3 days|Growing a baby~9 months
 A blink~a third of a second|Bolt's 100 metres~9.58 seconds|Sunlight getting here~8 minutes|An hour|The Moon going round the Earth~27 days
 A year on Mercury~88 days|A year on Venus~225 days|A year on Earth~365 days|A year on Mars~687 days|A year on Jupiter~12 years
 A mouse's life~about 2 years|A dog's life~about 12 years|A horse's life~about 27 years|A person's life~about 73 years|A Greenland shark's life~at least 270 years
+A sneeze|Boiling a kettle|A school lesson|A night's sleep|A school term
+A second|A minute|A decade|A century|A millennium
+Tadpole to frog~about 14 weeks|A human baby on the way~about 40 weeks|An elephant on the way~about 22 months|An acorn's first acorns~about 40 years|A star like the Sun~10 billion years
+A 100 metres race|A boxing round~3 minutes|A half of football~45 minutes|A marathon~over 2 hours|A Test match~up to 5 days
 #Put these in ABC order
 Barbados|Belize|Bermuda|Bolivia|Brazil
 Mango|Marmalade|Marrow|Marshmallow|Mash
 Goose|Gooseberry|Gopher|Gorilla|Gosling
+Ackee|Apple|Apricot|Aubergine|Avocado
+Panther|Parrot|Peacock|Pelican|Penguin
+Jamaica|Japan|Jordan|Kazakhstan|Kenya
+Saturday|Saturn|Sauce|Saucer|Sausage
+Knight|Knit|Knob|Knock|Knot
 #In the order they come
 Mercury|Venus|Earth|Mars|Jupiter
 Jupiter|Saturn|Uranus|Neptune|Pluto
 Egg|Caterpillar|Chrysalis|Butterfly|More eggs
 Red|Orange|Yellow|Green|Blue
 Ace|Two|Seven|Jack|King
+Monday|Tuesday|Wednesday|Thursday|Friday
+January|February|March|April|May
+August|September|October|November|December
+Seed|Shoot|Sapling|Tree|Log
+Alpha|Beta|Gamma|Delta|Epsilon
+Mercury|Venus|Earth|Jupiter|Saturn
+Spring|Summer|Autumn|Winter|Spring again
+Breakfast|Elevenses|Lunch|Tea|Bedtime

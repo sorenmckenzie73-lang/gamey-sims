@@ -83,7 +83,7 @@
  "wish-you-were-here": {
   "title": "Wish You Were Here",
   "short": "Where in the world is Volt?",
-  "tag": "Volt’s been away, and he’s sent you 80 postcards. Read what he wrote, and stick a pin in the map where he was.",
+  "tag": "Volt’s been away, and he’s sent you 140 postcards. Read what he wrote, and stick a pin in the map where he was.",
   "cat": "Quiz",
   "tags": [
    "map",
@@ -135,11 +135,11 @@
  "hurry-up": {
   "title": "Hurry Up!",
   "short": "Quick questions against a very loud clock",
-  "tag": "Ten seconds a question, then six. No talking, just the clock. Play it, or turn it into a Short.",
+  "tag": "Ten seconds a question, then six. Volt reads it, the clock runs. Play it, or turn it into a Short.",
   "cat": "Quiz",
   "tags": [
    "quiz",
-   "no talking",
+   "pictures",
    "make a video",
    "quick",
    "trivia",
@@ -154,7 +154,7 @@
   "cat": "Quiz",
   "tags": [
    "quiz",
-   "no talking",
+   "pictures",
    "make a video",
    "pictures",
    "close up",
@@ -168,7 +168,7 @@
   "cat": "Quiz",
   "tags": [
    "quiz",
-   "no talking",
+   "pictures",
    "make a video",
    "shadows",
    "pictures",
@@ -182,7 +182,7 @@
   "cat": "Quiz",
   "tags": [
    "quiz",
-   "no talking",
+   "pictures",
    "make a video",
    "spot the difference",
    "odd one out",
@@ -196,7 +196,7 @@
   "cat": "Quiz",
   "tags": [
    "quiz",
-   "no talking",
+   "pictures",
    "make a video",
    "flags",
    "countries",
@@ -210,7 +210,7 @@
   "cat": "Quiz",
   "tags": [
    "quiz",
-   "no talking",
+   "pictures",
    "make a video",
    "words",
    "pictures",
@@ -224,7 +224,7 @@
   "cat": "Quiz",
   "tags": [
    "quiz",
-   "no talking",
+   "pictures",
    "make a video",
    "memory",
    "remember",
@@ -238,7 +238,7 @@
   "cat": "Quiz",
   "tags": [
    "quiz",
-   "no talking",
+   "pictures",
    "make a video",
    "compare",
    "facts",
@@ -252,7 +252,7 @@
   "cat": "Quiz",
   "tags": [
    "quiz",
-   "no talking",
+   "pictures",
    "make a video",
    "music",
    "songs",
@@ -266,7 +266,7 @@
   "cat": "Quiz",
   "tags": [
    "quiz",
-   "no talking",
+   "pictures",
    "make a video",
    "counting",
    "numbers",
@@ -591,7 +591,7 @@
  "capital-city": {
   "title": "Capital City",
   "short": "Name the capital",
-  "tag": "148 countries. How many capitals do you know?",
+  "tag": "167 countries. How many capitals do you know?",
   "cat": "Quiz",
   "tags": [
    "quiz",

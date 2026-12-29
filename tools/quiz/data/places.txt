@@ -78,3 +78,63 @@
 3|Bethlehem|31.7|35.2|-|There was room at the inn. I'd booked.
 3|Port Royal|17.94|-76.84|jm|Half of it fell in the sea in 1692. There were a lot of pirates, and then there weren't.
 3|Vatican City|41.9|12.45|it|I've been round the whole country, and I'm still in time for lunch.
+1|Barcelona|41.39|2.17|es|There's a church here they've been building since 1882. They say it's nearly done.
+1|Toronto|43.65|-79.38|ca|We went up a tower with a glass floor. I looked at the ceiling.
+1|Bangkok|13.76|100.50|th|We had noodles from a boat. The boat had no kitchen. I've no idea how.
+1|Los Angeles|34.05|-118.24|us|Everybody here's an actor. Even the waiter. Especially the waiter.
+1|Miami|25.76|-80.19|us|It's hot, it's pink, and there's an alligator on the golf course.
+1|Lisbon|38.72|-9.14|pt|All the streets are hills, and all the hills have a yellow tram.
+1|Hong Kong|22.32|114.17|hk|The escalator goes up a whole hill. I rode it twice.
+1|Seoul|37.57|126.98|kr|Palaces, and skyscrapers, and cabbage in a jar. It's very good cabbage.
+2|Vienna|48.21|16.37|at|Mozart worked here. I had the chocolate cake he never got to try.
+2|Prague|50.09|14.42|cz|There's a clock with little men in it. They come out every hour to look at the tourists.
+2|Copenhagen|55.68|12.57|dk|The mermaid's much smaller than you'd think. Everybody says so. She knows.
+2|Stockholm|59.33|18.07|se|It's built on 14 islands. I got off at the wrong one.
+2|Oslo|59.91|10.75|no|We saw a ship the Vikings buried. It had been parked for a thousand years.
+2|Helsinki|60.17|24.94|fi|They sat me in a very hot room, then pointed at the snow.
+2|Warsaw|52.23|21.01|pl|The old town's younger than my gran. They built it again, brick by brick.
+2|Budapest|47.50|19.04|hu|It used to be two cities, Buda and Pest. The river's still in the middle.
+2|Brussels|50.85|4.35|be|There's a very small statue of a boy having a wee. People queue up to see it.
+2|Zurich|47.37|8.54|ch|The trains are on time, the lake's clean, and the sandwich cost a fortune.
+2|Milan|45.46|9.19|it|I wore my best shirt. A pigeon looked it up and down.
+2|Florence|43.77|11.26|it|We saw David. He's five metres tall, and he hasn't got any trousers.
+2|Chicago|41.88|-87.63|us|There's a giant silver bean in the park. I waved at myself.
+2|Washington|38.90|-77.04|us|I sat next to a very big stone man in a very big stone chair.
+2|Las Vegas|36.17|-115.14|us|There's a pyramid, an Eiffel Tower and no clocks. It's in a desert.
+2|New Orleans|29.95|-90.07|us|A brass band went past at breakfast. Nobody else looked up.
+2|Vancouver|49.28|-123.12|ca|You can ski and swim on the same day. I did neither, and had a biscuit.
+2|Melbourne|-37.81|144.96|au|We had four seasons before lunch. I'd only packed for one.
+2|Auckland|-36.85|174.76|nz|The city's sitting on about 50 volcanoes. They're asleep. We tiptoed.
+2|Delhi|28.61|77.21|in|I've never seen so many scooters. One had a fridge on it.
+2|Jakarta|-6.21|106.85|id|It took us two hours to cross the road, in a taxi.
+2|Manila|14.60|120.98|ph|The buses are painted like birthday cakes, and they play music.
+2|Hanoi|21.03|105.85|vn|To cross the street, you just walk, slowly, and believe.
+2|Lima|-12.05|-77.04|pe|It hardly ever rains here. My umbrella's sulking.
+2|Santiago|-33.45|-70.67|cl|You can see the Andes from the bus stop, when they feel like it.
+2|Bogota|4.71|-74.07|co|We're 2,600 metres up. I got out of breath doing my shoelaces.
+2|Caracas|10.48|-66.90|ve|The mountain's got a cable car. The cloud's got the view.
+2|Panama City|8.98|-79.52|pa|We watched a ship go upstairs. That's how the canal works.
+2|San Juan|18.47|-66.11|pr|There's an old fort, and everybody flies kites on its lawn.
+2|Santo Domingo|18.49|-69.93|do|This is the oldest street the Europeans built over here. I tripped on it.
+2|Port-au-Prince|18.54|-72.34|ht|We bought a painting bigger than our suitcase.
+2|Negril|18.27|-78.35|jm|Seven miles of beach, they say. I measured four and had a coconut.
+2|Accra|5.60|-0.19|gh|They make coffins shaped like fish and aeroplanes. I'd like the pineapple.
+2|Casablanca|33.57|-7.59|ma|It's not in black and white. That was just the film.
+2|Tunis|36.81|10.18|tn|Hannibal and his elephants set off from round here. We got the bus.
+2|Johannesburg|-26.20|28.05|za|It's here because of gold. There's no river, no sea, just gold.
+2|Dakar|14.72|-17.47|sn|We stood as far west as Africa goes. I leaned a bit further.
+3|Kampala|0.35|32.58|ug|I put one foot on each side of the equator, just down the road. They felt the same.
+3|Harare|-17.83|31.05|zw|All the trees went purple at once. It's the jacarandas.
+3|Tehran|35.69|51.39|ir|We had tea with a sugar lump held in our teeth. It's harder than it sounds.
+3|Baghdad|33.31|44.37|iq|A thousand years ago, this was the cleverest city in the world.
+3|Dhaka|23.81|90.41|bd|There are more rickshaws here than I can count. I counted for an hour.
+3|Colombo|6.93|79.86|lk|The train goes right along the beach. My feet were nearly in the sea.
+3|Perth|-31.95|115.86|au|The next big city's more than two thousand kilometres away. It's quiet.
+3|Hobart|-42.88|147.33|au|We asked about the Tasmanian devil. It bit the sandwich.
+3|Anchorage|61.22|-149.90|us|A moose was in the car park. It hadn't paid.
+3|Longyearbyen|78.22|15.65|no|You can't go out of town without somebody to look out for polar bears.
+3|Suva|-18.14|178.44|fj|Everybody says bula. It means hello, and I've said it 90 times.
+3|Riga|56.95|24.11|lv|They say the first decorated Christmas tree stood here. So does the next country along.
+3|Valletta|35.90|14.51|mt|The whole city's the colour of a biscuit. I didn't bite it.
+3|Sarajevo|43.86|18.41|ba|There's coffee in a copper pot, and hills all the way round.
+3|Tobago|11.25|-60.68|tt|We looked at fish through the floor of a boat. The fish looked at us.

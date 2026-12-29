@@ -1,6 +1,6 @@
 # python3 play.py SLUG [n]   robots play: every kind of player on every level
 import sys,json,asyncio,random,time
-sys.path.insert(0,'/tmp'); import qt; qt.SLOW=5; from qt import page; from playwright.async_api import async_playwright
+sys.path.insert(0,'/tmp/q6'); import qt; qt.SLOW=5; from qt import page; from playwright.async_api import async_playwright
 DB=open('db.json').read(); BOT=open('robot.js').read(); SIZES=[(1280,800,0),(390,844,1),(844,390,1),(768,1024,1),(360,640,1),(1920,1080,0)]
 async def lists(g):
     return await g.evaluate("()=>null")

@@ -52,3 +52,54 @@ How many degrees is the Leaning Tower of Pisa leaning?|4|1|25|degrees|It was nea
 How wide is the Moon, in kilometres?|3474|500|12000|km|About as wide as Australia. A bit less.
 How many players are on the pitch in a rugby union match?|30|10|60|players|15 on each side.
 How many weeks does a hen sit on her eggs?|3|1|12|weeks|21 days, and she's in no mood.
+How many countries are in Africa?|54|20|90|countries|More than any other continent.
+In what year did the Second World War start?|1939|1900|1960|year|September, in Europe.
+In what year did the First World War start?|1914|1880|1950|year|It was over by Christmas, they said. It wasn't.
+How many moons does Mars have?|2|0|30|moons|Phobos and Deimos. They're tiny.
+How many seconds does light from the Sun take to reach us?|499|10|1500|seconds|A bit over eight minutes.
+How many bones are in one human hand, counting the wrist?|27|5|60|bones|Both hands are over a quarter of all your bones.
+How tall is the tallest building in the world, in metres?|828|300|1500|metres|The Burj Khalifa, in Dubai.
+How many letters are in the Greek alphabet?|24|10|50|letters|Alpha to omega.
+How many letters are in the Russian alphabet?|33|15|60|letters|Two of them don't make a sound.
+In what year did the Great Fire of London happen?|1666|1500|1850|year|It started in a baker's.
+In what year did Columbus first reach the Caribbean?|1492|1300|1700|year|The people already living there had found it long before.
+How many piano keys are black?|36|10|70|keys|And 52 white ones.
+How many strings does a normal harp in an orchestra have?|47|10|100|strings|And seven pedals.
+How high is Blue Mountain Peak in Jamaica, in metres?|2256|500|5000|metres|On a clear day, you can see Cuba.
+How long is Jamaica from end to end, in kilometres?|235|50|700|kilometres|About 146 miles.
+How many parishes does Jamaica have?|14|3|40|parishes|Kingston's the smallest.
+How many days does Mercury take to go round the Sun?|88|10|400|days|The quickest year of them all.
+How many days does Mars take to go round the Sun?|687|100|1500|days|Nearly two of our years.
+How long does the International Space Station take to go round the Earth, in minutes?|93|20|400|minutes|They get about 16 sunrises a day.
+How many people have walked on the Moon?|12|1|50|people|All between 1969 and 1972.
+How many centimetres are in a foot?|30.48|10|100|cm|Give or take your own foot.
+How many legs does a lobster have, counting the claws?|10|2|30|legs|A crab has the same.
+How many teeth does a grown-up dog have?|42|10|90|teeth|Ten more than you.
+How many years did the Hundred Years' War last?|116|50|250|years|Nobody checked.
+How many squares are on a word-game board that is 15 by 15?|225|50|500|squares|15 times 15.
+How many players are on a cricket team?|11|3|30|players|The same as football.
+How many players are on a basketball court at once?|10|2|30|players|Five each side.
+How long is an Olympic swimming pool, in metres?|50|10|150|metres|And at least two metres deep.
+How many hurdles are in a 110 metres hurdles race?|10|2|30|hurdles|Hitting one's allowed. It just hurts.
+In what year did Usain Bolt run 100 metres in 9.58 seconds?|2009|1980|2020|year|In Berlin.
+How many events are in a decathlon?|10|2|30|events|Over two days.
+How many weeks is a cat pregnant for, about?|9|2|40|weeks|Sixty-odd days.
+How many months is an elephant pregnant for, about?|22|3|48|months|Longer than any other land animal.
+How heavy is a newborn elephant, in kilos?|100|10|400|kilos|About as much as a big man.
+How many hours a day does a koala sleep, about?|20|2|24|hours|Leaves don't give you much energy.
+How many times does a bee flap its wings in a second, about?|230|20|1000|flaps|That's the buzz.
+How deep is the wreck of the Titanic, in metres?|3800|200|9000|metres|It was found in 1985.
+How many panels does a classic black and white football have?|32|8|80|panels|12 black, 20 white.
+How many dots are on a full set of dominoes?|168|50|400|dots|That's a double-six set, with 28 dominoes.
+How many letters are in the word supercalifragilisticexpialidocious?|34|10|60|letters|You counted on your fingers. Everybody does.
+How many degrees are in a full circle?|360|90|1000|degrees|Blame the Babylonians, probably.
+How many millilitres are in a teaspoon?|5|1|50|ml|And 15 in a tablespoon.
+How many grams are in an ounce, about?|28|5|100|grams|It's 28.35, if you're weighing gold leaf.
+How many pounds are in a stone?|14|2|40|pounds|Only the British still use it.
+In what year did the first person go to space?|1961|1920|2000|year|Yuri Gagarin. He was up there for 108 minutes.
+In what year did the World Wide Web open to everybody?|1991|1950|2020|year|The first website was about websites.
+How many steps are in a mile, about, if you're walking?|2000|300|6000|steps|It depends on your legs.
+How fast does the Earth go round the Sun, in kilometres a second?|30|1|200|km a second|You can't feel a thing.
+How old is the Earth, in millions of years?|4540|100|10000|million years|Give or take fifty million.
+How many years ago did the dinosaurs' bad day happen, in millions?|66|5|300|million years|A rock about ten kilometres wide.
+How long is a normal goose's wingspan, in centimetres, if it's a Canada goose?|160|40|400|cm|Longer than most sofas are deep.

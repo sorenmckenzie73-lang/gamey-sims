@@ -36,3 +36,19 @@ The Entertainer|152|D5:.5 D#5:.5 E5:.5 C6:1 E5:.5 C6:1 E5:.5 C6:2.5 C6:.5 D6:.5 
 Joy to the World|126|C5:1 B4:.75 A4:.25 G4:1.5 F4:.5 E4:1 D4:1 C4:1.5 G4:.5 A4:1.5 A4:.5 B4:1.5 B4:.5 C5:2|2|The words were written in 1719.
 Daisy Bell|184|G5:3 E5:3 C5:3 G4:3 A4:1 B4:1 C5:1 A4:2 C5:1 G4:4|4|In 1961 it was the first song a computer sang.
 Scarborough Fair|126|A4:2 A4:1 E5:1 E5:1 E5:1 B4:1.5 C5:.5 B4:1 A4:3 E5:1 G5:1 A5:2 G5:1 E5:1 F#5:1 D5:1 E5:4|4|Parsley, sage, rosemary and thyme.
+The Wheels on the Bus|132|C4:1 F4:1 F4:.5 F4:.5 F4:1 A4:1 C5:1 A4:1 F4:2 G4:1 E4:1 C4:2 C5:1 A4:1 F4:2|1|The wipers go swish, and the babies go wah.
+Itsy Bitsy Spider|126|G4:.5 C5:1 C5:.5 C5:1 D5:.5 E5:1.5 E5:1 E5:.5 D5:1 C5:.5 D5:1 E5:.5 C5:1.5|1|The spider never gives up. That's the whole story.
+Three Blind Mice|132|E4:1.5 D4:1.5 C4:3 E4:1.5 D4:1.5 C4:3 G4:1.5 F4:1 F4:.5 E4:3 G4:1.5 F4:1 F4:.5 E4:3|1|A version of it was printed in 1609.
+If You're Happy and You Know It|120|C4:.75 C4:.25 F4:.75 F4:.25 F4:.75 F4:.25 F4:.75 F4:.25 E4:.75 F4:.25 G4:3 C4:.75 C4:.25 G4:.75 G4:.25 G4:.75 G4:.25 G4:.75 G4:.25 F4:.75 G4:.25 A4:2|1|Clap your hands. Go on.
+Humpty Dumpty|132|E4:1 G4:.5 F4:1 A4:.5 G4:.5 A4:.5 B4:.5 C5:1.5 E4:1 G4:.5 F4:1 A4:.5 G4:.5 E4:.5 F4:.5 D4:1.5|1|Nowhere in the rhyme does it say he's an egg.
+O Christmas Tree|100|C4:.5 F4:.75 F4:.25 F4:1.5 G4:.5 A4:.75 A4:.25 A4:1.5 A4:.5 G4:.5 A4:.5 A#4:1 E4:1 G4:1 F4:1.5|2|It's an old German song about a fir tree.
+Good King Wenceslas|132|C4:1 C4:1 C4:1 D4:1 C4:1 C4:1 G3:2 A3:1 G3:1 A3:1 B3:1 C4:2 C4:2|2|He was a real duke, in Bohemia, about 1,100 years ago.
+The First Noel|100|E4:.5 D4:.5 C4:1.5 D4:.5 E4:.5 F4:.5 G4:2 A4:.5 B4:.5 C5:1 B4:1 A4:1 G4:2|2|It probably comes from Cornwall.
+O Come, All Ye Faithful|112|G4:1 G4:2 D4:1 G4:1 A4:2 D4:2 B4:1 A4:1 B4:1 C5:1 B4:2 A4:1 G4:1|2|The first words were in Latin.
+She'll Be Coming Round the Mountain|144|G4:.5 A4:.5 C5:1 C5:1 C5:1 C5:1 A4:1 G4:1 E4:1 G4:1 C5:4|2|She'll be driving six white horses when she comes.
+Bingo|132|D4:.5 G4:.5 G4:.5 D4:.5 D4:.5 E4:.5 E4:.5 D4:1 D4:.5 G4:.5 G4:.5 A4:.5 A4:.5 B4:1 G4:1|2|It's the dog's name. Not the farmer's, probably.
+Home on the Range|120|C4:1 C4:1 F4:1 G4:1 A4:2 F4:.5 E4:.5 D4:1 A#4:1 A#4:1 A#4:2|3|It's the state song of Kansas.
+What Shall We Do with the Drunken Sailor|120|A4:.5 A4:.25 A4:.25 A4:.5 A4:.25 A4:.25 A4:.5 D4:.5 F4:.5 A4:.5 G4:.5 G4:.25 G4:.25 G4:.5 G4:.25 G4:.25 G4:.5 C4:.5 E4:.5 G4:.5|3|Sailors sang it to pull the ropes together.
+A Little Night Music|132|G4:1 r:.5 D4:.5 G4:1 r:.5 D4:.5 G4:.5 D4:.5 G4:.5 B4:.5 D5:2 C5:1 r:.5 A4:.5 C5:1 r:.5 A4:.5 C5:.5 A4:.5 F#4:.5 A4:.5 D4:2|3|Mozart wrote it in 1787.
+Spring, from The Four Seasons|108|C4:1 E4:1 E4:1 E4:1 D4:.5 C4:.5 G4:2.5 G4:.5 F4:.5 E4:1 E4:1 E4:1 D4:.5 C4:.5 G4:2.5|4|Vivaldi put birdsong in it, for violins.
+Minuet in G|126|D5:1 G4:.5 A4:.5 B4:.5 C5:.5 D5:1 G4:1 G4:1 E5:1 C5:.5 D5:.5 E5:.5 F#5:.5 G5:1 G4:1 G4:1|4|People said it was by Bach. It's by a man called Petzold.

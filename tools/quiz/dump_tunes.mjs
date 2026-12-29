@@ -1,0 +1,3 @@
+import fs from'fs';const o={};const grab=(s,k)=>{const i=s.search(new RegExp('\\b'+k+':\\{bpm'));if(i<0)return null;let j=s.indexOf('{',i),d=0,e=j;for(;;e++){if(s[e]==='{')d++;if(s[e]==='}'&&!--d)break;}return eval('('+s.slice(j,e+1)+')');};
+for(const f of fs.readdirSync('src/games').filter(f=>f.endsWith('.js'))){const s=fs.readFileSync('src/games/'+f,'utf8'),n=f.slice(0,-3);const t=grab(s,'tune'),q=grab(s,'song');o[n]=t?{...t,old:0}:{...q,old:1};}
+fs.writeFileSync('/tmp/tunes.json',JSON.stringify(o));for(const k in o)console.log(k,o[k].bpm,o[k].root,o[k].kit||'-',o[k].min?'min':o[k].maj?'maj':'',o[k].ch?.join()||'');

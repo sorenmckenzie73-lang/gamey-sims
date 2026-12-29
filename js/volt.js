@@ -28,7 +28,7 @@ function Volt({dir='snd/voice/',packdir='snd/volt/',quiet=.25,show='board',words
   let T=SHOWS[show]||SHOWS.board, run=0, now=null, off=false, streak=0, miss=0, bags={}, tail=Promise.resolve(), cur=null, pend=0, last={};
   const at=(k,s=0)=>{const[a,b]=T[k];s=Math.max(0,Math.min(1,s));return a+(b-a)*s*s}, go=async(n,s)=>{await sleep(s);return n===run};
   const speak=(t,n,file)=>cur=new Promise(done=>{ if(n!==run)return done(); words(shown(t)); const rest=()=>sleep(Math.max(.8,shown(t).split(' ').length*.34)).then(done);      // no sound? the words stay up long enough to read
-    if(off)return rest(); let over=false; const end=()=>{if(!over){over=true;clearTimeout(cap);now=null;music(1);done()}}, cap=setTimeout(end,3e4);
+    if(off)return rest(); let over=false; const end=()=>{if(!over){over=true;clearTimeout(cap);now=null;music(1);done()}}, cap=setTimeout(end,6e5);
     now=make(file||dir+id(t)+'.mp3'); now.stop=()=>{now?.pause?.();end()}; music(low); now.onended=end; now.onerror=()=>{if(!over){over=true;clearTimeout(cap);now=null;music(1);rest()}}; Promise.resolve(now.play()).catch(()=>now?.onerror?.()) });
   const queue=f=>{const n=run;pend++;return tail=tail.then(()=>n===run?f(n):0).catch(()=>{}).then(x=>{if(n===run)pend=Math.max(0,pend-1);return x})};      // two lines never overlap
   const pick=L=>{L=[].concat(L);const k=L.join('|');let i;do i=Math.random()*L.length|0;while(L.length>1&&i===last[k]);last[k]=i;return L[i]};

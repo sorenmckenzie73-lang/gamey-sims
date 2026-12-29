@@ -102,13 +102,13 @@ Every game page gets a Record button from `js/pass.js` (source in the shared pas
 
 ## The quiz games (tools/quiz)
 
-Ten talking games on one engine: top-floor, six-down, goose-on-the-loose, pull-the-other-one, on-the-line, near-enough, wish-you-were-here, name-the-lot, odd-socks, what-am-i. Volt hosts them all.
+**Volt reads in every quiz.** Ten games came first: top-floor, six-down, goose-on-the-loose, pull-the-other-one, on-the-line, near-enough, wish-you-were-here, name-the-lot, odd-socks, what-am-i. Volt hosts them all.
 
-Ten more have **no talking**: hurry-up, zoomed-in, whose-shadow, odd-duck, flag-day, put-it-together, gone-missing, this-or-that, name-that-tune, how-many. They run on `src/show.js` on top of core.js:
+Ten more are pictures and music: hurry-up, zoomed-in, whose-shadow, odd-duck, flag-day, put-it-together, gone-missing, this-or-that, name-that-tune, how-many. They run on `src/show.js` on top of core.js:
 
 - `paint()` draws the whole round on one canvas (question, clock, picture, answers) for any shape of screen, with real see-through buttons on top. The same drawing makes the videos, so what you see is what you film.
-- `src/film.js` is the **Make a video** button: tall 1080x1920 or wide 1920x1080. Words keep clear of the parts YouTube Shorts and TikTok cover. `src/band.js` is the music and noises. Volt never speaks in these.
-- `src/crew.js` has the twenty characters (`K.crew('chip',x,z,size,turn,y)`, then `K.act(g,t,m,i)` each frame: they jump when you're right and droop when you're wrong). They never talk. Portraits: `gen_crew.py` to `img/crew`. Who they are is on the Characters page.
+- `src/film.js` is the **Make a video** button: tall 1080x1920 or wide 1920x1080. Words keep clear of the parts YouTube Shorts and TikTok cover. `src/band.js` is the music and noises. Volt reads these too, through `src/voice.js`.
+- `src/crew.js` has the twenty characters (`K.crew('chip',x,z,size,turn,y)`, then `K.act(g,t,m,i)` each frame: they jump when you're right and droop when you're wrong). The crew never talk. Portraits: `gen_crew.py` to `img/crew`. Who they are is on the Characters page.
 - Words may never be small, faint or cut off. `python3 test/film_check.py` measures every word in every video; `test/play.py` measures them in play on six screens.
 - `python3 film.py SLUG tall|wide N OUT.mp4` makes a finished video on a machine with no screen.
 - Pictures: `gen_pics.py` (Fluent emoji, MIT) to `img/big` and `img/svg`. Flags: flag-icons (MIT) in `img/flags`. Tunes in `data/tunes.txt` are all old enough to be free.
@@ -120,7 +120,13 @@ Ten more have **no talking**: hurry-up, zoomed-in, whose-shadow, odd-duck, flag-
 - `cd tools/quiz && npm i && node build.mjs` writes `engine/quiz-*.js`, the ten pages, `css/quiz.css` and the voices, then runs `tools/build.mjs`. Never edit those by hand.
 - `src/core.js`: clock, saves, sound, Volt, controls, menus. `src/games/*.js`: the rules. `src/places/*.js`: the 3D place for each game. `src/toy.js`: the toy box (houses, trees, badger, hen, goose, camera). `src/three/`: the lit look, with a fallback for machines with no graphics chip. `src/gloss.css`: moulded buttons and boards.
 - The look the owner asked for is lacquered 3D toys, soft shadows, thick coloured edges. No flat drawings.
-- `data/`: the questions. Change the words of a voiced line and `python3 voice.py` has to record it again (it needs the voice setup in tools/hosts). A line with no recording shows as text.
+- **Sound, the rules** (`src/voice.js`, `src/band.js`): a line Volt has started is never cut off, not by an answer, not by a pause (the whole sound system sleeps and carries on mid-word). Lines never overlap. The clock waits while he's talking. A file that fails to load is asked for six times. Everything plays through one sound system with one limiter, so phones unlock it with one tap. Never use `new Audio()` in a quiz.
+- His lines are `snd/say/ID.mp3`, one voice for all of them. `python3 collect.py` deals thousands of rounds and writes down everything he can say, `python3 rec.py 0` records what's missing and listens back to it. Every recording needs a soft start and at least a quarter of a second of quiet at the end.
+- `python3 test/audio.py all 40` listens to every game and fails if a line's cut, short or missing. Also `net` (bad connection), `pause`, `slow`.
+- Music: `compose.py` writes each game's tune and plays it on real recorded instruments (FluidR3 GM, MIT), a calm layer and a lively one, to `snd/music`. `fx.py` does the noises, to `snd/fx`. If they can't load, the ones made by code play instead.
+- Levels: `src/chapters.js` turns 20 rounds into about 100: Against the Clock, Three Lives, Beat Volt, The Long Haul. The ten first games bring their own chapters in `more`.
+- Nothing's asked twice until everything's been asked: `lately`, `asked` in core.js, `m.late` and `pickBy`. It remembers across games.
+- `data/`: the questions. Change the words of a voiced line and it has to be recorded again (it needs the voice setup in tools/hosts). A line with no recording shows as text.
 - `test/play.py SLUG 6` has robots play it on six screens, with six amounts of brain. `node test/db.mjs` first if the questions changed.
 - `gen_socks.py` makes the sock puzzles and proves each has one answer.
 

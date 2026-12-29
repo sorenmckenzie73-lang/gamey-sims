@@ -178,3 +178,135 @@
 3|It'd take her prince a ladder, or her hair.|Rapunzel|The Little Mermaid|Goldilocks
 4|He spun straw into gold, and hated anybody knowing his name.|Rumpelstiltskin|The Pied Piper|Bluebeard
 5|He wrote The Ugly Duckling and The Snow Queen.|Hans Christian Andersen|Jacob Grimm|Charles Perrault
+#Pirates
+1|It flew from the mast, with a skull on it.|The Jolly Roger|The Union Jack|The spinnaker
+2|This real pirate put lit fuses under his hat to look scary.|Blackbeard|Captain Kidd|Henry Morgan
+3|This town in Jamaica was called the wickedest on earth, until most of it sank in 1692.|Port Royal|Spanish Town|Falmouth
+4|She sailed with Calico Jack and fought better than he did. Mary Read was with her.|Anne Bonny|Grace O'Malley|Lady Hamilton
+5|It's a disease sailors got from not eating fresh fruit.|Scurvy|Rickets|Malaria
+#Space travel
+1|They were the first two people to walk on the Moon. Name the first one down the ladder.|Neil Armstrong|Buzz Aldrin|Yuri Gagarin
+2|This was the first dog to go round the Earth.|Laika|Belka|Rex
+3|She was the first woman in space, in 1963.|Valentina Tereshkova|Sally Ride|Mae Jemison
+4|It's the space telescope launched in 1990, and its mirror needed glasses.|Hubble|Kepler|Galileo
+5|This little machine left in 1977, and it's the furthest thing people have ever sent.|Voyager 1|Pioneer 10|Cassini
+#Cats
+1|It's what a cat does with its whole throat when you scratch its chin.|Purr|Howl|Gobble
+2|It's a group of lions.|A pride|A pack|A herd
+3|This cat hasn't got a tail, and it comes from an island in the Irish Sea.|A Manx|A Persian|A Siamese
+4|It's the only big cat that lives in groups.|The lion|The tiger|The leopard
+5|It's the spotted cat that lives high in the mountains of Asia.|The snow leopard|The ocelot|The serval
+#Jamaica
+1|It's the national dish, with saltfish.|Ackee|Callaloo|Breadfruit
+2|It's the national bird, and people call it the doctor bird.|A hummingbird|A parrot|A pelican
+3|These three colours are on the flag.|Black, green and gold|Red, green and gold|Black, red and gold
+4|She led the Maroons in the mountains, and she's on the 500 dollar note.|Nanny|Mary Seacole|Louise Bennett
+5|It's the national motto: Out of many…|One people|One island|One love
+#Under the ground
+1|It digs, it's nearly blind, and it ruins the lawn.|A mole|A badger|A rabbit
+2|They hang down from the roof of a cave.|Stalactites|Stalagmites|Icicles
+3|It's a black rock that burns, made from old forests.|Coal|Slate|Obsidian
+4|It's what scientists call the study of caves, or a hobby with a helmet.|Speleology|Geology|Mycology
+5|These bones of Paris, about six million people's, are kept down here.|The Catacombs|The Metro|The Louvre
+#Numbers in films and books
+1|It's how many little pigs there were.|Three|Two|Seven
+2|It's how many thieves Ali Baba met.|Forty|Twelve|A hundred and one
+3|It's how many days Phileas Fogg had to go round the world.|Eighty|Ninety|A hundred
+4|It's how many leagues under the sea Captain Nemo went.|Twenty thousand|Ten thousand|A million
+5|It's how many nights Scheherazade told stories for.|A thousand and one|A hundred and one|Three hundred and sixty-five
+#Bread
+1|It's flat, it's round, and it goes with a curry.|Naan|Baguette|Brioche
+2|It's boiled before it's baked, and it's got a hole.|A bagel|A bun|A crumpet
+3|It's the long French one that sticks out of the bag.|A baguette|A croissant|A focaccia
+4|It's bread made with a starter that's alive, and a bit sour.|Sourdough|Soda bread|Pitta
+5|It's the flat bread Mexicans make tacos with.|A tortilla|An injera|A blini
+#Horses
+1|It's a baby horse.|A foal|A calf|A kid
+2|It's horse riding with small jumps and no jumping about. The horse dances, more or less.|Dressage|Rodeo|Polo
+3|It's what a horse's height is measured in.|Hands|Feet|Hooves
+4|It's a horse with wings, in the Greek stories.|Pegasus|Bucephalus|Chiron
+5|This wooden horse was a present. It was full of soldiers.|The Trojan Horse|The Spartan Horse|The Roman Horse
+#Islands
+1|It's the biggest island in the Caribbean.|Cuba|Jamaica|Hispaniola
+2|This island has giant stone heads all over it.|Easter Island|Tahiti|Fiji
+3|Lemurs live wild on this island, and nowhere else.|Madagascar|Borneo|Sri Lanka
+4|Darwin looked at the finches here.|The Galapagos|The Canaries|The Azores
+5|Napoleon was sent to this island, a long way from anywhere, and he died there.|Saint Helena|Elba|Corsica
+#Bridges
+1|It's the red one in San Francisco, and it's called golden.|The Golden Gate|Brooklyn Bridge|Sydney Harbour Bridge
+2|This London bridge opens up in the middle.|Tower Bridge|London Bridge|Westminster Bridge
+3|It's the bridge in Venice with a sad name.|The Bridge of Sighs|The Bridge of Tears|The Rialto
+4|The nursery rhyme says it's falling down.|London Bridge|Tower Bridge|Forth Bridge
+5|It's a bridge that carries water.|An aqueduct|A viaduct|A causeway
+#Money
+1|It's the money in the United States.|The dollar|The pound|The euro
+2|It's the money in Japan.|The yen|The yuan|The won
+3|It's the money in India.|The rupee|The baht|The rand
+4|It's the money in South Africa.|The rand|The naira|The shilling
+5|This country's money was the drachma, before the euro.|Greece|Italy|Portugal
+#Eggs
+1|It's the yellow bit.|The yolk|The white|The shell
+2|It's the biggest egg any bird lays now.|An ostrich egg|A swan egg|An emu egg
+3|It's eggs, cooked slowly in water with no shell on.|Poached|Boiled|Scrambled
+4|This jeweller made golden eggs for the Russian royal family.|Faberge|Cartier|Tiffany
+5|It's one of only two sorts of mammals that lay eggs. It's the spiky one.|An echidna|A hedgehog|A porcupine
+#Light and colour
+1|It's what light goes through to make a rainbow on the wall.|A prism|A mirror|A sponge
+2|It's what you get if you mix red and white paint.|Pink|Orange|Purple
+3|It's the light you can't see that gives you sunburn.|Ultraviolet|Infrared|Microwave
+4|He split sunlight with a piece of glass, and an apple's in the other story.|Isaac Newton|Galileo|Albert Einstein
+5|It's why the sky's blue: the air does this to blue light more than red.|It scatters it|It soaks it up|It bends it
+#Farms of long ago
+1|He frightens the crows, and he's full of straw.|A scarecrow|A shepherd|A miller
+2|He looks after sheep.|A shepherd|A cooper|A smith
+3|It turned the wind into flour.|A windmill|A water wheel|A bellows
+4|He made barrels.|A cooper|A fletcher|A tanner
+5|He made arrows.|A fletcher|A cooper|A chandler
+#The Olympics
+1|It's how many rings there are.|Five|Four|Six
+2|They're held once every how many years, in summer?|Four|Two|Five
+3|It's what the winner gets.|A gold medal|A cup|A crown
+4|This Jamaican won the 100 metres three times in a row.|Usain Bolt|Asafa Powell|Yohan Blake
+5|It's the ancient Greek town the Games started in.|Olympia|Athens|Sparta
+#Birds
+1|This one says ta-dah with its tail, and it's full of eyes.|A peacock|A turkey|A pheasant
+2|It lays its eggs in other birds' nests.|A cuckoo|A robin|A wren
+3|This bird flies from the Arctic to the Antarctic and back, every year.|The Arctic tern|The albatross|The swallow
+4|It's the only bird that can fly backwards.|A hummingbird|A kingfisher|A swift
+5|It lived on Mauritius, and it's extinct.|The dodo|The great auk|The moa
+#Inside a book
+1|It's the page at the front that tells you where things are.|The contents|The index|The cover
+2|It's the bit at the back, in ABC order.|The index|The preface|The blurb
+3|It's a book that tells you what words mean.|A dictionary|An atlas|A diary
+4|It's a book of maps.|An atlas|An almanac|A thesaurus
+5|It's a book full of words that mean the same as other words.|A thesaurus|A glossary|An encyclopedia
+#Brrr!
+1|It's a house made of snow.|An igloo|A tepee|A yurt
+2|It's a river of ice that moves very slowly.|A glacier|An iceberg|A floe
+3|About this much of an iceberg's under the water.|Nine tenths|Half|A quarter
+4|This captain's ship, Endurance, got stuck in the ice.|Ernest Shackleton|Robert Scott|Roald Amundsen
+5|He got to the South Pole first, in 1911.|Roald Amundsen|Robert Scott|Ernest Shackleton
+#Greek gods and heroes
+1|He threw thunderbolts, and he was in charge.|Zeus|Apollo|Hermes
+2|He ruled the sea, with a big fork.|Poseidon|Hades|Ares
+3|He had one weak spot, on his heel.|Achilles|Hercules|Jason
+4|She opened a box, or a jar, and out came all the trouble.|Pandora|Helen|Persephone
+5|He flew too near the Sun, and his wings melted.|Icarus|Daedalus|Perseus
+#What's it called?
+1|It's the little hill a mole makes.|A molehill|A mound|A warren
+2|It's a word that sounds like the noise it makes, like buzz.|Onomatopoeia|Alliteration|A pun
+3|It's a word that reads the same backwards, like level.|A palindrome|An anagram|A rhyme
+4|It's the plastic bit on the end of a shoelace.|An aglet|A ferrule|A grommet
+5|It's the day before yesterday, in one old word.|Ereyesterday|Overmorrow|Fortnight
+#Rocks and stones
+1|It's a rock so full of holes that it floats.|Pumice|Marble|Granite
+2|Pencils have this in them, not lead.|Graphite|Chalk|Slate
+3|Michelangelo made his David out of this.|Marble|Granite|Sandstone
+4|It's black glass that comes out of a volcano.|Obsidian|Onyx|Coal
+5|It's old tree sap that's turned hard, sometimes with a fly in it.|Amber|Jet|Topaz
+#Teeth
+1|She leaves you a coin.|The tooth fairy|The dentist|Mother Goose
+2|These teeth come last, and some people never get them.|Wisdom teeth|Milk teeth|Canines
+3|It's the hardest stuff in your body, on the outside of a tooth.|Enamel|Dentine|Plaque
+4|An elephant's are really very long teeth.|Tusks|Horns|Antlers
+5|This whale's tusk made people believe in unicorns.|The narwhal|The beluga|The orca

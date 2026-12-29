@@ -34,3 +34,5 @@ details{margin:0 0 14px}summary{font-weight:700;cursor:pointer;min-height:34px}d
 .q-q{overflow-wrap:anywhere;min-width:0;max-width:100%}.q-stage>*{min-width:0}
 
 .q-days{grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:9px}.q-days .q-cell{justify-items:center;padding:8px 4px}
+
+.q-chh{grid-column:1/-1;margin:14px 0 2px;font:var(--disp-w,700) 22px/1.15 var(--disp),Rubik,sans-serif;text-align:left}.q-chh:first-child{margin-top:0}.q-chh small{display:block;font:500 15px/1.3 Rubik,sans-serif;opacity:.8}

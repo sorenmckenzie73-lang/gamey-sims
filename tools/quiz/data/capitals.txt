@@ -13,6 +13,11 @@ Australia|Canberra
 Brazil|Brasília
 Ireland|Dublin
 Portugal|Lisbon
+United States|Washington DC
+Netherlands|Amsterdam
+Switzerland|Bern
+United Arab Emirates|Abu Dhabi
+North Korea|Pyongyang
 Austria|Vienna
 Kenya|Nairobi
 Cuba|Havana
@@ -146,3 +151,17 @@ Vanuatu|Port Vila
 Venezuela|Caracas
 Zambia|Lusaka
 Zimbabwe|Harare
+Central African Republic|Bangui
+Comoros|Moroni
+Republic of the Congo|Brazzaville
+Democratic Republic of the Congo|Kinshasa
+Guinea-Bissau|Bissau
+Togo|Lomé
+Moldova|Chisinau
+East Timor|Dili
+Saint Kitts and Nevis|Basseterre
+Saint Vincent and the Grenadines|Kingstown
+Tonga|Nuku'alofa
+Palau|Ngerulmud
+Myanmar|Naypyidaw
+Andorra|Andorra la Vella

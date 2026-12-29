@@ -30,3 +30,8 @@ Straight into play with no title page the first time. Only what's near you is do
 
 ## Glitches
 `python3 face.py web/w/cars sheet.png` then look: every front at the bottom. `python3 glitch.py URL 100` watches everything that moves. `bash gl.sh 100` does it quiet, in the way, driven wildly, and in the castle (serve the city on 8162 and the castle on 8163). `phys.js` is real physics for piles and ropes. Pages need `window.probe()` and `window.solidAt()`.
+
+## The kit (`kit/`)
+`feel.js` controls, camera, shake. `fx.js` effects. `jolt.src.js` 3D physics. `nav.src.js` finding the way. `rpg.js` levels, gear, quests, fights, guilds. `turns.js` turn-based battles with a computer player. `sim.js` a town of people, a shop, a league. `remix.js` sliders and a share link. `node kit/test.mjs` plays the rules thousands of times. `bash kit/build.sh` makes the big ones.
+`examples/no-refunds` uses nearly all of it. It needs `w/cars`, `w/people`, `f`, `m` and `fx` next to it, as the town does. `nrbot.py` plays all its levels.
+`fx/effects.py OUT` paints the effects. For Effekseer files, put `effekseer.min.js`, `effekseer.wasm` and `res/` from the EffekseerForWebGL release beside it. Without them it still paints ours.

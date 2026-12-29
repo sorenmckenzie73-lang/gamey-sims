@@ -12,7 +12,11 @@ Pick the smallest thing that works:
 | Cars from above, people, doors | The rules already in `town.js` | almost nothing |
 | Up to about 100 falling or jointed things | planck 1.4 (MIT) | 0.02 ms a step |
 | Hundreds, or anything important | Rapier 2D through `engine/phys.js` (Apache-2.0) | 600 things 1.5 ms, 1,500 things 4 ms |
+| Real 3D: stacks, crashes, blasts | Jolt through `engine/kit/jolt.js` (MIT) | 100 things under 0.1 ms, 600 things 8 ms, 1,500 things 25 ms. Keep it under about 400 |
+| Finding the way round things | Recast through `engine/kit/nav.js` (MIT) | a crowd of 150 in 0.5 ms, 300 in 1.2 ms |
 | Not for piles | planck past 600 (6 ms, 63 ms at 1,500), matter-js (20 ms at 1,500) | |
+
+Jolt, Recast and the extras: `bash engine/kit/build.sh`. Call `end()` when a level is over.
 
 Get Rapier: `npm i @dimforge/rapier2d-compat`, then `npx esbuild node_modules/@dimforge/rapier2d-compat/dist/rapier.mjs --bundle --minify --format=esm --outfile=rapier.js`. It's about 3.4 MB, so load it only in games that need it, after the first screen shows.
 

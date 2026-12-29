@@ -57,9 +57,9 @@ for y in range(N):
         elif c=='#':
             n,e,s,w=road(x,y-1),road(x+1,y),road(x,y+1),road(x-1,y);k=n+e+s+w
             if k==4:put('asfalto_cruzamento',X,Y)
-            elif k==3:put('asfalto_t',X,Y,math.pi/2*[not w,not s,not e,not n].index(True) )
+            elif k==3:put('asfalto_t',X,Y,math.pi/2*[not e,not n,not w,not s].index(True) )
             elif k==2 and n==s:put('asfalto_faixa_pedestre' if (x*7+y*3)%9==4 else 'asfalto_reta',X,Y,0 if n else math.pi/2)
-            elif k==2:put('asfalto_curva',X,Y,math.pi/2*[ (s and w),(s and e),(n and e),(n and w)].index(True))
+            elif k==2:put('asfalto_curva',X,Y,math.pi/2*[(n and w),(s and w),(s and e),(n and e)].index(True))
         else:put('calcada' ,X,Y)
 def face(x,y,k):
     for i in range(k):

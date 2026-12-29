@@ -5,6 +5,24 @@
 "pass_url": "https://sorenmckenzie3.gumroad.com/l/arcade-pass",
 "games": [
 {
+"slug": "sunny-side",
+"title": "Sunny Side",
+"line": "An island town. Drive anything",
+"about": "One small island, and you can drive anything on it. Taxi jobs, pizza, buses, fire engines, races, and 30 hidden stars.",
+"cat": "Driving",
+"on": "mysteries action",
+"date": "2026-12-29"
+},
+{
+"slug": "bone-idle",
+"title": "Bone Idle",
+"line": "A pillow fight with skeletons. 40 floors",
+"about": "The skeletons won’t go to bed. Knock them out with pillows, find the keys, and get to your own bed. 40 floors.",
+"cat": "Adventure",
+"on": "mysteries action",
+"date": "2026-12-29"
+},
+{
 "slug": "top-floor",
 "title": "Top Floor",
 "line": "15 questions up the side of a building",

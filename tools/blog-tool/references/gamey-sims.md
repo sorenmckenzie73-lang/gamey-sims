@@ -5,7 +5,7 @@ Site: https://sorenmckenzie73-lang.github.io/gamey-sims/ . Code (public): https:
 
 ## The offer
 - Runs in the browser on phones, tablets and computers. The first minute of each game is free. Then Game Pass: $15.99 a month, cancel anytime, on Gumroad, where it is listed as Physics Arcade Pass.
-- 45 quiz and word games, hosted by Volt. No game is sold singly. Labs (physics simulators for lessons) are separate downloads.
+- Mostly quiz and word games, hosted by Volt, with other kinds arriving (Sunny Side and Bone Idle came on 29 December 2026). `catalog.json` has the count. No game on the site is sold singly. Labs (physics simulators for lessons) are separate downloads.
 - No ads and no tracking cookies. Under 13: ask a parent before signing in or buying.
 - Players may film the games and keep what they earn.
 - Made with help from AI tools. The About page says so.

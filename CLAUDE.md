@@ -138,7 +138,7 @@ Ten more are pictures and music: hurry-up, zoomed-in, whose-shadow, odd-duck, fl
 - The vote: change `VOTE` in `server/worker.js` (a new round name and the choices), then deploy.
 - Tests: `server/tests/board.mjs` (rules), `board_srv.mjs` with `board_ui.py` (the pages). Paths at the top of each need setting for your machine.
 
-- **It's switched off until the server is deployed.** `site.board` in `catalog.json` is `false`, which leaves out the page, the links and `js/board.js`. Paste `server/worker.js` into the Cloudflare worker, press Deploy, check it with `server/tests`, then take that line out and build.
+- It's on: the server was deployed on 29 December 2026. To hide it again, set `site.board` in `catalog.json` to `false` and build.
 
 ## Volt Voice (voice/)
 Our own voice-over generator, running in the browser: `voice/index.html`, engine `volt-voice.js`, voices in `voices.bin`, model in `voice/model/` (Kokoro-82M, Apache-2.0, our 8-bit copy with full sums; the usual 8-bit copy goes silent on about a third of lines, so don't swap it in). The Volt Voice skill downloads the model from here, so don't move or rename those files.

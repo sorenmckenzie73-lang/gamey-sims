@@ -29,7 +29,7 @@ function roch(){if(!$('#roch'))return;try{const d=JSON.parse(store.get('gs-ringo
 roch();
 // --- a browser with 3D switched off: say so before anybody plays or pays, and put the games that work first ---
 (async()=>{let ok=true;try{const c=document.createElement('canvas'),g=c.getContext('webgl2');ok=!!g;g?.getExtension('WEBGL_lose_context')?.loseContext();}catch{ok=false;}if(ok||CFG.quiet||!['index','games','game-pass'].includes(page))return;
- if(!window.GS3D)await new Promise(r=>{const e=document.createElement('script');e.src='js/pass.js?v=13907023';e.onload=e.onerror=r;document.head.append(e);});if(!window.GS3D)return;
+ if(!window.GS3D)await new Promise(r=>{const e=document.createElement('script');e.src='js/pass.js?v=e83db036';e.onload=e.onerror=r;document.head.append(e);});if(!window.GS3D)return;
  const F=(CFG.flat||[]),n=F.length+1,d=document.createElement('section');d.className='sec no3';d.innerHTML='<div class="in"></div>';d.firstChild.innerHTML=GS3D.html(page==='game-pass'?{title:'Before you pay: 3D is switched off in this browser',text:`${n} of the games will play here, and they’ll look a bit softer. The rest need it on, so turn it on and try one first.`}:{text:`${n} of the games will play here anyway. They’ll look sharper, and you’ll get the rest, once it’s on.`,all:page==='games'});GS3D.wire(d);
  $('#main').prepend(d);document.documentElement.classList.add('flat');
  const mark=()=>$$('.card').forEach(e=>{if(!e.dataset.f3){e.dataset.f3=1;const f=e.getAttribute('href');if(f!=='./#play'&&!F.some(g=>g[0]===f)){e.querySelector('i')?.remove();e.insertAdjacentHTML('beforeend','<i>Needs 3D</i>');}}});mark();if(cards)new MutationObserver(mark).observe(cards,{childList:true});
@@ -52,3 +52,4 @@ const labs={
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches,live=new Set();
 $$('canvas[data-sim]').forEach(cv=>{const k=Math.min(2,devicePixelRatio||1);cv.width=320*k;cv.height=200*k;const c=cv.getContext('2d');c.lineCap=c.lineJoin='round';const f=labs[cv.dataset.sim](),o={t:1.3,draw(d){this.t+=d;c.setTransform(k,0,0,k,0,0);c.clearRect(0,0,320,200);f(c,this.t,d);}};for(let i=0;i<30;i++)o.draw(1/60);if(!still)new IntersectionObserver(([e])=>{e.isIntersecting?live.add(o):live.delete(o);if(live.size&&!run)go();}).observe(cv);});
 let run=0,prev=0;function go(){run=1;prev=performance.now();requestAnimationFrame(tick);}function tick(n){const d=Math.min(.04,(n-prev)/1000);prev=n;if(!live.size){run=0;return;}if(!document.body.classList.contains('playing'))live.forEach(o=>o.draw(d));requestAnimationFrame(tick);}
+;(()=>{if(!document.querySelector('script[src*="js/buy.js?v=049e785e"]')){const s=document.createElement('script');s.src='js/buy.js?v=049e785e';document.head.append(s);}})();

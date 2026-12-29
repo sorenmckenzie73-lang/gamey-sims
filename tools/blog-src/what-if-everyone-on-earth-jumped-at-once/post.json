@@ -1,0 +1,58 @@
+{
+ "slug": "what-if-everyone-on-earth-jumped-at-once",
+ "title": "What if everyone on Earth jumped at once?",
+ "desc": "The Earth would move, by about one three-thousandth of an atom's width. Here's the sum, and why getting home afterwards is the real disaster.",
+ "date": "2026-12-30",
+ "kind": "What would really happen",
+ "reader": "Curious minds",
+ "question": "what would happen if everyone jumped at the same time",
+ "answer": "The Earth moves far less than an atom's width and comes back; the crowd is the problem.",
+ "games": [
+  "top-floor"
+ ],
+ "opens": "the answer, straight away",
+ "ends": "a joke about the subject",
+ "cover": "cover.png",
+ "alt": "A crowd of tiny coloured people in mid-jump on top of the Earth, under the words Three, two, one.",
+ "sources": [
+  {
+   "title": "Everybody Jump, xkcd What If",
+   "url": "https://what-if.xkcd.com/8/"
+  },
+  {
+   "title": "What would happen if everyone jumped at once? The Week",
+   "url": "https://theweek.com/articles/443739/what-happen-everyone-jumped-once"
+  },
+  {
+   "title": "What if everyone on Earth jumped at the same time? Science ABC",
+   "url": "https://www.scienceabc.com/pure-sciences/what-if-everyone-on-earth-jumped-at-the-same-time.html"
+  }
+ ],
+ "medium": {
+  "title": "What if everyone on Earth jumped at once?",
+  "subtitle": "The Earth would move. You'd need better than a microscope to see it",
+  "topics": [
+   "Science",
+   "Physics",
+   "Space",
+   "Education"
+  ]
+ },
+ "pins": [
+  {
+   "image": "pin-1.png",
+   "title": "What if everyone on Earth jumped at once?",
+   "desc": "8.3 billion people, one jump. The Earth really would move, though not by much, and the trouble starts when everybody wants to go home. The whole sum, in plain words.",
+   "alt": "A crowd in mid-jump on top of the Earth, under the words What if everyone on Earth jumped at once?",
+   "board": "What if"
+  },
+  {
+   "image": "pin-2.png",
+   "title": "How far all of us could push the Earth",
+   "desc": "If all of us jumped 42 centimetres at the same moment, how far would the planet go the other way? A one-line sum you can do with a class.",
+   "alt": "A chart: each of us goes up 42 centimetres, the Earth moves about one three-thousandth of an atom's width.",
+   "board": "What if"
+  }
+ ],
+ "score": null
+}

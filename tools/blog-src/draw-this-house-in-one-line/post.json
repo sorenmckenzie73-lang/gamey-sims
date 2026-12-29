@@ -1,0 +1,64 @@
+{
+ "slug": "draw-this-house-in-one-line",
+ "title": "Draw this house in one line: it's all in where you start",
+ "desc": "Try to draw a house without lifting your pen. It only works from two of the five corners, and counting lines tells you which.",
+ "date": "2026-12-26",
+ "kind": "The puzzle, explained",
+ "reader": "Puzzle people",
+ "question": "how do you draw a house in one line without lifting your pen",
+ "answer": "Start at a corner where an odd number of lines meet; the house has two.",
+ "games": [
+  "crack-the-code"
+ ],
+ "opens": "an instruction: get a pen",
+ "ends": "a joke about the subject",
+ "cover": "cover.png",
+ "alt": "A house drawn in stars and gold lines over a dark hill, beside the words One line, pen stays down.",
+ "sources": [
+  {
+   "title": "Counting Eulerian circuits and tours, Torsten Sillke, Bielefeld University",
+   "url": "https://www.math.uni-bielefeld.de/~sillke/PUZZLES/nikolaus"
+  },
+  {
+   "title": "House of Santa Claus, Mathematische Basteleien",
+   "url": "https://www.mathematische-basteleien.de/house.html"
+  },
+  {
+   "title": "Leonard Euler's Solution to the Königsberg Bridge Problem, Mathematical Association of America",
+   "url": "https://old.maa.org/node/116597"
+  },
+  {
+   "title": "Euler's Bridges, Science News",
+   "url": "https://www.sciencenews.org/article/eulers-bridges"
+  }
+ ],
+ "medium": {
+  "title": "You can draw this house in one line, but only from two corners",
+  "subtitle": "Count the lines at each corner and you'll never get stuck again",
+  "topics": [
+   "Puzzles",
+   "Mathematics",
+   "Math",
+   "Games",
+   "Education"
+  ]
+ },
+ "pins": [
+  {
+   "image": "pin-1.png",
+   "title": "Draw this house in one line",
+   "desc": "Can you draw a house without lifting your pen or going over a line twice? It works from only two of the five corners. Here's how to find them by counting, with three more one-line puzzles to try on somebody.",
+   "alt": "A simple house drawn in gold lines on purple, under the words Draw this house in one line.",
+   "board": "One-line puzzles"
+  },
+  {
+   "image": "pin-2.png",
+   "title": "This one can't be done",
+   "desc": "A square with a cross in it can't be drawn in one line. Add a roof and it can. The reason is a small piece of maths from 1735 that you can use on any one-line drawing puzzle.",
+   "alt": "A square with a cross in it and the number three at all four corners, under the words This one can't be done. Adding a roof fixes it.",
+   "board": "One-line puzzles"
+  }
+ ],
+ "score": null,
+ "updated": "2026-12-29"
+}

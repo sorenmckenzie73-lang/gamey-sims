@@ -1,0 +1,475 @@
+{
+"url": "https://sorenmckenzie73-lang.github.io/gamey-sims/",
+"price": "$15.99",
+"pass": "Game Pass",
+"pass_url": "https://sorenmckenzie3.gumroad.com/l/arcade-pass",
+"games": [
+{
+"slug": "top-floor",
+"title": "Top Floor",
+"line": "15 questions up the side of a building",
+"about": "Fifteen questions, fifteen floors and one rope. Get them right and your window cleaner’s cradle goes up. Get one wrong and it doesn’t.",
+"cat": "Quiz",
+"on": "quizzes action",
+"date": "2026-12-28"
+},
+{
+"slug": "fact-or-fib",
+"title": "Fact or Fib",
+"line": "Is it true, or did Volt make it up?",
+"about": "Volt says it with a straight face. Is it a fact, or a fib?",
+"cat": "Quiz",
+"on": "quizzes learn",
+"date": "2026-12-28"
+},
+{
+"slug": "save-the-sandwich",
+"title": "Save the Sandwich",
+"line": "Guess the word before lunch is eaten",
+"about": "Guess the letters. Every wrong one, the goose takes a bite.",
+"cat": "Quiz",
+"on": "words",
+"date": "2026-12-28"
+},
+{
+"slug": "up-or-down",
+"title": "Up or Down",
+"line": "Is the next number higher or lower?",
+"about": "Which is taller, longer, heavier, older? Call it higher or lower.",
+"cat": "Quiz",
+"on": "quizzes learn",
+"date": "2026-12-28"
+},
+{
+"slug": "odd-socks",
+"title": "Odd Socks",
+"line": "16 socks. They go in fours.",
+"about": "Sixteen socks with a word on each. They go together in fours, but some could go in two drawers. Work out who belongs with who.",
+"cat": "Quiz",
+"on": "quizzes words puzzles",
+"date": "2026-12-28"
+},
+{
+"slug": "crack-the-code",
+"title": "Crack the Code",
+"line": "Work out what each picture’s worth",
+"about": "Every picture hides a number. Work them out and open the safe.",
+"cat": "Quiz",
+"on": "puzzles",
+"date": "2026-12-28"
+},
+{
+"slug": "wish-you-were-here",
+"title": "Wish You Were Here",
+"line": "Where in the world is Volt?",
+"about": "Volt’s been away, and he’s sent you 140 postcards. Read what he wrote, and stick a pin in the map where he was.",
+"cat": "Quiz",
+"on": "quizzes learn",
+"date": "2026-12-28"
+},
+{
+"slug": "flip-side",
+"title": "Flip Side",
+"line": "Turn over two that go together",
+"about": "Turn them over, remember where they were, and find the pairs.",
+"cat": "Quiz",
+"on": "focus",
+"date": "2026-12-28"
+},
+{
+"slug": "six-down",
+"title": "Six Down",
+"line": "Buzz before the badger does",
+"about": "Six subjects, thirty clues and two rivals who’d like your chair. Buzz in first, get it right, and bet what you dare on the last one.",
+"cat": "Quiz",
+"on": "quizzes action",
+"date": "2026-12-28"
+},
+{
+"slug": "near-enough",
+"title": "Near Enough",
+"line": "Nobody knows. Get closest.",
+"about": "How many steps are there up the Eiffel Tower? You don’t have to know. You only have to get closer than the badger, and there’s pie in it.",
+"cat": "Quiz",
+"on": "quizzes learn",
+"date": "2026-12-28"
+},
+{
+"slug": "what-am-i",
+"title": "What Am I?",
+"line": "Five clues. Guess on the first.",
+"about": "There’s something behind the curtain. It gives you five clues, and the sooner you guess, the more it’s worth.",
+"cat": "Quiz",
+"on": "quizzes puzzles",
+"date": "2026-12-28"
+},
+{
+"slug": "name-the-lot",
+"title": "Name the Lot",
+"line": "How many can you type?",
+"about": "All the planets. All the parishes of Jamaica. Every country in Africa. Pull out a drawer and type until it’s full.",
+"cat": "Quiz",
+"on": "quizzes learn",
+"date": "2026-12-28"
+},
+{
+"slug": "on-the-line",
+"title": "On the Line",
+"line": "Peg everything out in order",
+"about": "It’s washing day. Peg things on the line in the right order: oldest first, smallest first, hottest last. Three in the mud and you’re done.",
+"cat": "Quiz",
+"on": "quizzes puzzles learn",
+"date": "2026-12-28"
+},
+{
+"slug": "pull-the-other-one",
+"title": "Pull the Other One",
+"line": "True, or is he pulling your leg?",
+"about": "Volt tells you something. It’s true, or it’s rubbish. Say which, say how sure you are, and watch your leg.",
+"cat": "Quiz",
+"on": "quizzes learn",
+"date": "2026-12-28"
+},
+{
+"slug": "whose-shadow",
+"title": "Whose Shadow?",
+"line": "Name the thing from its shadow",
+"about": "Something’s thrown a shadow on the wall. Work out what it was before the lights come on.",
+"cat": "Quiz",
+"on": "notalk puzzles",
+"date": "2026-12-28"
+},
+{
+"slug": "odd-duck",
+"title": "The Odd Duck",
+"line": "Spot the one that’s different",
+"about": "They’re all the same, except one. Find it before the clock does.",
+"cat": "Quiz",
+"on": "notalk action focus",
+"date": "2026-12-28"
+},
+{
+"slug": "put-it-together",
+"title": "Put It Together",
+"line": "Two pictures make one word",
+"about": "Star, then fish. Starfish. Two pictures go together to make a word, and you work out which.",
+"cat": "Quiz",
+"on": "notalk words puzzles",
+"date": "2026-12-28"
+},
+{
+"slug": "gone-missing",
+"title": "Gone Missing",
+"line": "What’s been taken off the tray?",
+"about": "Have a good look at the tray. The lid goes down, it comes up, and something’s gone.",
+"cat": "Quiz",
+"on": "notalk focus",
+"date": "2026-12-28"
+},
+{
+"slug": "name-that-tune",
+"title": "Name That Tune",
+"line": "Famous old tunes on a gramophone",
+"about": "A tune plays and you name it. Nursery rhymes, carols, Beethoven, and a cockroach.",
+"cat": "Quiz",
+"on": "notalk quizzes learn",
+"date": "2026-12-28"
+},
+{
+"slug": "how-many",
+"title": "How Many?",
+"line": "Count them before they go",
+"about": "They pop up for three seconds. How many were there?",
+"cat": "Quiz",
+"on": "notalk action focus",
+"date": "2026-12-28"
+},
+{
+"slug": "goose-on-the-loose",
+"title": "Goose on the Loose",
+"line": "You’ve got his sandwich. Run.",
+"about": "You’ve got the Goose’s sandwich, and he’d like it back. Every right answer’s a step. Every wrong one, you trip.",
+"cat": "Quiz",
+"on": "quizzes action",
+"date": "2026-12-28"
+},
+{
+"slug": "hurry-up",
+"title": "Hurry Up!",
+"line": "Quick questions against a very loud clock",
+"about": "Ten seconds a question, then six. Volt reads it, the clock runs. Play it, or turn it into a Short.",
+"cat": "Quiz",
+"on": "notalk quizzes action",
+"date": "2026-12-28"
+},
+{
+"slug": "zoomed-in",
+"title": "Zoomed In",
+"line": "What is it, from much too close?",
+"about": "A picture starts far too close and slowly backs away. Say what it is before it gets easy.",
+"cat": "Quiz",
+"on": "notalk puzzles",
+"date": "2026-12-28"
+},
+{
+"slug": "flag-day",
+"title": "Flag Day",
+"line": "187 flags. Whose are they?",
+"about": "A flag goes up and you name the country. It starts easy and ends with ones hardly anybody knows.",
+"cat": "Quiz",
+"on": "notalk quizzes learn",
+"date": "2026-12-28"
+},
+{
+"slug": "this-or-that",
+"title": "This or That",
+"line": "Bigger, faster, older? Pick one",
+"about": "Two things get in the ring. Which is heavier? Which came first? Pick a corner.",
+"cat": "Quiz",
+"on": "notalk quizzes learn",
+"date": "2026-12-28"
+},
+{
+"slug": "two-truths",
+"title": "Two Truths and a Fib",
+"line": "Two are true, one’s a fib",
+"about": "Three things that sound about as likely as each other. Catch the fib.",
+"cat": "Quiz",
+"on": "quizzes learn",
+"date": "2026-12-28"
+},
+{
+"slug": "hands-off",
+"title": "Hands Off!",
+"line": "Tap what fits, not what doesn’t",
+"about": "Clear the table, but touch the wrong thing and it’s all over.",
+"cat": "Quiz",
+"on": "quizzes action",
+"date": "2026-12-28"
+},
+{
+"slug": "word-salad",
+"title": "Word Salad",
+"line": "Unscramble the word",
+"about": "The letters have been tossed. Put them back in order.",
+"cat": "Quiz",
+"on": "words puzzles",
+"date": "2026-12-28"
+},
+{
+"slug": "stuck-in-the-middle",
+"title": "Stuck in the Middle",
+"line": "Find the word that joins two others",
+"about": "Sun, something, pot. One word goes with both.",
+"cat": "Quiz",
+"on": "words puzzles",
+"date": "2026-12-28"
+},
+{
+"slug": "one-letter-out",
+"title": "One Letter Out",
+"line": "Change one letter, make a new word",
+"about": "A boat’s one letter away from a goat. Follow the clue and swap it.",
+"cat": "Quiz",
+"on": "words",
+"date": "2026-12-28"
+},
+{
+"slug": "wheres-the-vowels",
+"title": "Where’s the Vowels?",
+"line": "Read it without the vowels",
+"about": "Smbdy’s pnchd th vwls. Can you still read it?",
+"cat": "Quiz",
+"on": "words",
+"date": "2026-12-28"
+},
+{
+"slug": "what-comes-next",
+"title": "What Comes Next?",
+"line": "Find the pattern, pick the next one",
+"about": "Numbers, letters and shapes in a row. What’s the next one?",
+"cat": "Quiz",
+"on": "puzzles",
+"date": "2026-12-28"
+},
+{
+"slug": "finish-the-saying",
+"title": "Finish the Saying",
+"line": "Volt starts it, you finish it",
+"about": "A bird in the hand is worth what? Finish the old sayings.",
+"cat": "Quiz",
+"on": "quizzes words",
+"date": "2026-12-28"
+},
+{
+"slug": "what-do-they-share",
+"title": "What Do They Share?",
+"line": "Four things, one link",
+"about": "Four words that belong together. What’s the link?",
+"cat": "Quiz",
+"on": "quizzes words puzzles",
+"date": "2026-12-28"
+},
+{
+"slug": "whats-a-snollygoster",
+"title": "What’s a Snollygoster?",
+"line": "Silly words, real meanings",
+"about": "Real words that sound made up. Pick the real meaning.",
+"cat": "Quiz",
+"on": "quizzes words",
+"date": "2026-12-28"
+},
+{
+"slug": "quick-sums",
+"title": "Quick Sums",
+"line": "Beat the clock at sums",
+"about": "A sum, four answers, and hardly any time.",
+"cat": "Quiz",
+"on": "action learn",
+"date": "2026-12-28"
+},
+{
+"slug": "riddle-me",
+"title": "Riddle Me",
+"line": "Can you solve the riddle?",
+"about": "What has hands but can’t clap? Volt’s got plenty more of those.",
+"cat": "Quiz",
+"on": "quizzes puzzles",
+"date": "2026-12-28"
+},
+{
+"slug": "what-year-was-it",
+"title": "What Year Was It?",
+"line": "When did it happen?",
+"about": "Something really happened. Pick the year it did.",
+"cat": "Quiz",
+"on": "quizzes learn",
+"date": "2026-12-28"
+},
+{
+"slug": "which-bucket",
+"title": "Which Bucket?",
+"line": "Two buckets, sort it fast",
+"about": "Animal or food? Planet or moon? Drop it in the right bucket, quick.",
+"cat": "Quiz",
+"on": "quizzes action",
+"date": "2026-12-28"
+},
+{
+"slug": "say-the-colour",
+"title": "Say the Colour",
+"line": "Read the paint, not the word",
+"about": "It says red, but it’s painted blue. Don’t let it catch you.",
+"cat": "Quiz",
+"on": "action focus",
+"date": "2026-12-28"
+},
+{
+"slug": "spot-the-swap",
+"title": "Spot the Swap",
+"line": "One picture’s been changed. Which?",
+"about": "Look, look away, look back. Somebody swapped one.",
+"cat": "Quiz",
+"on": "focus",
+"date": "2026-12-28"
+},
+{
+"slug": "capital-city",
+"title": "Capital City",
+"line": "Name the capital",
+"about": "167 countries. How many capitals do you know?",
+"cat": "Quiz",
+"on": "quizzes learn",
+"date": "2026-12-28"
+},
+{
+"slug": "which-one-are-you",
+"title": "Which One Are You?",
+"line": "Eight questions, then meet yourself",
+"about": "Silly questions, no wrong answers. Which of the crew are you?",
+"cat": "Quiz",
+"on": "quizzes",
+"date": "2026-12-28"
+},
+{
+"slug": "would-you-rather",
+"title": "Would You Rather",
+"line": "Pick one, and fool Volt",
+"about": "A castle or an island? Pick one, and see if Volt guessed it.",
+"cat": "Quiz",
+"on": "quizzes",
+"date": "2026-12-28"
+},
+{
+"slug": "guess-the-word",
+"title": "Guess the Word",
+"line": "Two pictures. Spell the word",
+"about": "Two pictures make one word. Tap the letters to spell it before time runs out.",
+"cat": "Quiz",
+"on": "words",
+"date": "2026-12-28"
+}
+],
+"products": [
+{
+"title": "Pendulum Wave Lab",
+"text": "Pendulums drift apart into waves, then snap back into line.",
+"price": "Free",
+"buy": "https://sorenmckenzie3.gumroad.com/l/pendulum-wave-lab"
+},
+{
+"title": "Collision Lab",
+"text": "Crash two carts and track momentum and energy.",
+"price": "$7",
+"buy": "https://sorenmckenzie3.gumroad.com/l/collision-lab"
+},
+{
+"title": "Projectile Launcher",
+"text": "Set the launch and follow the path.",
+"price": "$7",
+"buy": "https://sorenmckenzie3.gumroad.com/l/projectile-launcher"
+},
+{
+"title": "Orbit Sandbox",
+"text": "Gravity and planets, yours to rearrange.",
+"price": "$7",
+"buy": "https://sorenmckenzie3.gumroad.com/l/orbit-sandbox"
+},
+{
+"title": "Spring & Mass Lab",
+"text": "Simple harmonic motion you can stretch.",
+"price": "$6",
+"buy": "https://sorenmckenzie3.gumroad.com/l/spring-mass-lab"
+},
+{
+"title": "Double Pendulum Chaos",
+"text": "Start two almost the same. Watch them disagree.",
+"price": "$7",
+"buy": "https://sorenmckenzie3.gumroad.com/l/double-pendulum-chaos"
+},
+{
+"title": "Lens Ray Bench",
+"text": "Ray diagrams for thin lenses.",
+"price": "$7",
+"buy": "https://sorenmckenzie3.gumroad.com/l/lens-ray-bench"
+},
+{
+"title": "Circuit Lab",
+"text": "Series and parallel circuits.",
+"price": "$7",
+"buy": "https://sorenmckenzie3.gumroad.com/l/circuit-lab"
+},
+{
+"title": "Gas Particles",
+"text": "Heat it, squeeze it, and measure the pressure.",
+"price": "$7",
+"buy": "https://sorenmckenzie3.gumroad.com/l/gas-particles"
+},
+{
+"title": "Motion & Forces Simulation Pack",
+"text": "Five labs with a teacher guide and worksheets.",
+"price": "$17",
+"buy": "https://sorenmckenzie3.gumroad.com/l/motion-forces-pack"
+}
+]
+}

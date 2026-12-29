@@ -1,0 +1,132 @@
+{
+ "note": "Times are Jamaica (UTC-5). The owner said yes to everything listed here. Nothing else goes public without a new yes from him.",
+ "medium": [
+  {
+   "when": "2026-12-29 11:54",
+   "slug": "draw-this-house-in-one-line",
+   "story": "https://medium.com/p/0d91690b7b2b"
+  },
+  {
+   "when": "2026-12-30 11:04",
+   "slug": "the-first-number-you-hear-bends-your-guess",
+   "story": "https://medium.com/p/3786a1156b99"
+  },
+  {
+   "when": "2027-01-01 11:06",
+   "slug": "what-if-everyone-on-earth-jumped-at-once",
+   "story": "https://medium.com/p/ae9ee5bd48bb"
+  },
+  {
+   "when": "2027-01-03 11:08",
+   "slug": "five-questions-for-the-thing-you-keep-putting-off",
+   "story": "https://medium.com/p/bd4152a178b0"
+  },
+  {
+   "when": "2027-01-07 11:10",
+   "slug": "build-a-pendulum-wave-string-lengths",
+   "story": "https://medium.com/p/7a050a98cc4c"
+  }
+ ],
+ "pins": [
+  {
+   "day": "2026-12-25",
+   "picture": "tools/blog-src/draw-this-house-in-one-line/pin-1.png",
+   "title": "Draw this house in one line",
+   "description": "Can you draw a house without lifting your pen or going over a line twice? It works from only two of the five corners. Here's how to find them by counting, with three more one-line puzzles to try on somebody.",
+   "alt": "A simple house drawn in gold lines on purple, under the words Draw this house in one line.",
+   "board": "One-line puzzles",
+   "link": "https://sorenmckenzie73-lang.github.io/gamey-sims/blog-draw-this-house-in-one-line.html?from=pinterest",
+   "posted": "2026-12-25"
+  },
+  {
+   "day": "2026-12-27",
+   "picture": "tools/blog-src/draw-this-house-in-one-line/pin-2.png",
+   "title": "This one can't be done",
+   "description": "A square with a cross in it can't be drawn in one line. Add a roof and it can. The reason is a small piece of maths from 1735 that you can use on any one-line drawing puzzle.",
+   "alt": "A square with a cross in it and the number three at all four corners, under the words This one can't be done. Adding a roof fixes it.",
+   "board": "One-line puzzles",
+   "link": "https://sorenmckenzie73-lang.github.io/gamey-sims/blog-draw-this-house-in-one-line.html?from=pinterest",
+   "posted": "2026-12-29"
+  },
+  {
+   "day": "2026-12-28",
+   "picture": "tools/blog-src/the-first-number-you-hear-bends-your-guess/pin-1.png",
+   "title": "The first number you hear bends your guess",
+   "description": "It's called anchoring, and it works even when the number came off a wheel. Here's a two-person test to try at home, what a famous 1974 experiment found, and how to get your own number in first.",
+   "alt": "A prize wheel stopped on 65, under the words The first number you hear bends your guess.",
+   "board": "Brain teasers",
+   "link": "https://sorenmckenzie73-lang.github.io/gamey-sims/blog-the-first-number-you-hear-bends-your-guess.html?from=pinterest",
+   "posted": "2026-12-29"
+  },
+  {
+   "day": "2026-12-30",
+   "picture": "tools/blog-src/what-if-everyone-on-earth-jumped-at-once/pin-1.png",
+   "title": "What if everyone on Earth jumped at once?",
+   "description": "8.3 billion people, one jump. The Earth really would move, though not by much, and the trouble starts when everybody wants to go home. The whole sum, in plain words.",
+   "alt": "A crowd in mid-jump on top of the Earth, under the words What if everyone on Earth jumped at once?",
+   "board": "What if",
+   "link": "https://sorenmckenzie73-lang.github.io/gamey-sims/blog-what-if-everyone-on-earth-jumped-at-once.html?from=pinterest",
+   "posted": null
+  },
+  {
+   "day": "2027-01-01",
+   "picture": "tools/blog-src/five-questions-for-the-thing-you-keep-putting-off/pin-1.png",
+   "title": "What have you been putting off?",
+   "description": "Five short questions to answer with a pen, then one easy bit to do straight away. They're close to the ones in a 2025 study of 1,035 people, and the post says plainly how small the effect was.",
+   "alt": "A grumpy red monster under the words What have you been putting off?",
+   "board": "Calm things for a long day",
+   "link": "https://sorenmckenzie73-lang.github.io/gamey-sims/blog-five-questions-for-the-thing-you-keep-putting-off.html?from=pinterest",
+   "posted": null
+  },
+  {
+   "day": "2027-01-03",
+   "picture": "tools/blog-src/the-first-number-you-hear-bends-your-guess/pin-2.png",
+   "title": "Two friends, one question, two answers",
+   "description": "A psychology trick to try at dinner. Ask two people the same question with a different first number, and compare what they guess. The post explains why it works and how to dodge it.",
+   "alt": "Two prize wheels showing 10 and 65, under the words Two friends, one question, two answers.",
+   "board": "Brain teasers",
+   "link": "https://sorenmckenzie73-lang.github.io/gamey-sims/blog-the-first-number-you-hear-bends-your-guess.html?from=pinterest",
+   "posted": null
+  },
+  {
+   "day": "2027-01-03",
+   "picture": "tools/blog-src/what-if-everyone-on-earth-jumped-at-once/pin-2.png",
+   "title": "How far all of us could push the Earth",
+   "description": "If all of us jumped 42 centimetres at the same moment, how far would the planet go the other way? A one-line sum you can do with a class.",
+   "alt": "A chart: each of us goes up 42 centimetres, the Earth moves about one three-thousandth of an atom's width.",
+   "board": "What if",
+   "link": "https://sorenmckenzie73-lang.github.io/gamey-sims/blog-what-if-everyone-on-earth-jumped-at-once.html?from=pinterest",
+   "posted": null
+  },
+  {
+   "day": "2027-01-03",
+   "picture": "tools/blog-src/five-questions-for-the-thing-you-keep-putting-off/pin-2.png",
+   "title": "Five questions for a job you avoid",
+   "description": "What am I putting off, why, what's good about it being done, what's one easy bit, and what do I get after? A filled-in example to copy, with the study it came from.",
+   "alt": "Five questions with example answers about a dentist form, the easy first step marked in green.",
+   "board": "Calm things for a long day",
+   "link": "https://sorenmckenzie73-lang.github.io/gamey-sims/blog-five-questions-for-the-thing-you-keep-putting-off.html?from=pinterest",
+   "posted": null
+  },
+  {
+   "day": "2027-01-05",
+   "picture": "tools/blog-src/build-a-pendulum-wave-string-lengths/pin-1.png",
+   "title": "Build a pendulum wave",
+   "description": "All fifteen string lengths in centimetres for a pendulum wave, plus how to hang and tune them. A physics project for home or a class.",
+   "alt": "Fifteen coloured weights on strings of different lengths under the words Build a pendulum wave.",
+   "board": "Learn something odd",
+   "link": "https://sorenmckenzie73-lang.github.io/gamey-sims/blog-build-a-pendulum-wave-string-lengths.html?from=pinterest",
+   "posted": null
+  },
+  {
+   "day": "2027-01-07",
+   "picture": "tools/blog-src/build-a-pendulum-wave-string-lengths/pin-2.png",
+   "title": "Fifteen pendulums that make a wave",
+   "description": "They start in a line, turn into a snake, split into rows and come back together after exactly one minute. Here's the one rule behind it.",
+   "alt": "Four views of fifteen coloured weights from above, as a line, a wave and rows.",
+   "board": "Learn something odd",
+   "link": "https://sorenmckenzie73-lang.github.io/gamey-sims/blog-build-a-pendulum-wave-string-lengths.html?from=pinterest",
+   "posted": null
+  }
+ ]
+}

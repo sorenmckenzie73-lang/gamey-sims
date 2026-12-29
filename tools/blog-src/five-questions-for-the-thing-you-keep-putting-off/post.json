@@ -1,0 +1,51 @@
+{
+ "slug": "five-questions-for-the-thing-you-keep-putting-off",
+ "idea": "starting-is-a-separate-job-from-finishing",
+ "title": "Five questions for the thing you keep putting off",
+ "desc": "Two minutes with a pen, based on a 2025 study of 1,035 people. What to ask, why it might help you start, and how small the effect really was.",
+ "date": "2027-01-01",
+ "kind": "A thing to do tonight",
+ "reader": "Students and starters",
+ "question": "how to start a task you keep avoiding",
+ "answer": "Name why you're avoiding it, pick one easy bit and a small treat, then do only that bit.",
+ "games": [
+  "goose-on-the-loose"
+ ],
+ "opens": "a scene from a game, told straight",
+ "ends": "a joke about the subject",
+ "cover": "cover.png",
+ "alt": "A grumpy red monster beside the words The whole job is over there, and a green button reading Two minutes of it.",
+ "sources": [
+  {
+   "title": "Now I feel like I'm going to get to it soon, Garg, Shelat and Schooler, BMC Psychology, 2025",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12533354"
+  }
+ ],
+ "medium": {
+  "title": "Five questions for the thing you keep putting off",
+  "subtitle": "Two minutes with a pen, and an honest look at the study behind it",
+  "topics": [
+   "Productivity",
+   "Procrastination",
+   "Psychology",
+   "New Year"
+  ]
+ },
+ "pins": [
+  {
+   "image": "pin-1.png",
+   "title": "What have you been putting off?",
+   "desc": "Five short questions to answer with a pen, then one easy bit to do straight away. They're close to the ones in a 2025 study of 1,035 people, and the post says plainly how small the effect was.",
+   "alt": "A grumpy red monster under the words What have you been putting off?",
+   "board": "Calm things for a long day"
+  },
+  {
+   "image": "pin-2.png",
+   "title": "Five questions for a job you avoid",
+   "desc": "What am I putting off, why, what's good about it being done, what's one easy bit, and what do I get after? A filled-in example to copy, with the study it came from.",
+   "alt": "Five questions with example answers about a dentist form, the easy first step marked in green.",
+   "board": "Calm things for a long day"
+  }
+ ],
+ "score": null
+}

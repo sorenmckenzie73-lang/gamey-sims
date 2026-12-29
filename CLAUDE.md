@@ -142,3 +142,6 @@ Ten more are pictures and music: hurry-up, zoomed-in, whose-shadow, odd-duck, fl
 
 ## Volt Voice (voice/)
 Our own voice-over generator, running in the browser: `voice/index.html`, engine `volt-voice.js`, voices in `voices.bin`, model in `voice/model/` (Kokoro-82M, Apache-2.0, our 8-bit copy with full sums; the usual 8-bit copy goes silent on about a third of lines, so don't swap it in). The Volt Voice skill downloads the model from here, so don't move or rename those files.
+
+## If you take a game off the site, or change the price
+Run `python3 -I tools/check_posts.py`. Blog posts, Medium stories and pins point at games. `tools/BLOG-UPKEEP.md` says how to fix them.

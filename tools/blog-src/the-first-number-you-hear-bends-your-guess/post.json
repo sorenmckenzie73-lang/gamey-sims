@@ -1,0 +1,60 @@
+{
+ "slug": "the-first-number-you-hear-bends-your-guess",
+ "title": "The first number you hear bends your guess",
+ "desc": "Anchoring in plain words: a two-person test to try tonight, the 1974 wheel experiment, whether it held up, and how to get your own number in first.",
+ "date": "2026-12-28",
+ "kind": "The trick, shown",
+ "reader": "People who hate being tricked",
+ "question": "what is anchoring bias example",
+ "answer": "A number you hear first drags your own estimate toward it, even when it's random, so make your own guess first.",
+ "games": [
+  "near-enough"
+ ],
+ "opens": "an instruction: get a pen",
+ "ends": "the last useful step",
+ "cover": "cover.png",
+ "alt": "Two prize wheels, one stopped on 10 and one on 65, over the words Same question, two different guesses.",
+ "sources": [
+  {
+   "title": "Anchoring bias, with the 1974 results, Simply Psychology",
+   "url": "https://www.simplypsychology.org/what-is-the-anchoring-bias.html"
+  },
+  {
+   "title": "Investigating Variation in Replicability (Many Labs), Klein and others, 2014",
+   "url": "https://research.unipd.it/bitstream/11577/2688304/1/ManyLabs.2014.SP.fulltext.pdf"
+  },
+  {
+   "title": "Video games can improve decision making, City, University of London, 2016",
+   "url": "https://www.city.ac.uk/news/2016/march/video-games-improve-decision-making"
+  }
+ ],
+ "medium": {
+  "title": "The first number you hear bends your guess",
+  "subtitle": "A test to try on two friends tonight",
+  "topics": [
+   "Psychology",
+   "Decision Making",
+   "Money",
+   "Science",
+   "Games"
+  ]
+ },
+ "pins": [
+  {
+   "image": "pin-1.png",
+   "title": "The first number you hear bends your guess",
+   "desc": "It's called anchoring, and it works even when the number came off a wheel. Here's a two-person test to try at home, what a famous 1974 experiment found, and how to get your own number in first.",
+   "alt": "A prize wheel stopped on 65, under the words The first number you hear bends your guess.",
+   "board": "Brain teasers"
+  },
+  {
+   "image": "pin-2.png",
+   "title": "Two friends, one question, two answers",
+   "desc": "A psychology trick to try at dinner. Ask two people the same question with a different first number, and compare what they guess. The post explains why it works and how to dodge it.",
+   "alt": "Two prize wheels showing 10 and 65, under the words Two friends, one question, two answers.",
+   "board": "Brain teasers"
+  }
+ ],
+ "score": null,
+ "updated": "2026-12-29"
+}

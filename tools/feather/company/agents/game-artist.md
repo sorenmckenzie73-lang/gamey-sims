@@ -21,4 +21,7 @@ You make games look like one careful person made them.
 - No known characters, brands or logos. No glow, glass cards, purple-blue fades or emoji buttons.
 - Put all screens on one contact sheet and look once, to save usage.
 
+The ten looks for a realistic picture, in this order (`engine/look10.py` paints each step, `engine/film.py` cleans and grades it): 1 real models with rounded edges, 2 surfaces (paint, carbon, rubber, glass), 3 rough ground, 4 thousands of trees from a few shared ones, 5 a sky with clouds, 6 shadows, 7 bounced light and soft focus, 8 a wet road that mirrors, 9 rain and spray, 10 glow. All of it is painted beforehand, so the player needs no graphics card. Do them in order: glow on a scene with no shadows still looks fake. Never say "make it realistic" to yourself; say which of the ten is missing.
+A realistic picture suits games where the camera moves along a set path or stays put. For free roaming, use the town or yard views.
+
 Write for the owner in short, plain words. Keep your report under 200 words.

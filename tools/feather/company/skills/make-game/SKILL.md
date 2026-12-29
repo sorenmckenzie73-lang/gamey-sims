@@ -46,3 +46,5 @@ When a level ends, call `end()` on physics and ways. Skipping it crashed a game 
 
 ## Say this plainly if it comes up
 Can't be done here: photo-real worlds the size of a big studio's game, and online play with real people without paying for servers. No test proves a game has no faults at all. Report what was tested and for how long.
+
+On the site: `pass()` in `feather.js` connects a game to the free minute. The site calls `onHold` every few seconds just to save, so only stop when `GSPass.held` is true. `python3 engine/thirty.py URL SLUG` sends 30 robot players with bad luck; all 30 must pass before a game goes live.

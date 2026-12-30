@@ -20,6 +20,6 @@
 <button class="btn go" data-a="make">Record it</button><p id="fnote" class="sm">Records in real time. Keep this tab open.</p></div><div id="fprev" hidden><video id="fv" controls playsinline hidden></video><button class="btn" id="fstop" data-a="fstop">Stop and keep it</button><a class="btn gold" id="dl" hidden>Save</a></div></section>
 </main><noscript><p style="color:#fff;padding:20px">{{title}} needs JavaScript.</p></noscript>
 <script type="module">
-const get=(u,k)=>fetch(u).then(r=>{if(!r.ok)throw Error(u);return r[k]();});
-if(!GSPass.blocked)try{const[m,d,b]=await Promise.all([import('./engine/engine.js'),get('g/{{slug}}.json','json'),get('engine/models.bin','arrayBuffer')]);window.GSGAME=d;await m.boot(d,b,'engine/snd/');}catch(e){console.error(e);document.querySelector('#load p').textContent='{{title}} didn’t load. Check your connection and refresh, or try another browser.';}
+const pack=async()=>{if(window.DecompressionStream)try{const r=await fetch('engine/models.bin.gz');if(r.ok)return await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();}catch{}return get('engine/models.bin','arrayBuffer');};const get=(u,k)=>fetch(u).then(r=>{if(!r.ok)throw Error(u);return r[k]();});
+if(!GSPass.blocked)try{const[m,d,b]=await Promise.all([import('./engine/engine.js'),get('g/{{slug}}.json','json'),pack()]);window.GSGAME=d;await m.boot(d,b,'engine/snd/');}catch(e){console.error(e);document.querySelector('#load p').textContent='{{title}} didn’t load. Check your connection and refresh, or try another browser.';}
 </script></body></html>

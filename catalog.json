@@ -16,6 +16,101 @@
  },
  "games": [
   {
+   "slug": "bone-to-pick",
+   "title": "Bone to Pick",
+   "tagline": "Skeletons have built 24 forts on your islands. Land knights, bears and mages, knock the castles down and spend the gold on your village.",
+   "category": "Strategy",
+   "tags": [
+    "battle",
+    "castle",
+    "army",
+    "village",
+    "skeletons",
+    "base building"
+   ],
+   "file": "bone-to-pick.html",
+   "thumb": "covers/bone-to-pick.jpg",
+   "free": "First minute free",
+   "date": "2026-12-23",
+   "short": "The skeletons moved in. Evict them."
+  },
+  {
+   "slug": "plot-twist",
+   "title": "Plot Twist",
+   "tagline": "Start with one wheat field. Every piece of land you open is hiding something: carrots, a windmill, a sleeping skeleton who’d like a job.",
+   "category": "Farming",
+   "tags": [
+    "farm",
+    "cosy",
+    "village",
+    "build",
+    "skeletons",
+    "relaxing"
+   ],
+   "file": "plot-twist.html",
+   "thumb": "covers/plot-twist.jpg",
+   "free": "First minute free",
+   "date": "2026-12-23",
+   "short": "You never know what’s in the next field."
+  },
+  {
+   "slug": "pocket-money",
+   "title": "Pocket Money",
+   "tagline": "Pull back, let go, and flick your coins into the corners before a very serious wizard does. 24 rivals, trick shots, and two players on one screen.",
+   "category": "Board games",
+   "tags": [
+    "carrom",
+    "flick",
+    "board game",
+    "two player",
+    "trick shots",
+    "aim"
+   ],
+   "file": "pocket-money.html",
+   "thumb": "covers/pocket-money.jpg",
+   "free": "First minute free",
+   "date": "2026-12-23",
+   "short": "One flick. How many coins?"
+  },
+  {
+   "slug": "swing-thing",
+   "title": "Swing Thing",
+   "tagline": "Your lunch has grown legs and it’s coming for you. Swing a wrecking ball through five tables, with a boss on each.",
+   "category": "Fighting",
+   "tags": [
+    "wrecking ball",
+    "upgrades",
+    "bosses",
+    "survive",
+    "roguelite",
+    "food"
+   ],
+   "file": "swing-thing.html",
+   "thumb": "covers/swing-thing.jpg",
+   "free": "First minute free",
+   "date": "2026-12-23",
+   "short": "The food has legs. You have a wrecking ball."
+  },
+  {
+   "slug": "near-miss",
+   "title": "Near Miss",
+   "tagline": "You get paid for every car you nearly hit. There are 24 jobs, eight cars to tune and paint, and the police turn up.",
+   "category": "Driving",
+   "tags": [
+    "cars",
+    "racing",
+    "traffic",
+    "police",
+    "garage",
+    "highway"
+   ],
+   "file": "near-miss.html",
+   "thumb": "covers/near-miss.jpg",
+   "free": "First minute free",
+   "date": "2026-12-23",
+   "short": "Miss the truck by an inch. Get paid for it."
+  },
+  {
    "slug": "beat-the-goose",
    "title": "Beat the Goose",
    "tagline": "It’s a game show, and it’s you against the Goose. There are puzzles to see through and things worth knowing. He’s quick and he’s loud, and he’s wrong about half the time.",
@@ -2170,7 +2265,25 @@
   "who-had-the-soup": "gloss",
   "who-lit-the-lamp": "gloss",
   "would-you-pull-it": "gloss",
-  "beat-the-goose": "gloss"
+  "beat-the-goose": "gloss",
+  "bone-to-pick": "stone",
+  "plot-twist": "farm",
+  "pocket-money": "wood",
+  "near-miss": "road",
+  "swing-thing": "chalk",
+  "zip-up": "box",
+  "dont-stop": "box",
+  "soda-rising": "candy",
+  "cant-stop-bouncing": "candy",
+  "pirate-planks": "wood",
+  "rolling-pins": "chalk",
+  "rush-hour": "road",
+  "slippery-snow": "ice",
+  "stickman-sprint": "road",
+  "windy-rooftops": "wood",
+  "moon-hop": "night",
+  "lights-out": "night",
+  "evolve-island": "stone"
  },
  "shelves": [
   {
@@ -2405,6 +2518,9 @@
   "what-they-meant",
   "one-bag",
   "whos-at-the-door",
+  "near-miss",
+  "swing-thing",
+  "pocket-money",
   "fooled-by-a-fox",
   "teach-the-dog",
   "did-what-i-said",
@@ -2454,6 +2570,21 @@
   "what-did-it-say",
   "who-had-the-soup",
   "who-lit-the-lamp",
-  "would-you-pull-it"
+  "would-you-pull-it",
+  "plot-twist",
+  "bone-to-pick",
+  "zip-up",
+  "soda-rising",
+  "moon-hop",
+  "slippery-snow",
+  "rush-hour",
+  "pirate-planks",
+  "stickman-sprint",
+  "evolve-island",
+  "windy-rooftops",
+  "lights-out",
+  "rolling-pins",
+  "cant-stop-bouncing",
+  "dont-stop"
  ]
 }

@@ -164,3 +164,4 @@ Every new game we make ourselves is in the style of the games in `catalog.json` 
 - A small funny story, plain words, one clear goal. Volt shows how to play out loud and reacts at the end (`tools/factory/core/host.js`). His lines are recorded with `tools/volt-voice` into `snd/host/`; a line that isn't recorded is shown, never read by a robot voice.
 - Built on `tools/factory/core/kit.js`, tested with `core/test30.py`, played on phone, tablet and computer.
 - Add its slug to "ours" in `catalog.json`. That puts it on `our-games.html`, which is only for these. Quizzes and other games stay on `games.html`. Subscribers' games stay on `players.html`. Never mix the three.
+- Older games with their own engine (Near Miss, Moon Hop, Blob Gauntlet's cousins) get Volt, confetti and leaderboard points from `engine/ours.js` (source `tools/factory/core/ours.js`), loaded in the page head.

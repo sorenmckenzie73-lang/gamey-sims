@@ -11,3 +11,5 @@ const shown=()=>{const E=$('#end');if(!E)return;const h=E.hidden;if(h===was)retu
  const c=E.querySelector('.col');c?.classList.add('q-btns');if(n&&!navigator.webdriver)window.GSBoard?.end({game:slug,lv:0,st:Math.min(3,n),box:E});};
 const E=$('#end');if(E){new MutationObserver(shown).observe(E,{attributes:true,attributeFilter:['hidden']});}
 const s=document.createElement('style');s.textContent='.conf{position:absolute;inset:0;pointer-events:none;z-index:3}#end .hostf{display:block;width:104px;height:97px;margin:-10px auto -8px}@media(max-height:480px){#end .hostf{width:70px;height:65px}}';document.head.append(s);
+// a slow line: say so, so nobody thinks it has frozen
+setTimeout(()=>{const p=document.querySelector('#load:not([hidden]) p');if(p&&/^Loading/.test(p.textContent))p.textContent='Still loading. Your internet is slow right now.';},9000);

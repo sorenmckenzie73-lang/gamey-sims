@@ -543,3 +543,4 @@ body:has(.lw) #coach{top:210px!important}@media(max-width:760px){body:has(.lw) #
 @media(max-height:480px){.gm[data-mat=gloss] #menu .lnk{font-size:14px;min-height:42px}.gm[data-mat=gloss] #menu .ln.all .lnk{min-height:36px;font-size:13px}}
 #stage:has(>.pop:not([hidden])) #menu .mbox{visibility:hidden}
 #cardb>.x{position:sticky;top:0;float:right;z-index:3}
+@media(max-height:480px){.flp #gspill{top:-3px!important;transform:scale(.62)!important}.gm[data-mat].flp .tl button{width:46px!important;height:46px!important;min-width:0!important;min-height:0!important;padding:9px!important}}

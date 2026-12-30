@@ -1,3 +1,4 @@
+import{smooth}from'../core/smooth.js';const SM=smooth();
 import {Draw,THREE,BLOBS,LOW} from './draw.js';import {ROUNDS,LEFT,H,R,world,step,think,order,newBlob,course} from './sim.js';import {Snd} from '../src/sound.js';import * as host from '../core/host.js';
 const $=s=>document.querySelector(s),cl=(v,a,b)=>v<a?a:v>b?b:v,PASS=window.GSPass,SLUG='blob-gauntlet',ord=n=>n+(n%100>10&&n%100<14?'th':['th','st','nd','rd'][n%10]||'th');
 const after=(won,st)=>{host.use({meta:{sound:mem.get('snd',1)===0?0:1}});host.react(won);if(won)host.confetti($('#stage'));if(st)window.GSBoard?.end({game:SLUG,lv:0,st,box:$('#end')});};
@@ -44,7 +45,7 @@ function events(film){for(const e of w.ev){const b=w.b.find(x=>x.id===e[1]),my=e
   w.ev.length=0;}
 function control(b){if(bot){think(w,b,.85);return;}let x=(keys.r?1:0)-(keys.l?1:0)+st.x+gx,z=(keys.u?1:0)-(keys.d?1:0)-st.z-gz;const l=Math.hypot(x,z);if(l>1){x/=l;z/=l;}b.ix=-x;b.iz=z;b.hold=hold||ghold;if(b.fin){think(w,b,.8);}}
 function tick(dt){if(mode==='ready'){const c=Math.ceil(cd-.4);cd-=dt;const c2=Math.ceil(cd-.4);if(c2!==c&&c2>0&&c2<4){say(String(c2),'',600);snd.ev('flag');}if(cd<=.4){mode='play';w.run=w.keep||1e-6;w.keep=0;say('Go!','good',700);snd.ev('best');}}
-  acc+=dt*(mode==='play'&&passed?2.4:1);while(acc>=H){acc-=H;if(mode!=='menu')for(const b of w.b){if(b.id===me)control(b);else think(w,b,skill(b.id));}else for(const b of w.b)think(w,b,.6);step(w);}
+  acc+=dt*(mode==='play'&&passed?2.4:1);while(acc>=H){acc-=H;if(mode!=='menu')for(const b of w.b){if(b.id===me)control(b);else think(w,b,skill(b.id));}else for(const b of w.b)think(w,b,.6);SM.before(w.b);step(w);}
   if(mode==='menu'){w.ev.length=0;if(w.done>9||w.run>40)demo();return;}events();if(mode!=='play')return;const need=LEFT[n+1];if(w.done>=need||w.run>150){wait+=dt;if(wait>(passed?.9:.5))over();}}
 function over(){const O=order(w),need=LEFT[n+1],ok=O.slice(0,need).some(b=>b.id===me);mem.set('best',Math.max(mem.get('best',0),n+1));
   if(!ok)return lose(O.findIndex(b=>b.id===me)+1);const out=O.slice(need).map(b=>b.id);if(n===5)return win();outs=out;ids=O.slice(0,need).map(b=>b.id);mode='next';wait=0;snd.ev('spring');
@@ -56,7 +57,7 @@ function draw(dt){const g=mode==='menu'?order(w)[3]:mine(),port=D.cam.aspect<1,m
   if(menuM){const W=port?0:-5;D.cam.position.set(-7+W*.2,6.5,camZ+22);D.cam.lookAt(port?0:4.5,port?-3.4:.5,camZ+8.5);}else{D.cam.position.set(camX+Math.sin(q*71)*s,camY+Math.sin(q*83)*s,camZ);D.cam.lookAt(camX+(f.x-camX)*.3,.9,camZ+(port?13.4:13.6));}
   D.frame(w.t,dt,menuM?0:camX,menuM?camZ+8:f.z);}
 let qs=0,qn=0;function frame(t){requestAnimationFrame(frame);const ms=t-last,dt=Math.min(.1,ms/1000||.016);last=t;pads();if(mode==='film')return film(dt);if(mode==='pause')return;if(mode==='play'&&ms<400){qs+=ms;if(++qn>=45){if(qs/qn>25&&ql<4&&!document.hidden){ql++;mem.set('q',ql);size();}qs=qn=0;}}
-  if(mode!=='end')tick(dt);else{acc+=dt;while(acc>=H){acc-=H;for(const b of w.b)think(w,b,.6);step(w);}w.ev.length=0;}draw(dt);if(mode==='play'||mode==='ready'){hud();snd.music(n*18+10);}}
+  if(mode!=='end')tick(dt);else{acc+=dt;while(acc>=H){acc-=H;for(const b of w.b)think(w,b,.6);step(w);}w.ev.length=0;}SM.show(mode==='play'?acc/H:1,()=>draw(dt));if(mode==='play'||mode==='ready'){hud();snd.music(n*18+10);}}
 // ---- make a Short: all twelve on one course, first one home wins ----
 let F=null;async function makeVideo(){await snd.start();const wide=$('#fshape').value==='wide',k=+$('#frd').value;if(typeof MediaRecorder==='undefined'||!HTMLCanvasElement.prototype.captureStream){$('#fnote').textContent='This browser can’t record video. Use Chrome or Edge on a computer.';return;}
   mode='film';ids=[...Array(12).keys()];load(k);for(const b of w.b)b.sp=.93+Math.random()*.07;const c=document.createElement('canvas');c.width=wide?1920:1080;c.height=wide?1080:1920;const x=c.getContext('2d');D.r.setPixelRatio(1);D.r.setSize(c.width,c.height,false);D.cam.aspect=c.width/c.height;D.cam.fov=wide?52:66;D.cam.updateProjectionMatrix();D.reach=62;LOW.value=0;

@@ -534,5 +534,12 @@ body:has(.lw) #coach{top:210px!important}@media(max-width:760px){body:has(.lw) #
 @keyframes epop{from{scale:.82;opacity:0}}@keyframes spop{from{transform:scale(0) rotate(-60deg)}}
 @media(max-height:480px){.gm #end .hostf{width:74px;height:69px;margin:-4px auto -6px}.gm #gdt.hosted{padding-left:70px;min-height:60px}.gm #gdt .hostf{width:70px;height:65px}}
 /* short, wide screens: the whole menu fits, title and all */
-@media(min-width:761px) and (max-height:720px){.gm #menu .mbox{zoom:.84}.gm #end{zoom:.88}}
-@media(min-width:761px) and (max-height:560px){.gm #menu .mbox{zoom:.7}.gm #end{zoom:.76}}
+@media(min-width:761px) and (max-height:720px){.gm #menu .mbox{zoom:.88}.gm #end{zoom:.88}}
+@media(min-width:761px) and (max-height:560px){.gm #menu .mbox{zoom:.86}.gm #end{zoom:.76}}
+
+/* buttons big enough to read and press, on every size of screen */
+.gm #menu .lnk.xt{display:none!important}.gm[data-mat=gloss] #menu .lnk{font-size:15px;min-height:50px}.gm[data-mat=gloss] #menu .ln{gap:7px}
+.gm[data-mat] #menu .ln .lnk:last-child:nth-child(n){grid-column:auto}@media(max-height:680px) and (min-width:761px){.gm[data-mat] #menu .ln .lnk:last-child:nth-child(n){grid-column:span 2}}
+@media(max-height:480px){.gm[data-mat=gloss] #menu .lnk{font-size:14px;min-height:42px}.gm[data-mat=gloss] #menu .ln.all .lnk{min-height:36px;font-size:13px}}
+#stage:has(>.pop:not([hidden])) #menu .mbox{visibility:hidden}
+#cardb>.x{position:sticky;top:0;float:right;z-index:3}

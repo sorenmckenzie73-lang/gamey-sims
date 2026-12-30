@@ -48,28 +48,47 @@ export class World{
   lost(b){return !this.tower&&b.y<this.route[min(b.lk||0,this.route.length-1)].top-9;}
   // where an object is at time t (everything moves on a clock, so any moment can be replayed)
   pose(o,t,trig,out){const q=o.o;let x=o.x,y=o.y,z=o.z,yaw=o.yaw,rk=0;if(q.spin)yaw+=q.spin*t;if(q.bob)y+=q.bob[0]*sin(t*2*PI/q.bob[1]+o.id);if(q.slide){const d=q.slide[0]*sin(t*2*PI/q.slide[1]+o.id);x+=cos(o.a)*d;z+=sin(o.a)*d;}if(q.rock)rk=q.rock[0]*sin(t*2*PI/q.rock[1]+o.id);
-    if(q.fall&&trig>=0){const d=t-trig,w=q.fall===1?.75:q.fall*.75;if(d>0&&d<w)x+=sin(d*70)*.04;else if(d>=w&&d<w+3.2)y-=11*(d-w)**2;}
+    if(q.fall&&trig>=0){const d=t-trig,w=q.fall===1?1:q.fall*.95;if(d>0&&d<w)x+=sin(d*70)*.04;else if(d>=w&&d<w+3.2)y-=11*(d-w)**2;}
     out[0]=x;out[1]=y;out[2]=z;out[3]=yaw;out[4]=rk;return out;}
   gone(o,t,trig){return o.o.fall&&trig>=0&&t-trig>3.2&&t-trig<4.6;}
 }
 const HP=[0,0,0,0,0],A=[0,0,0,0,0],B=[0,0,0,0,0],N=[0,0,0,0];
-export const newBall=(x,y,z)=>({x,y,z,vx:0,vy:0,vz:0,on:null,air:0,nx:0,ny:1,nz:0,ix:0,iz:0,jump:0,hold:0,best:0,trig:{},ev:[],svx:0,svy:0,svz:0,coy:0,lk:0});
+export const newBall=(x,y,z)=>({x,y,z,vx:0,vy:0,vz:0,on:null,air:0,nx:0,ny:1,nz:0,ix:0,iz:0,jump:0,hold:0,best:0,trig:{},ev:[],svx:0,svy:0,svz:0,coy:0,lk:0,tg:-1,tl:-1,eg:0});
 
+// which platform a jump is meant for: the one you are pushing towards
+function pick(w,b,ix,iz,il){const r=w.route,k=b.lk||0,n=r.length-1;if(b.y<BR+.3&&w.tower&&k===0&&hypot(r[0].x-b.x,r[0].z-b.z)<7)return 0;if(il<.2)return CFG.auto?min(k+1,n):b.y<BR+.3&&w.tower?-1:k;let best=-1,bs=.3;for(const [i,e] of[[k+1,.25],[k-1,0],[k+2,-.1]]){if(i<0||i>n)continue;const dx=r[i].x-b.x,dz=r[i].z-b.z,d=hypot(dx,dz)||1,q=(dx*ix+dz*iz)/d+e;if(q>bs){bs=q;best=i;}}return best===k-1&&!CFG.auto&&(b.bk||0)<.4?k:best<0&&!CFG.auto&&k?k:best;}
+const land=(w,b,o,g)=>{const dy=b.y-BR-o.top,d=b.vy*b.vy+2*g*dy;return d<0?-1:(b.vy+sqrt(d))/g;};
+// where on the platform it will come down: as near to where you were going as the platform allows
+const TP=[0,0,0,0,0];function spot(w,b,o,at){w.pose(o,at,b.trig[o.id]??-1,TP);const c=cos(o.a),s=sin(o.a),side=(b.x-TP[0])*-s+(b.z-TP[2])*c,bk=(side<0?-1:1)*min(max(0,abs(side)-.3),max(o.o.sw?o.L*.27:0,o.L/2-1.15));TP[0]-=s*bk;TP[2]+=c*bk;return TP;}
+// steer a jump on to the platform it is meant for. Push the other way and it lets go at once
+function aim(w,b,t,g,U,ix,iz,il,h){if(w.nohelp||b.brk)return false;if(!(b.tg>=0)){if(b.tl===b.lk||il<.3||b.coy>0)return false;const p=pick(w,b,ix,iz,il);if(p<0||p===b.lk)return false;const T=land(w,b,w.route[p],g);if(T<.05)return false;spot(w,b,w.route[p],t+T);if(hypot(TP[0]-b.x,TP[2]-b.z)/T>U.speed*1.3)return false;b.tg=p;}if(b.tg===b.lk&&il>.75&&b.vy>0&&!CFG.auto){const p=pick(w,b,ix,iz,il),T=p>=0&&p!==b.lk?land(w,b,w.route[p],g):-1;if(T>.1){spot(w,b,w.route[p],t+T);if(hypot(TP[0]-b.x,TP[2]-b.z)/T<U.speed*1.1)b.tg=p;}}
+  const o=w.route[b.tg],T=land(w,b,o,g);if(T<.02)return false;spot(w,b,o,t+T);
+  if(il<.3&&b.tg!==b.lk&&!CFG.auto&&!CFG.run){const c0=w.route[b.lk],px=b.x+b.vx*T,pz=b.z+b.vz*T;if(hypot(px-c0.x,pz-c0.z)<hypot(px-TP[0],pz-TP[2])-.4&&land(w,b,c0,g)>.05){b.tg=b.lk;return false;}}   // let go early: you come back down where you were
+  if(b.tg===b.lk&&!CFG.auto){w.pose(o,t+T,b.trig[o.id]??-1,TP);const c=cos(o.a),s=sin(o.a),X=b.x+b.vx*T-TP[0],Z=b.z+b.vz*T-TP[2],al=-X*s+Z*c,ac=X*c+Z*s,ma=o.L*.34,mc=o.W*.34;if(abs(al)<=ma&&abs(ac)<=mc)return false;const a1=max(-ma,min(ma,al)),c1=max(-mc,min(mc,ac));TP[0]+=-a1*s+c1*c;TP[2]+=a1*c+c1*s;}const X=TP[0]-b.x,Z=TP[2]-b.z,D=hypot(X,Z);
+  if(il>.6&&D>1&&b.tg!==b.lk&&!CFG.auto&&!CFG.run&&(X*ix+Z*iz)/D<-.35){const c0=w.route[b.lk],T0=land(w,b,c0,g);if(T0>.05){const X0=c0.x-b.x,Z0=c0.z-b.z;if(hypot(X0,Z0)-c0.L*.3<U.speed*T0){b.tg=b.lk;return aim(w,b,t,g,U,ix,iz,il,h);}}}const cap=U.speed*(b.dsh>0?1.7:1.18);let vx=X/T,vz=Z/T;const v=hypot(vx,vz);if(v>cap*1.35&&il<.3)return false;if(v>cap){vx*=cap/v;vz*=cap/v;}const ax=vx-b.vx,az=vz-b.vz,l=hypot(ax,az),A=(U.air??15)*1.7*h,k=l>A?A/l:1;b.vx+=ax*k;b.vz+=az*k;return true;}
+// letting go early makes a lower jump, but never one too low for the platform you aimed at
+function canCut(w,b,t,g,U,d){if(w.nohelp||!(b.tg>=0))return true;const o=w.route[b.tg],q={y:b.y,vy:b.vy-d*4},T=land(w,q,o,g);if(T<.1||q.vy*q.vy/2/g+q.y-BR<o.top+.35)return false;spot(w,b,o,t+T);return hypot(TP[0]-b.x,TP[2]-b.z)/T<U.speed*.85;}
+// the edge holds you for a moment, so a landing does not roll straight off. Keep pushing and you do go over
+const EP=[0,0,0,0,0];function edge(w,b,t,rx,rz,h){const o=b.on;w.pose(o,t,b.trig[o.id]??-1,EP);const c=cos(o.a),s=sin(o.a),ox=b.x-EP[0],oz=b.z-EP[2];let al=-ox*s+oz*c,ac=ox*c+oz*s,va=-rx*s+rz*c,vc=rx*c+rz*s,hit=0;const ma=o.L*.5-.24,mc=o.W*.5-.24,lim=(p,v,m)=>{const room=m-p*Math.sign(v);if(abs(v)<.01)return v;const cap=max(.0,room*7);if(abs(v)>cap&&room<.8){hit=room<.15?1:hit;return Math.sign(v)*cap;}return v;};
+  if((b.eg||0)<.55){va=lim(al,va,ma);vc=lim(ac,vc,mc);if(hit)b.eg=(b.eg||0)+h;}if(!hit&&b.eg&&b.eg<.55)b.eg=max(0,b.eg-h);b.vx=b.svx-va*s+vc*c;b.vz=b.svz+va*c+vc*s;}
 export function step(w,b,t,h=H){
-  const g=gravityAt(b.y,b),U=F(b);b.vy-=g*h;b.jump=max(0,b.jump-h);b.coy=max(0,b.coy-h);
+  const g=gravityAt(b.y,b),U=F(b);b.vy-=g*h;b.jump=max(0,b.jump-h);b.coy=max(0,b.coy-h);if(b.dsh>0)b.dsh-=h;
   if(CFG.run&&!b.idle){const a=w.ang(b),fx=-sin(a),fz=cos(a),s=max(-1,min(1,b.ix*cos(a)+b.iz*sin(a)));b.ix=fx*.9+cos(a)*s*.45;b.iz=fz*.9+sin(a)*s*.45;}
   const il=hypot(b.ix,b.iz),ix=il>1?b.ix/il:b.ix,iz=il>1?b.iz/il:b.iz;
-  if(b.on){const rx=b.vx-b.svx,rz=b.vz-b.svz;                                  // rolling: grip works against the surface you are on
-    if(b.dsh>0)b.dsh-=h;const G=b.brk?2.6:b.dsh>0?.12:U.grip??1,k=il>.1?1.2*G:6.5*G,q=1-k*h;b.vx=b.svx+rx*q;b.vz=b.svz+rz*q;const sp=rx*ix+rz*iz,A=il>.1&&!b.brk&&sp<U.speed*il?34*(.35+.65*G):0;b.vx+=ix*A*h;b.vz+=iz*A*h;}
-  else{const sp=b.vx*ix+b.vz*iz;if(sp<U.speed*.95){b.vx+=ix*(U.air??15)*h;b.vz+=iz*(U.air??15)*h;}if(b.brk){const q=1-3.2*h;b.vx*=q;b.vz*=q;}}
+  // on the ground: you go where you push, and stop when you let go. In the air you can steer and slow down too
+  const G0=U.grip??1,sure=!w.nohelp&&!CFG.auto;
+  if(b.on&&b.lk>0&&il>.4){const p=w.route[b.lk-1];b.bk=(p.x-b.x)*ix+(p.z-b.z)*iz>.5*hypot(p.x-b.x,p.z-b.z)?(b.bk||0)+h:0;}
+  if(b.on){let rx=b.vx-b.svx,rz=b.vz-b.svz;const G=b.brk?1.6:b.dsh>0?.12:G0;
+    if(il>.1&&!b.brk){const S=U.speed*il,sp=rx*ix+rz*iz,lx=rx-sp*ix,lz=rz-sp*iz,q=max(0,1-9*G*h),n=sp<S?min(S,sp+(12+30*G)*h):max(S,sp-(3+16*G)*h);rx=ix*n+lx*q;rz=iz*n+lz*q;}
+    else{const v=hypot(rx,rz),n=max(0,v-(2+3*v)*G*2.4*h);if(v>1e-6){rx*=n/v;rz*=n/v;}}
+    if(sure&&!CFG.run&&b.on.route&&b.jump<=0&&!b.on.o.end)edge(w,b,t,rx,rz,h);else{b.vx=b.svx+rx;b.vz=b.svz+rz;b.eg=0;}}
+  else if(!aim(w,b,t,g,U,ix,iz,il,h)){const S=U.speed*il,a=(U.air??15)*(il>.1?1.5:.45)*h;let ax=ix*U.speed-b.vx,az=iz*U.speed-b.vz;const l=hypot(ax,az);if(l>1e-6&&!(il<=.1&&b.vy>0)){const k=min(1,a/l);b.vx+=ax*k;b.vz+=az*k;}if(b.brk){const q=1-3.2*h;b.vx*=q;b.vz*=q;}}
   if(CFG.wind){const W=windAt(t)*(b.on?.45:1)*(b.brk?.12:1),a=w.ang(b);b.vx+=cos(a)*W*h;b.vz+=sin(a)*W*h;}
-  // a helping hand: a jump that would only just miss gets nudged on to the edge. It never carries you, and a jump that is well off still falls
-  if(!b.on&&!w.nohelp&&!b.brk&&b.coy<=0&&b.vy<2&&w.route.length){let B0=null,bm=1.1,br=1;for(let k=max(0,(b.lk||0));k<=min(w.route.length-1,(b.lk||0)+2);k++){const o=w.route[k],tr=b.trig[o.id]??-1;if(w.gone(o,t,tr))continue;const dy=b.y-BR-o.top,d=b.vy*b.vy+2*g*dy;if(dy<-.15||d<0)continue;const T=(b.vy+sqrt(d))/g;if(T<.03||T>.85)continue;w.pose(o,t+T,tr,HP);
-    const X=HP[0]-(b.x+b.vx*T),Z=HP[2]-(b.z+b.vz*T),al=-X*sin(o.a)+Z*cos(o.a),ac=X*cos(o.a)+Z*sin(o.a),el=max(.2,o.L*.42),ew=max(.2,o.W*.42),q=hypot(al/el,ac/ew);if(q<=1){B0=null;break;}if(k===(b.lk||0)&&b.ix*X+b.iz*Z<-.02)continue;const m=hypot(X,Z)*(1-1/q);if(m<bm){bm=m;br=T;B0=[X,Z];}}
-    if(B0){const l=hypot(B0[0],B0[1])||1,A1=min(13,2.2*bm/(br*br)+1);b.vx+=B0[0]/l*A1*h;b.vz+=B0[1]/l*A1*h;}}
   if(CFG.auto&&b.on)b.jump=.1;
-  if(b.jump>0&&b.coy>0){b.vy=jumpV(g,b)+max(0,b.svy)*.5;b.jump=0;b.coy=0;b.on=null;b.air=.12;b.ev.push(['jump']);b.cut=1;}
-  if(b.cut&&!b.hold&&g>=12&&b.vy>4.5*sqrt(g/20)){b.vy-=26*h;}
+  if(b.jump>0&&b.coy>0){b.vy=jumpV(g,b)+max(0,b.svy)*.5;b.jump=0;b.coy=0;b.on=null;b.air=.12;b.ev.push(['jump']);b.cut=1;b.eg=0;b.tg=w.nohelp?-1:pick(w,b,ix,iz,il);
+    if(il>.3&&!b.brk&&G0>.5){const rx=b.vx-b.svx,rz=b.vz-b.svz,sp=rx*ix+rz*iz,n=max(sp,U.speed*il*(b.tg===b.lk&&b.lk?.3:.72));b.vx=b.svx+ix*n+(rx-sp*ix)*.45;b.vz=b.svz+iz*n+(rz-sp*iz)*.45;}   // a jump always sets off the way you are pushing
+}
+  if(b.cut&&!b.hold&&g>=12&&b.vy>4.5*sqrt(g/20)&&canCut(w,b,t,g,U,26*h)){b.vy-=26*h;}
   if(b.vy<=0)b.cut=0;b.vy=min(18,max(b.vy,-27));b.air=max(0,b.air-h);
   b.x+=b.vx*h;b.y+=b.vy*h;b.z+=b.vz*h;let ground=null;
   for(let pass=0;pass<3;pass++){let any=false;const list=w.cell.get(floor(b.y/2));if(list)for(const o of list){const dx=b.x-o.x,dz=b.z-o.z;if(dx*dx+dz*dz>o.R*o.R)continue;const tr=b.trig[o.id]??-1;if(w.gone(o,t,tr))continue;w.pose(o,t,tr,A);
@@ -80,17 +99,17 @@ export function step(w,b,t,h=H){
       if(o.hang){const z2=ny;ny=-nz;nz=z2;}if(A[4]){const x2=rc*nx+rs*ny;ny=rc*ny-rs*nx;nx=x2;}const wx=c*nx+s*nz,wz=-s*nx+c*nz;const pen=BR-d;b.x+=wx*pen;b.y+=ny*pen;b.z+=wz*pen;any=true;
       // speed of the surface where we touch it
       let sx=0,sy=0,sz=0;if(o.o.spin||o.o.bob||o.o.slide||o.o.rock||tr>=0){w.pose(o,t-h,tr,B);sx=(A[0]-B[0])/h;sy=(A[1]-B[1])/h;sz=(A[2]-B[2])/h;const om=(A[3]-B[3])/h,ox=b.x-A[0],oz=b.z-A[2];sx+=om*oz;sz-=om*ox;if(o.o.rock){const wr=(A[4]-B[4])/h;sy-=wr*(c*ox-s*oz);}}
-      const cap=v=>v>12?12:v<-12?-12:v;sx=cap(sx);sy=cap(sy);sz=cap(sz);const rx=b.vx-sx,ry=b.vy-sy,rz=b.vz-sz,vn=rx*wx+ry*ny+rz*wz;if(vn<0){const e=o.sweep?.9:-vn>3.5&&!CFG.run?.2:0;b.vx-=(1+e)*vn*wx;b.vy-=(1+e)*vn*ny;b.vz-=(1+e)*vn*wz;if(vn<-2.2)b.ev.push([o.sweep?'smack':'hit',-vn,o.id]);}
+      const cap=v=>v>12?12:v<-12?-12:v;sx=cap(sx);sy=cap(sy);sz=cap(sz);const rx=b.vx-sx,ry=b.vy-sy,rz=b.vz-sz,vn=rx*wx+ry*ny+rz*wz;if(vn<0){const e=o.sweep?(ny>.6?0:.9):-vn>3.5&&!CFG.run&&(ny<.55||w.nohelp)?.2:0;b.vx-=(1+e)*vn*wx;b.vy-=(1+e)*vn*ny;b.vz-=(1+e)*vn*wz;if(vn<-2.2)b.ev.push([o.sweep?'smack':'hit',-vn,o.id]);}if(ny>.3&&o.route&&!o.o.spring&&!w.nohelp&&b.air<=0&&b.vy>sy+.25)b.vy=sy+.25; /* no bobbling over rims and edges */
       if(o.sweep&&ny>.8&&b.vy<1&&!ground){ground=o;b.svx=sx;b.svy=0;b.svz=sz;b.nx=wx;b.ny=ny;b.nz=wz;} // standing on top of a bar: you can still jump off it
       if(ny>.55&&!o.sweep){ground=o;if(o.route){b.lk=o.k;if(CFG.forms){const f=formAt(o.k);if(f!==(b.fm||0)){b.fm=f;b.ev.push(['evolve',f,o.id]);}}}b.svx=sx;b.svy=sy;b.svz=sz;b.nx=wx;b.ny=ny;b.nz=wz;
         if(o.o.fall&&(tr<0||t-tr>4.6)){b.trig[o.id]=t;b.ev.push(['crumble',0,o.id]);}
-        if(o.o.spring&&b.y-BR-o.y>o.rest-.35){b.vy=o.o.spring;b.air=.2;ground=null;b.on=null;b.sprung=o.k;b.vx*=.5;b.vz*=.5;b.ev.push(['spring',0,o.id]);}}}
+        if(o.o.spring&&b.y-BR-o.y>o.rest-.35){b.vy=o.o.spring;b.air=.2;ground=null;b.on=null;b.sprung=o.k;b.vx*=.5;b.vz*=.5;b.tg=w.nohelp?-1:min(o.k+1,w.route.length-1);b.ev.push(['spring',0,o.id]);}}}
     // the pole in the middle, and the floor
     const pr=w.tower?hypot(b.x,b.z):20;if(pr<4.2+BR&&b.y<w.top+3){const nx=b.x/(pr||1),nz=b.z/(pr||1),p=4.2+BR-pr,vn=b.vx*nx+b.vz*nz;b.x+=nx*p;b.z+=nz*p;if(vn<0){b.vx-=1.3*vn*nx;b.vz-=1.3*vn*nz;}}
     if(w.tower&&b.y<BR){b.lk=0;b.y=BR;if(b.vy<0){if(b.vy<-3.5)b.ev.push(['hit',-b.vy,-1]);b.vy=b.vy<-3.5?-b.vy*.35:0;}ground=w.floor;b.svx=b.svy=b.svz=0;b.ny=1;}
     if(pr>30){b.x*=30/pr;b.z*=30/pr;}if(!any)break;}
-  if(ground&&b.air<=0){if(!b.on)b.ev.push(['land',0,ground.id??-1]);b.on=ground;b.coy=w.nohelp?.11:.16;}else if(!ground){b.on=null;}
-  b.best=max(b.best,b.on?b.y-BR:0);return b;}
+  if(ground&&b.air<=0){if(!b.on){if((b.at||0)>.05||b.on===undefined)b.ev.push(['land',0,ground.id??-1]);b.tg=-1;b.tl=-1;b.eg=0;if(sure&&!CFG.run&&ground.route&&(b.at||0)>.1&&!(b.dsh>0)&&!CFG.auto){const q=G0<.5?.45:.4;b.vx=b.svx+(b.vx-b.svx)*q;b.vz=b.svz+(b.vz-b.svz)*q;}}b.on=ground;b.coy=w.nohelp?.11:.18;}else if(!ground){b.lo=(b.lo||0)+h;if(!(b.on&&b.air<=0&&b.vy>-1.5&&b.lo<.06))b.on=null;}if(ground)b.lo=0;
+  b.at=b.on?0:(b.at||0)+h;b.best=max(b.best,b.on?b.y-BR:0);return b;}
 World.prototype.floor={id:-1,o:{},k:-1};
 
 // ---- the robot. It presses the same stick and button you do. skill 1 = as good as it gets ----
@@ -110,7 +129,8 @@ export class Bot{constructor(w,skill=1,rng=Math.random){this.w=w;this.s=skill;th
       if(!reach||!bobOK){if(edge<(cur?.6:0)||this.i<0&&D<3){b.ix=-dx*.5;b.iz=-dz*.5;}else if(cur&&edge<.9&&!bobOK){b.ix=-b.vx*.4;b.iz=-b.vz*.4;}else{b.ix=dx*min(1,edge*.45);b.iz=dz*min(1,edge*.45);}
         if(this.stay>9){b.jump=.1;this.go=1;}if(reach||this.stay<9)return;}
       b.ix=dx;b.iz=dz;const good=vt>=need*.9-.3&&vs<3.2;if((good&&(edge<1.1||vt>=need*.98))||edge<.12+(1-this.s)*this.rng()*.25){b.jump=.1;this.go=1;this.jt=t+T;}}
-    else{let vy=b.vy,rem;const top=j.top+BR,d=vy*vy-2*g*(top-b.y);rem=d>0?(vy+sqrt(d))/g:max(.05,vy/g);if(this.hop&&cur){const f=cur.L*.3;P[0]=cur.x-sin(cur.a)*f;P[2]=cur.z+cos(cur.a)*f;}else if(!this.go&&cur&&b.y>cur.top-.2){w.pose(cur,t,-1,P);rem=.6;}else tgt(t+rem);const ex=P[0]-b.x,ez=P[2]-b.z,wx=ex/max(rem,.12),wz=ez/max(rem,.12);b.ix=(wx-b.vx)*.9;b.iz=(wz-b.vz)*.9;if(CFG.wind){const W=windAt(t)/(U.air??15),a=w.ang(b);b.ix-=cos(a)*W;b.iz-=sin(a)*W;}const el=hypot(ex,ez)||1;b.ix+=ex/el*this.err*.25;b.iz+=ez/el*this.err*.25;
+    else if(!w.nohelp&&!CFG.auto&&!CFG.run&&!this.hop&&b.tg>=0&&b.tg!==b.lk){const o=w.route[b.tg],dx=o.x-b.x,dz=o.z-b.z,l=hypot(dx,dz)||1,q=l<1?0:.9;b.ix=dx/l*q;b.iz=dz/l*q;}
+    else{let vy=b.vy,rem;const top=j.top+BR,d=vy*vy-2*g*(top-b.y);rem=d>0?(vy+sqrt(d))/g:max(.05,vy/g);if(this.hop&&cur){const f=cur.L*.3;P[0]=cur.x-sin(cur.a)*f;P[2]=cur.z+cos(cur.a)*f;}else if(!this.go&&cur&&b.y>cur.top-.2){w.pose(cur,t,-1,P);rem=.6;}else tgt(t+rem);const ex=P[0]-b.x,ez=P[2]-b.z,wx=ex/max(rem,.12),wz=ez/max(rem,.12);b.ix=wx/U.speed;b.iz=wz/U.speed;if(CFG.wind){const W=windAt(t)/(U.air??15),a=w.ang(b);b.ix-=cos(a)*W;b.iz-=sin(a)*W;}const el=hypot(ex,ez)||1;b.ix+=ex/el*this.err*.25;b.iz+=ez/el*this.err*.25;
       if(b.vy>0&&hypot(wx,wz)<hypot(b.vx,b.vz)*.6)b.hold=0;}}
 }
 export const start=w=>{const p=w.route[0];return w.tower?newBall(p.x+sin(p.a)*3.6,BR,p.z-cos(p.a)*3.6-1.4):newBall(p.x,p.top+BR+.02,p.z);};

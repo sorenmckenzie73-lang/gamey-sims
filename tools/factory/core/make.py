@@ -29,12 +29,12 @@ def site(name,S):
     json.dump(c,open(S+'catalog.json','w'),ensure_ascii=False,indent=1)
     T=open(S+'tools/game.html').read();h=T[:T.index('<body')]
     for k,v in(('title',g['title']),('tag',g['tag']),('hook',g['hook']),('url',U),('slug',sl)):h=h.replace('{{'+k+'}}',v)
-    open(S+sl+'.html','w').write(h.replace('</head>','<link rel="stylesheet" href="css/kit.css"></head>')+f'''<body class="gm"><noscript><p>{g['title']} needs JavaScript.</p></noscript>
+    open(S+sl+'.html','w').write(h.replace('</head>','<link rel="stylesheet" href="css/kit.css"><script src="js/board.js" defer></script></head>')+f'''<body class="gm"><noscript><p>{g['title']} needs JavaScript.</p></noscript>
 <script type="module">if(!GSPass.blocked)try{{await import('./engine/{sl}.js');}}catch(e){{console.error(e);document.body.insertAdjacentHTML('beforeend','<p style="position:fixed;inset:auto 0 40%;text-align:center;color:#fff">The game didn’t load. Check your connection and refresh.</p>');}}</script></body></html>
 ''')
     F=f'{S}tools/factory/kit/';os.makedirs(F+'games',exist_ok=True)
-    for f in('kit.js','kit.css','make.py','test30.py','shots.py'):shutil.copy(R+'core/'+f,F+f)
-    [shutil.copytree(f'{R}games/{q}',F+'games/'+q,dirs_exist_ok=True) for q in(name,'_puzzle') if os.path.isdir(f'{R}games/{q}')];subprocess.run(['node','tools/build.mjs'],check=True,cwd=S);print('On the site as',sl+'.html. Look at it, run the tests with --site, then publish.')
+    for f in('kit.js','kit.css','make.py','test30.py'):shutil.copy(R+'core/'+f,F+f)
+    [shutil.copytree(f'{R}games/{q}',F+'games/'+q,dirs_exist_ok=True) for q in(name,'_puzzle') if os.path.isdir(f'{R}games/{q}')];print('On the site as',sl+'.html. Look at it, run the tests with --site, then publish.')
 if __name__=='__main__':
     if '--site' in sys.argv:site(sys.argv[1],sys.argv[sys.argv.index('--site')+1])
     else:one(sys.argv[1])

@@ -16,6 +16,328 @@
  },
  "games": [
   {
+   "slug": "blob-gauntlet",
+   "title": "Blob Gauntlet",
+   "tagline": "Race eleven other jelly blobs over six courses. The last two home pop every round.",
+   "category": "Running",
+   "tags": [
+    "obstacle course",
+    "blobs",
+    "battle",
+    "jump",
+    "shove",
+    "last one standing"
+   ],
+   "file": "blob-gauntlet.html",
+   "thumb": "covers/blob-gauntlet.jpg",
+   "free": "First minute free",
+   "date": "2026-12-23",
+   "short": "Twelve blobs go in. One comes out."
+  },
+  {
+   "slug": "too-close",
+   "title": "Too Close",
+   "tagline": "You’re looking at something from much too near. Step back as little as you can and say what it is. 42 things to work out, from your own kitchen to the far side of the solar system, and every one has a reason for looking like that.",
+   "category": "Brain games",
+   "tags": [
+    "3d",
+    "guess",
+    "looking",
+    "science",
+    "curiosity"
+   ],
+   "file": "too-close.html",
+   "thumb": "covers/too-close.jpg",
+   "free": "First minute free",
+   "date": "2026-12-30",
+   "short": "What is it?"
+  },
+  {
+   "slug": "do-it-badly",
+   "title": "Do It Badly",
+   "tagline": "There’s a parade on, and nobody can see over the wall. Pile up old tyres, cakes and tellies for them to stand on. It’ll be wonky. It only has to hold. 28 parades, eleven animals and one goose with opinions.",
+   "category": "Brain games",
+   "tags": [
+    "stacking",
+    "physics",
+    "funny",
+    "one tap",
+    "productivity",
+    "procrastination",
+    "motivation",
+    "animals"
+   ],
+   "file": "do-it-badly.html",
+   "thumb": "covers/do-it-badly.jpg",
+   "free": "First minute free",
+   "date": "2026-12-30",
+   "short": "It’s wonky. It’ll hold."
+  },
+  {
+   "slug": "take-the-moon-away",
+   "title": "Take the Moon Away",
+   "tagline": "Switch off the Sun. Pull the plug out of the sea. Get eight billion people to jump. Guess what goes wrong first, then watch it happen, then set it with your own hands. 26 ways to break the world, and what scientists say would really happen.",
+   "category": "Science",
+   "tags": [
+    "3d",
+    "space",
+    "science",
+    "guess",
+    "curiosity"
+   ],
+   "file": "take-the-moon-away.html",
+   "thumb": "covers/take-the-moon-away.jpg",
+   "free": "First minute free",
+   "date": "2026-12-30",
+   "short": "What goes wrong first?"
+  },
+  {
+   "slug": "one-bag",
+   "title": "One Bag",
+   "tagline": "You’re off round the world with whatever fits on your back. A teapot’s a hot water bottle, a banjo cuts cheese, and a plunger’s good for more than you’d think. Find 86 uses for 20 things over 28 trips.",
+   "category": "Brain games",
+   "tags": [
+    "travel",
+    "puzzle",
+    "funny",
+    "creative thinking",
+    "packing",
+    "animals",
+    "adventure",
+    "planning"
+   ],
+   "file": "one-bag.html",
+   "thumb": "covers/one-bag.jpg",
+   "free": "First minute free",
+   "date": "2026-12-30",
+   "short": "Why did you bring a plunger?"
+  },
+  {
+   "slug": "what-they-meant",
+   "title": "What They Meant",
+   "tagline": "Gran says she’s fine. Dad says he’s fine. Neither of them’s fine, and they don’t want the same thing. Ask, remember, and get through 28 nights without anybody slamming a door.",
+   "category": "Brain games",
+   "tags": [
+    "memory",
+    "family",
+    "funny",
+    "relationships",
+    "parenting",
+    "listening",
+    "animals",
+    "communication"
+   ],
+   "file": "what-they-meant.html",
+   "thumb": "covers/what-they-meant.jpg",
+   "free": "First minute free",
+   "date": "2026-12-30",
+   "short": "“I’m fine,” said Gran."
+  },
+  {
+   "slug": "know-it-all",
+   "title": "The Know-It-All",
+   "tagline": "You’re a fortune machine on a pier, and people ask you things. You only know which word mostly comes next. 28 nights, 130 questions, and in the morning you find out what you told them.",
+   "category": "Brain games",
+   "tags": [
+    "AI",
+    "chatbots",
+    "facts",
+    "curiosity",
+    "quiz"
+   ],
+   "file": "know-it-all.html",
+   "thumb": "covers/know-it-all.jpg",
+   "free": "First minute free",
+   "date": "2026-12-30",
+   "short": "You don’t know anything. Nobody’s told them."
+  },
+  {
+   "slug": "whos-at-the-door",
+   "title": "Who’s at the Door?",
+   "tagline": "Gran’s asleep, and you’re minding the front door. Look, ask, and ring the number on the fridge. Every trickster’s a real phone scam wearing a hat, and every third day it’s your turn to be one.",
+   "category": "Science",
+   "tags": [
+    "cybersecurity",
+    "scams",
+    "detective",
+    "family",
+    "safety"
+   ],
+   "file": "whos-at-the-door.html",
+   "thumb": "covers/whos-at-the-door.jpg",
+   "free": "First minute free",
+   "date": "2026-12-30",
+   "short": "Gran’s asleep. Don’t let the wrong one in."
+  },
+  {
+   "slug": "fooled-by-a-fox",
+   "title": "Fooled by a Fox",
+   "tagline": "A fox runs a fair where every tent uses a trick that works on nearly everybody. Get fooled, see how he did it, then beat him at it. 36 games, five tricks.",
+   "category": "Brain games",
+   "tags": [
+    "thinking",
+    "decisions",
+    "tricks",
+    "puzzle",
+    "fair"
+   ],
+   "file": "fooled-by-a-fox.html",
+   "thumb": "covers/fooled-by-a-fox.jpg",
+   "free": "First minute free",
+   "date": "2026-12-30",
+   "short": "His tricks work on everybody. Once."
+  },
+  {
+   "slug": "teach-the-dog",
+   "title": "Teach the Dog Wrong",
+   "tagline": "You can’t tell Biscuit what you want. You can only show him things, and say yes or no. He goes with the easiest idea that fits, which is how computers learn, and how they get it wrong.",
+   "category": "Brain games",
+   "tags": [
+    "machine learning",
+    "AI",
+    "logic",
+    "dogs",
+    "data science"
+   ],
+   "file": "teach-the-dog.html",
+   "thumb": "covers/teach-the-dog.jpg",
+   "free": "First minute free",
+   "date": "2026-12-30",
+   "short": "He’s very sure. He’s got it wrong."
+  },
+  {
+   "slug": "shadow-museum",
+   "title": "The Shadow Museum",
+   "tagline": "Every statue has gone and only the shadows are left. Build them back out of glossy blocks, spot the fakes and work out who took the photos. 36 rooms that train you to think in 3D.",
+   "category": "Brain games",
+   "tags": [
+    "3d",
+    "shadows",
+    "blocks",
+    "puzzle",
+    "spatial"
+   ],
+   "file": "shadow-museum.html",
+   "thumb": "covers/shadow-museum.jpg",
+   "free": "First minute free",
+   "date": "2026-12-30",
+   "short": "The statues are gone. The shadows stayed."
+  },
+  {
+   "slug": "did-what-i-said",
+   "title": "The Robot Did What I Said",
+   "tagline": "Lay out the cards and press Go. Tin does exactly that, in that order. Forget to say “open the fridge” and he’ll take the door off. It’s how programming works, with more milk on the floor.",
+   "category": "Brain games",
+   "tags": [
+    "programming",
+    "coding",
+    "robots",
+    "logic",
+    "funny"
+   ],
+   "file": "did-what-i-said.html",
+   "thumb": "covers/did-what-i-said.jpg",
+   "free": "First minute free",
+   "date": "2026-12-30",
+   "short": "He did exactly that. That’s the trouble."
+  },
+  {
+   "slug": "grandads-shed",
+   "title": "Grandad’s Shed",
+   "tagline": "Everything in Grandad’s shed is broken, and he won’t throw any of it away. Fit the bits back together, wait for the glue to go gold, and he’ll tell you what happened. 28 things to mend, and 28 stories.",
+   "category": "Brain games",
+   "tags": [
+    "story",
+    "puzzle",
+    "mending",
+    "family",
+    "relaxing",
+    "shapes",
+    "funny",
+    "cosy"
+   ],
+   "file": "grandads-shed.html",
+   "thumb": "covers/grandads-shed.jpg",
+   "free": "First minute free",
+   "date": "2026-12-30",
+   "short": "I broke Gran’s vase and never said"
+  },
+  {
+   "slug": "sunday-league",
+   "title": "Sunday League",
+   "tagline": "Five people who should be in bed, a muddy pitch and a borrowed net. Pass, watch everybody run, and work out who’ll be free next. 28 matches, a lot of puddles, and a Goose who thinks it’s his pitch.",
+   "category": "Brain games",
+   "tags": [
+    "football",
+    "sport",
+    "puzzle",
+    "strategy",
+    "funny",
+    "planning",
+    "teamwork",
+    "soccer"
+   ],
+   "file": "sunday-league.html",
+   "thumb": "covers/sunday-league.jpg",
+   "free": "First minute free",
+   "date": "2026-12-30",
+   "short": "The Goose ran on to the pitch"
+  },
+  {
+   "slug": "dont-open-it",
+   "title": "Don’t Open It",
+   "tagline": "A lost property office full of mystery parcels. Tilt them, shake them, weigh them, ask the dog. You can only open one when you know what’s inside. 43 things to find, and one box on the top shelf.",
+   "category": "Brain games",
+   "tags": [
+    "3d",
+    "mystery",
+    "puzzle",
+    "deduction",
+    "curiosity"
+   ],
+   "file": "dont-open-it.html",
+   "thumb": "covers/dont-open-it.jpg",
+   "free": "First minute free",
+   "date": "2026-12-30",
+   "short": "There’s something in the box. Don’t open it."
+  },
+  {
+   "slug": "picky-eater",
+   "title": "Picky Eater",
+   "tagline": "He’s starving, and he won’t say what he likes. Feed him things, watch what he spits out, and work out his secret. Then call five plates before he tastes them. Six monsters, 36 secrets.",
+   "category": "Brain games",
+   "tags": [
+    "3d",
+    "monsters",
+    "puzzle",
+    "logic",
+    "curiosity"
+   ],
+   "file": "picky-eater.html",
+   "thumb": "covers/picky-eater.jpg",
+   "free": "First minute free",
+   "date": "2026-12-30",
+   "short": "He won’t say what he likes."
+  },
+  {
+   "slug": "forgetful-ghost",
+   "title": "The Forgetful Ghost",
+   "tagline": "Leave odd things around a haunted house, then walk back and remember them. Learn the memory palace, from 4 things to 20, and use it on your own lists.",
+   "category": "Brain games",
+   "tags": [
+    "memory",
+    "study",
+    "brain",
+    "ghost",
+    "learning"
+   ],
+   "file": "forgetful-ghost.html",
+   "thumb": "covers/forgetful-ghost.jpg",
+   "free": "First minute free",
+   "date": "2026-12-30",
+   "short": "Remember for it. Learn to remember."
+  },
+  {
    "slug": "top-floor",
    "title": "Top Floor",
    "tagline": "Fifteen questions, fifteen floors and one rope. Get them right and your window cleaner’s cradle goes up. Get one wrong and it doesn’t.",
@@ -1005,7 +1327,25 @@
   "name-that-tune",
   "how-many"
  ],
- "skins": {},
+ "skins": {
+  "forgetful-ghost": "gloss",
+  "picky-eater": "gloss",
+  "dont-open-it": "gloss",
+  "sunday-league": "gloss",
+  "grandads-shed": "gloss",
+  "did-what-i-said": "gloss",
+  "shadow-museum": "gloss",
+  "teach-the-dog": "gloss",
+  "fooled-by-a-fox": "gloss",
+  "whos-at-the-door": "gloss",
+  "know-it-all": "gloss",
+  "what-they-meant": "gloss",
+  "one-bag": "gloss",
+  "take-the-moon-away": "gloss",
+  "do-it-badly": "gloss",
+  "too-close": "gloss",
+  "blob-gauntlet": "candy"
+ },
  "shelves": [
   {
    "id": "mysteries",
@@ -1229,5 +1569,24 @@
    "until": "2027-01-10T05:00:00Z"
   }
  ],
- "shows": []
+ "shows": [],
+ "ours": [
+  "forgetful-ghost",
+  "picky-eater",
+  "sunday-league",
+  "blob-gauntlet",
+  "dont-open-it",
+  "what-they-meant",
+  "one-bag",
+  "whos-at-the-door",
+  "fooled-by-a-fox",
+  "teach-the-dog",
+  "did-what-i-said",
+  "do-it-badly",
+  "take-the-moon-away",
+  "know-it-all",
+  "grandads-shed",
+  "shadow-museum",
+  "too-close"
+ ]
 }

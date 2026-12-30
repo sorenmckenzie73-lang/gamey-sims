@@ -525,3 +525,11 @@ body:has(.lw) #coach{top:210px!important}@media(max-width:760px){body:has(.lw) #
 #bsp .bsc,#bsp .bsy{pointer-events:auto}
 .low #bsp~#flq #flt.lgt p{font-size:12.5px;line-height:1.15}.tal .bsg.n3 .bsn{gap:3px}.tal .bsg.n3 .bsn b{font-size:12px;letter-spacing:-.02em}.sml .bsg.n3 .bsn b{font-size:11px!important}.tal .bsg.n3 .bsn button{width:29px!important}.sml .bsg.n3 .bsn button{width:26px!important}
 .low #bsp~#flq #flt p{text-wrap:wrap}
+
+/* Volt beside his words, and the end screen */
+.gm #gdt.hosted{padding-left:92px;min-height:78px}.gm #gdt .hostf{position:absolute;left:0;bottom:0;width:92px;height:86px;pointer-events:none}
+.gm #end .hostf{display:block;width:104px;height:97px;margin:-10px auto -8px}
+.conf{position:absolute;inset:0;pointer-events:none}
+@media(prefers-reduced-motion:no-preference){.gm #end.popin{animation:epop .38s cubic-bezier(.2,1.5,.4,1)}.gm #end.popin .stars li.on svg{animation:spop .5s cubic-bezier(.2,1.8,.4,1) both}.gm #end.popin .stars li:nth-child(1) svg{animation-delay:.3s}.gm #end.popin .stars li:nth-child(2) svg{animation-delay:.52s}.gm #end.popin .stars li:nth-child(3) svg{animation-delay:.74s}}
+@keyframes epop{from{scale:.82;opacity:0}}@keyframes spop{from{transform:scale(0) rotate(-60deg)}}
+@media(max-height:480px){.gm #end .hostf{width:74px;height:69px;margin:-4px auto -6px}.gm #gdt.hosted{padding-left:70px;min-height:60px}.gm #gdt .hostf{width:70px;height:65px}}

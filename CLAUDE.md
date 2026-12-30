@@ -156,3 +156,11 @@ Run `python3 -I tools/check_posts.py`. Blog posts, Medium stories and pins point
 
 ## The game builder (live since 29 December 2026, on the owner's word)
 Pages: feed, game-builder, simulation-builder, players, play, improve, plans, desk (in `tools/pages/`). `make/` holds the finished code and pictures; its source is not in this public repository, so never edit `make/app.js` or `make/game.js` by hand. `css/shell.css` is made from `css/site.css`. Members' games are kept by `server/worker.js` (names starting mk and pg). The owner checks every shared game on `desk.html`. The $30 Game Builder plan says "Opening soon" until the owner approves it on Gumroad: then its product id goes in `PRODUCTS` and `BUILDER`, and `builder_url` in the page settings.
+
+## Our house style: every game we make from now on (the owner's rule, 30 December 2026)
+Every new game we make ourselves is in the style of the games in `catalog.json` "ours" (The Forgetful Ghost, Picky Eater, Sunday League and the rest), whatever kind of game it is:
+- Real 3D places with soft light, rounded shapes and shiny toy-like materials (`tools/factory/core/three/gloss3d.js`), bright colours, round animals and creatures with faces.
+- There are two sides to it, and both are ours. **Animal stories** (What They Meant, Picky Eater): small 3D places with a joke and a job to do. **Blob races** (Blob Gauntlet, `tools/factory/blob`): crowds of our own jelly blobs, sky-high bouncy courses, bumpers, spinners and hammers, last ones home get popped. A new game can be either, or mix them. Blobs keep our own shapes, faces and names, never anybody else's.
+- A small funny story, plain words, one clear goal. Volt shows how to play out loud and reacts at the end (`tools/factory/core/host.js`). His lines are recorded with `tools/volt-voice` into `snd/host/`; a line that isn't recorded is shown, never read by a robot voice.
+- Built on `tools/factory/core/kit.js`, tested with `core/test30.py`, played on phone, tablet and computer.
+- Add its slug to "ours" in `catalog.json`. That puts it on `our-games.html`, which is only for these. Quizzes and other games stay on `games.html`. Subscribers' games stay on `players.html`. Never mix the three.

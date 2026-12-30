@@ -153,3 +153,6 @@ Run `python3 -I tools/check_posts.py`. Blog posts, Medium stories and pins point
 - They run with no graphics card, and so do all the 3D quizzes (measured 29 December 2026, 51 to 60 pictures a second on a 2-core computer). `site.nogpu` in `catalog.json` turns off the old "3D is switched off" warning. Turn it back on only if a game that really needs a graphics card is added.
 - `GSPass` calls `onHold` every few seconds just to save, and again when the free minute ends. A game must only stop when `GSPass.held` is true. `pass()` in `feather.js` does this.
 - `python3 tools/factory/thirty_pages.py URL SLUG` is their 30-player gate.
+
+## The game builder (live since 29 December 2026, on the owner's word)
+Pages: feed, game-builder, simulation-builder, players, play, improve, plans, desk (in `tools/pages/`). `make/` holds the finished code and pictures; its source is not in this public repository, so never edit `make/app.js` or `make/game.js` by hand. `css/shell.css` is made from `css/site.css`. Members' games are kept by `server/worker.js` (names starting mk and pg). The owner checks every shared game on `desk.html`. The $30 Game Builder plan says "Opening soon" until the owner approves it on Gumroad: then its product id goes in `PRODUCTS` and `BUILDER`, and `builder_url` in the page settings.
